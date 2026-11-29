@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-11-29T17:53:24+00:00",
+    "captured_at": "2026-11-29T18:59:08+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 201840,
+      "combatPower": 202167,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -175,12 +175,12 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 2819
+          "value": 2823
         }
       ]
     },
     "title": {
-      "ownedCount": 253,
+      "ownedCount": 254,
       "titleList": [
         {
           "equipCategory": "Etc",
@@ -248,8 +248,8 @@
           "grade": "Unique",
           "id": 23010021,
           "name": "Unbound by Genus",
-          "ownedCount": 90,
-          "ownedPercent": 85,
+          "ownedCount": 91,
+          "ownedPercent": 86,
           "statList": [
             {
               "desc": "PvE Damage Boost +1%"
@@ -306,8 +306,8 @@
           "id": 55,
           "name": "Ariel",
           "open": 1,
-          "openNodeCount": 37,
-          "openPercent": 24,
+          "openNodeCount": 38,
+          "openPercent": 25,
           "totalNodeCount": 152
         },
         {
@@ -17172,8 +17172,8 @@
         "id": 55,
         "name": "Ariel",
         "open": 1,
-        "openNodeCount": 37,
-        "openPercent": 24,
+        "openNodeCount": 38,
+        "openPercent": 25,
         "totalNodeCount": 152
       },
       "data": {
@@ -20558,7 +20558,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
             "name": "PvE Damage Boost",
             "nodeId": 550225,
-            "open": 0,
+            "open": 1,
             "row": 15,
             "type": "Stat"
           }
@@ -20578,7 +20578,7 @@
             "desc": "MP +50"
           },
           {
-            "desc": "PvE Damage Boost +4.5%"
+            "desc": "PvE Damage Boost +6%"
           },
           {
             "desc": "Boss Attack +15"
