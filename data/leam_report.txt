@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-11-30T12:11:12+00:00
+Время запроса: 2026-11-30T13:28:02+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 202322
+Боевая мощь: 202343
 Сервер: Quai
 ID сервера: 2317
 
@@ -12,7 +12,7 @@ Might: 110 | Attack increase +11%
 Dexterity: 65 | Evasion increase +6.5%, Block increase +6.5%, Critical Hit Resist increase +6.5%
 Intelligence: 0
 Constitution: 46 | HP increase +4.6%
-Precision: 46 | Accuracy increase +4.6%, Critical Hit increase +4.6%
+Precision: 47 | Accuracy increase +4.7%, Critical Hit increase +4.7%
 Willpower: 0
 Justice [Nezekan]: 51 | Defense increase +5.1%, Perfect Chance +5.1%
 Freedom [Vaizel]: 59 | Accuracy increase +5.9%, Evasion increase +5.9%
