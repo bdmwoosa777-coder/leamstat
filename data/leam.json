@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-01T01:51:23+00:00",
+    "captured_at": "2026-12-01T04:08:06+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 202670,
+      "combatPower": 202724,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -175,7 +175,7 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 2837
+          "value": 2840
         }
       ]
     },
@@ -306,8 +306,8 @@
           "id": 55,
           "name": "Ariel",
           "open": 1,
-          "openNodeCount": 46,
-          "openPercent": 30,
+          "openNodeCount": 48,
+          "openPercent": 32,
           "totalNodeCount": 152
         },
         {
@@ -17172,8 +17172,8 @@
         "id": 55,
         "name": "Ariel",
         "open": 1,
-        "openNodeCount": 46,
-        "openPercent": 30,
+        "openNodeCount": 48,
+        "openPercent": 32,
         "totalNodeCount": 152
       },
       "data": {
@@ -18893,7 +18893,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "PvE Accuracy, PvE Evasion",
             "nodeId": 550122,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -19113,7 +19113,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Attack",
             "nodeId": 550137,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -20569,7 +20569,7 @@
             "desc": "HP +100"
           },
           {
-            "desc": "PvE Evasion +30"
+            "desc": "PvE Evasion +35"
           },
           {
             "desc": "PvE Attack +27"
@@ -20581,7 +20581,7 @@
             "desc": "PvE Damage Boost +6%"
           },
           {
-            "desc": "Boss Attack +15"
+            "desc": "Boss Attack +18"
           },
           {
             "desc": "Boss Damage Tolerance +1%"
@@ -20590,7 +20590,7 @@
             "desc": "Boss Defense +150"
           },
           {
-            "desc": "PvE Accuracy +45"
+            "desc": "PvE Accuracy +50"
           },
           {
             "desc": "Boss Damage Boost +2%"
