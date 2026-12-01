@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-01T20:05:28+00:00",
+    "captured_at": "2026-12-01T22:00:21+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 202726,
+      "combatPower": 202891,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -175,7 +175,7 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 2840
+          "value": 2843
         }
       ]
     },
@@ -306,7 +306,7 @@
           "id": 55,
           "name": "Ariel",
           "open": 1,
-          "openNodeCount": 48,
+          "openNodeCount": 49,
           "openPercent": 32,
           "totalNodeCount": 152
         },
@@ -17172,7 +17172,7 @@
         "id": 55,
         "name": "Ariel",
         "open": 1,
-        "openNodeCount": 48,
+        "openNodeCount": 49,
         "openPercent": 32,
         "totalNodeCount": 152
       },
@@ -19350,7 +19350,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Boss Damage Boost",
             "nodeId": 550152,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -20593,7 +20593,7 @@
             "desc": "PvE Accuracy +50"
           },
           {
-            "desc": "Boss Damage Boost +2%"
+            "desc": "Boss Damage Boost +3%"
           },
           {
             "desc": "PvE Defense +180"
