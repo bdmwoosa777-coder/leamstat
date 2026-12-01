@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-01T22:00:21+00:00",
+    "captured_at": "2026-12-01T23:51:30+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 202891,
+      "combatPower": 203012,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -111,11 +111,11 @@
         {
           "name": "Life [Yustiel]",
           "statSecondList": [
-            "HP increase +1.7%",
-            "Regeneration +1.7%"
+            "HP increase +2.1%",
+            "Regeneration +2.1%"
           ],
           "type": "Life",
-          "value": 17
+          "value": 21
         },
         {
           "name": "Time [Siel]",
@@ -147,20 +147,20 @@
         {
           "name": "Wisdom [Lumiel]",
           "statSecondList": [
-            "MP Cost -5.1%",
-            "Double Chance +5.1%"
+            "MP Cost -5.3%",
+            "Double Chance +5.3%"
           ],
           "type": "Wisdom",
-          "value": 51
+          "value": 53
         },
         {
           "name": "Destiny [Marchutan]",
           "statSecondList": [
-            "MP increase +5.3%",
-            "Endurance +5.3%"
+            "MP increase +5.5%",
+            "Endurance +5.5%"
           ],
           "type": "Destiny",
-          "value": 53
+          "value": 55
         },
         {
           "name": "Space [Israphel]",
@@ -1303,7 +1303,7 @@
           {
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Godstone_WP_r_009.png",
             "name": "Theostone: Santras's Secret",
-            "desc": "Has a 5% chance to deal 0 Poison damage every 2s for 20s on attack\nEffect Activation Cooldown: 1s\nOnly one Theostone's effect applies when identical Theostones are engraved.",
+            "desc": "Has a 5% chance to deal 300 Poison damage every 2s for 20s on attack\nEffect Activation Cooldown: 1s\nOnly one Theostone's effect applies when identical Theostones are engraved.",
             "grade": "Rare",
             "slotPos": 0
           }

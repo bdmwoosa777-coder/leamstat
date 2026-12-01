@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-01T22:00:21+00:00
+Время запроса: 2026-12-01T23:51:30+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 202891
+Боевая мощь: 203012
 Сервер: Quai
 ID сервера: 2317
 
@@ -17,12 +17,12 @@ Willpower: 0
 Justice [Nezekan]: 51 | Defense increase +5.1%, Perfect Chance +5.1%
 Freedom [Vaizel]: 59 | Accuracy increase +5.9%, Evasion increase +5.9%
 Illusion [Kaisinel]: 30 | Cooldown -3%, Endurance Penetration +3%
-Life [Yustiel]: 17 | HP increase +1.7%, Regeneration +1.7%
+Life [Yustiel]: 21 | HP increase +2.1%, Regeneration +2.1%
 Time [Siel]: 73 | Combat Speed +7.3%, Double Resist +7.3%
 Destruction [Zikel]: 73 | Attack increase +7.3%, Perfect Resist +7.3%
 Death [Triniel]: 46 | Critical Hit increase +4.6%, Regeneration Penetration +4.6%
-Wisdom [Lumiel]: 51 | MP Cost -5.1%, Double Chance +5.1%
-Destiny [Marchutan]: 53 | MP increase +5.3%, Endurance +5.3%
+Wisdom [Lumiel]: 53 | MP Cost -5.3%, Double Chance +5.3%
+Destiny [Marchutan]: 55 | MP increase +5.5%, Endurance +5.5%
 Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
 아이템레벨: 2843
 
@@ -65,7 +65,7 @@ Only one Theostone's effect applies when identical Theostones are engraved.
     Attack +5
     Accuracy Bonus +15
   Теостоны:
-    Theostone: Santras's Secret: Has a 5% chance to deal 0 Poison damage every 2s for 20s on attack
+    Theostone: Santras's Secret: Has a 5% chance to deal 300 Poison damage every 2s for 20s on attack
 Effect Activation Cooldown: 1s
 Only one Theostone's effect applies when identical Theostones are engraved.
 
