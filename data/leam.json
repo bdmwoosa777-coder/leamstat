@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-11-30T23:19:32+00:00",
+    "captured_at": "2026-12-01T01:51:23+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 202343,
+      "combatPower": 202670,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -175,12 +175,12 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 2828
+          "value": 2837
         }
       ]
     },
     "title": {
-      "ownedCount": 254,
+      "ownedCount": 255,
       "titleList": [
         {
           "equipCategory": "Etc",
@@ -198,8 +198,8 @@
           "grade": "Unique",
           "id": 22010061,
           "name": "Through Hell and Back",
-          "ownedCount": 79,
-          "ownedPercent": 77,
+          "ownedCount": 80,
+          "ownedPercent": 78,
           "statList": [
             {
               "desc": "Block +10"
@@ -306,8 +306,8 @@
           "id": 55,
           "name": "Ariel",
           "open": 1,
-          "openNodeCount": 41,
-          "openPercent": 27,
+          "openNodeCount": 46,
+          "openPercent": 30,
           "totalNodeCount": 152
         },
         {
@@ -17172,8 +17172,8 @@
         "id": 55,
         "name": "Ariel",
         "open": 1,
-        "openNodeCount": 41,
-        "openPercent": 27,
+        "openNodeCount": 46,
+        "openPercent": 30,
         "totalNodeCount": 152
       },
       "data": {
@@ -17979,7 +17979,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "PvE Accuracy, PvE Evasion",
             "nodeId": 550061,
-            "open": 0,
+            "open": 1,
             "row": 5,
             "type": "Stat"
           },
@@ -18206,7 +18206,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Defense",
             "nodeId": 550076,
-            "open": 0,
+            "open": 1,
             "row": 6,
             "type": "Stat"
           },
@@ -18410,7 +18410,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 550091,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -18654,7 +18654,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
             "name": "PvE Damage Tolerance",
             "nodeId": 550106,
-            "open": 0,
+            "open": 1,
             "row": 8,
             "type": "Stat"
           },
@@ -18874,7 +18874,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Attack",
             "nodeId": 550121,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -20569,13 +20569,13 @@
             "desc": "HP +100"
           },
           {
-            "desc": "PvE Evasion +25"
+            "desc": "PvE Evasion +30"
           },
           {
-            "desc": "PvE Attack +24"
+            "desc": "PvE Attack +27"
           },
           {
-            "desc": "MP +50"
+            "desc": "MP +100"
           },
           {
             "desc": "PvE Damage Boost +6%"
@@ -20590,13 +20590,16 @@
             "desc": "Boss Defense +150"
           },
           {
-            "desc": "PvE Accuracy +40"
+            "desc": "PvE Accuracy +45"
           },
           {
             "desc": "Boss Damage Boost +2%"
           },
           {
-            "desc": "PvE Defense +150"
+            "desc": "PvE Defense +180"
+          },
+          {
+            "desc": "PvE Damage Tolerance +1.5%"
           }
         ]
       }
