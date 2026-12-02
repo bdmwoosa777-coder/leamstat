@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-01T23:51:30+00:00",
+    "captured_at": "2026-12-02T02:15:06+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 203012,
+      "combatPower": 203154,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -175,12 +175,12 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 2843
+          "value": 2848
         }
       ]
     },
     "title": {
-      "ownedCount": 255,
+      "ownedCount": 256,
       "titleList": [
         {
           "equipCategory": "Etc",
@@ -248,8 +248,8 @@
           "grade": "Unique",
           "id": 23010021,
           "name": "Unbound by Genus",
-          "ownedCount": 91,
-          "ownedPercent": 86,
+          "ownedCount": 92,
+          "ownedPercent": 87,
           "statList": [
             {
               "desc": "PvE Damage Boost +1%"
@@ -306,8 +306,8 @@
           "id": 55,
           "name": "Ariel",
           "open": 1,
-          "openNodeCount": 49,
-          "openPercent": 32,
+          "openNodeCount": 53,
+          "openPercent": 35,
           "totalNodeCount": 152
         },
         {
@@ -17172,8 +17172,8 @@
         "id": 55,
         "name": "Ariel",
         "open": 1,
-        "openNodeCount": 49,
-        "openPercent": 32,
+        "openNodeCount": 53,
+        "openPercent": 35,
         "totalNodeCount": 152
       },
       "data": {
@@ -19799,7 +19799,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550167,
-            "open": 0,
+            "open": 1,
             "row": 12,
             "type": "Stat"
           },
@@ -20010,7 +20010,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Boss Attack, Boss Defense",
             "nodeId": 550181,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -20026,7 +20026,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Accuracy",
             "nodeId": 550182,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -20244,7 +20244,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Attack",
             "nodeId": 550196,
-            "open": 0,
+            "open": 1,
             "row": 14,
             "type": "Stat"
           },
@@ -20569,7 +20569,7 @@
             "desc": "HP +100"
           },
           {
-            "desc": "PvE Evasion +35"
+            "desc": "PvE Evasion +40"
           },
           {
             "desc": "PvE Attack +27"
@@ -20581,16 +20581,16 @@
             "desc": "PvE Damage Boost +6%"
           },
           {
-            "desc": "Boss Attack +18"
+            "desc": "Boss Attack +24"
           },
           {
             "desc": "Boss Damage Tolerance +1%"
           },
           {
-            "desc": "Boss Defense +150"
+            "desc": "Boss Defense +180"
           },
           {
-            "desc": "PvE Accuracy +50"
+            "desc": "PvE Accuracy +55"
           },
           {
             "desc": "Boss Damage Boost +3%"
