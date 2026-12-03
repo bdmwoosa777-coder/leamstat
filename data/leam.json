@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-02T22:02:46+00:00",
+    "captured_at": "2026-12-03T00:00:38+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 203154,
+      "combatPower": 203494,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -175,7 +175,7 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 2848
+          "value": 2858
         }
       ]
     },
@@ -306,8 +306,8 @@
           "id": 55,
           "name": "Ariel",
           "open": 1,
-          "openNodeCount": 53,
-          "openPercent": 35,
+          "openNodeCount": 59,
+          "openPercent": 39,
           "totalNodeCount": 152
         },
         {
@@ -17172,8 +17172,8 @@
         "id": 55,
         "name": "Ariel",
         "open": 1,
-        "openNodeCount": 53,
-        "openPercent": 35,
+        "openNodeCount": 59,
+        "openPercent": 39,
         "totalNodeCount": 152
       },
       "data": {
@@ -19334,7 +19334,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 550135,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -19550,7 +19550,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Defense",
             "nodeId": 550150,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -19752,7 +19752,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Defense",
             "nodeId": 550164,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -19771,7 +19771,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "PvE Accuracy, PvE Evasion",
             "nodeId": 550165,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -19979,7 +19979,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Attack",
             "nodeId": 550179,
-            "open": 0,
+            "open": 1,
             "row": 12,
             "type": "Stat"
           },
@@ -20459,7 +20459,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
             "name": "PvE Damage Tolerance",
             "nodeId": 550211,
-            "open": 0,
+            "open": 1,
             "row": 15,
             "type": "Stat"
           },
@@ -20566,13 +20566,13 @@
         "openSkillEffectList": [],
         "openStatEffectList": [
           {
-            "desc": "HP +100"
+            "desc": "HP +200"
           },
           {
-            "desc": "PvE Evasion +40"
+            "desc": "PvE Evasion +45"
           },
           {
-            "desc": "PvE Attack +27"
+            "desc": "PvE Attack +30"
           },
           {
             "desc": "MP +100"
@@ -20587,19 +20587,19 @@
             "desc": "Boss Damage Tolerance +1%"
           },
           {
-            "desc": "Boss Defense +180"
+            "desc": "Boss Defense +210"
           },
           {
-            "desc": "PvE Accuracy +55"
+            "desc": "PvE Accuracy +60"
           },
           {
             "desc": "Boss Damage Boost +3%"
           },
           {
-            "desc": "PvE Defense +180"
+            "desc": "PvE Defense +210"
           },
           {
-            "desc": "PvE Damage Tolerance +1.5%"
+            "desc": "PvE Damage Tolerance +3%"
           }
         ]
       }
