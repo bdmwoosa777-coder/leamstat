@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-03T05:18:19+00:00
+Время запроса: 2026-12-04T06:42:05+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 203818
+Боевая мощь: 204482
 Сервер: Quai
 ID сервера: 2317
 
@@ -24,7 +24,7 @@ Death [Triniel]: 46 | Critical Hit increase +4.6%, Regeneration Penetration +4.6
 Wisdom [Lumiel]: 53 | MP Cost -5.3%, Double Chance +5.3%
 Destiny [Marchutan]: 55 | MP increase +5.5%, Endurance +5.5%
 Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
-아이템레벨: 2866
+아이템레벨: 2887
 
 === ВЕЩИ: ПОЛНЫЕ СЛУЧАЙНЫЕ ХАРАКТЕРИСТИКИ И КАМНИ ===
 
@@ -1366,7 +1366,7 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   Все открытые бонусы характеристик: HP +600 | MP +500 | Multi-hit Resist +4.5% | Critical Hit Resist +40 | Attack Bonus +27 | Critical Hit +40 | Multi-hit Chance +4.5% | Defense Bonus +210
   Все открытые бонусы навыков: Rapid Scattershot +1 | Spirit Revitalization +1 | Summon: Fire Spirit +1 | Spirit Communion +1 | Spirit's Descent +1 | Consecutive Countercurrent +1 | Summon: Earth Spirit +1 | Elemental Fusion +1 | Combustion +1 | Mental Focus +1 | Spirit Strike +1 | Jointstrike: Curse +1 | Dimensional Control +1 | Corrode +1 | Summon: Water Spirit +1 | Element Unification +1 | Spirit Protection +1 | Cold Shock +1
 
-[Ariel] 63/152 (ID=55)
+[Ariel] 74/152 (ID=55)
   [ОТКРЫТ] R1/C1 PvE Damage Boost (Stat) PvE Damage Boost +1.5%
   [закрыт] R1/C2 Boss Attack (Stat) Boss Attack +3
   [закрыт] R1/C3 PvE Attack, PvE Defense (Stat) PvE Attack +3, PvE Defense +30
@@ -1381,7 +1381,7 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   [закрыт] R1/C12 Boss Defense (Stat) Boss Defense +30
   [закрыт] R1/C13 PvE Evasion (Stat) PvE Evasion +5
   [закрыт] R1/C14 PvE Attack (Stat) PvE Attack +3
-  [закрыт] R1/C15 PvE Damage Tolerance (Stat) PvE Damage Tolerance +1.5%
+  [ОТКРЫТ] R1/C15 PvE Damage Tolerance (Stat) PvE Damage Tolerance +1.5%
   [ОТКРЫТ] R2/C1 PvE Accuracy (Stat) PvE Accuracy +5
   [закрыт] R2/C2  (None) 
   [закрыт] R2/C3 Boss Defense (Stat) Boss Defense +30
@@ -1396,7 +1396,7 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   [закрыт] R2/C12  (None) 
   [закрыт] R2/C13 Critical Hit (Stat) Critical Hit +10
   [закрыт] R2/C14  (None) 
-  [закрыт] R2/C15 Boss Attack (Stat) Boss Attack +3
+  [ОТКРЫТ] R2/C15 Boss Attack (Stat) Boss Attack +3
   [ОТКРЫТ] R3/C1 PvE Defense (Stat) PvE Defense +30
   [ОТКРЫТ] R3/C2 Boss Damage Boost (Stat) Boss Damage Boost +1%
   [закрыт] R3/C3  (None) 
@@ -1410,8 +1410,8 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   [закрыт] R3/C11 PvE Attack (Stat) PvE Attack +3
   [закрыт] R3/C12 PvE Evasion (Stat) PvE Evasion +5
   [закрыт] R3/C13 PvE Defense (Stat) PvE Defense +30
-  [закрыт] R3/C14 PvE Accuracy (Stat) PvE Accuracy +5
-  [закрыт] R3/C15 PvE Attack, PvE Defense (Stat) PvE Attack +3, PvE Defense +30
+  [ОТКРЫТ] R3/C14 PvE Accuracy (Stat) PvE Accuracy +5
+  [ОТКРЫТ] R3/C15 PvE Attack, PvE Defense (Stat) PvE Attack +3, PvE Defense +30
   [закрыт] R4/C1  (None) 
   [ОТКРЫТ] R4/C2 PvE Attack (Stat) PvE Attack +3
   [закрыт] R4/C3  (None) 
@@ -1425,7 +1425,7 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   [закрыт] R4/C11  (None) 
   [закрыт] R4/C12 Boss Attack, Boss Defense (Stat) Boss Attack +3, Boss Defense +30
   [закрыт] R4/C13  (None) 
-  [закрыт] R4/C14 PvE Evasion (Stat) PvE Evasion +5
+  [ОТКРЫТ] R4/C14 PvE Evasion (Stat) PvE Evasion +5
   [закрыт] R4/C15  (None) 
   [ОТКРЫТ] R5/C1 PvE Accuracy, PvE Evasion (Stat) PvE Accuracy +5, PvE Evasion +5
   [ОТКРЫТ] R5/C2 Boss Defense (Stat) Boss Defense +30
@@ -1440,7 +1440,7 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   [закрыт] R5/C11  (None) 
   [закрыт] R5/C12 PvE Accuracy (Stat) PvE Accuracy +5
   [закрыт] R5/C13 Boss Defense (Stat) Boss Defense +30
-  [закрыт] R5/C14 Boss Damage Boost (Stat) Boss Damage Boost +1%
+  [ОТКРЫТ] R5/C14 Boss Damage Boost (Stat) Boss Damage Boost +1%
   [закрыт] R5/C15  (None) 
   [ОТКРЫТ] R6/C1 PvE Defense (Stat) PvE Defense +30
   [закрыт] R6/C2  (None) 
@@ -1467,9 +1467,9 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   [ОТКРЫТ] R7/C8 PvE Attack (Stat) PvE Attack +3
   [закрыт] R7/C9  (None) 
   [закрыт] R7/C10 Boss Defense (Stat) Boss Defense +30
-  [закрыт] R7/C11 Boss Damage Tolerance (Stat) Boss Damage Tolerance +1%
-  [закрыт] R7/C12 PvE Evasion (Stat) PvE Evasion +5
-  [закрыт] R7/C13 PvE Defense (Stat) PvE Defense +30
+  [ОТКРЫТ] R7/C11 Boss Damage Tolerance (Stat) Boss Damage Tolerance +1%
+  [ОТКРЫТ] R7/C12 PvE Evasion (Stat) PvE Evasion +5
+  [ОТКРЫТ] R7/C13 PvE Defense (Stat) PvE Defense +30
   [ОТКРЫТ] R7/C14 PvE Accuracy, PvE Evasion (Stat) PvE Accuracy +5, PvE Evasion +5
   [ОТКРЫТ] R7/C15 PvE Attack (Stat) PvE Attack +3
   [ОТКРЫТ] R8/C1 PvE Damage Tolerance (Stat) PvE Damage Tolerance +1.5%
@@ -1489,7 +1489,7 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   [ОТКРЫТ] R8/C15 PvE Damage Tolerance (Stat) PvE Damage Tolerance +1.5%
   [ОТКРЫТ] R9/C1 PvE Attack (Stat) PvE Attack +3
   [ОТКРЫТ] R9/C2 PvE Accuracy, PvE Evasion (Stat) PvE Accuracy +5, PvE Evasion +5
-  [закрыт] R9/C3 PvE Defense (Stat) PvE Defense +30
+  [ОТКРЫТ] R9/C3 PvE Defense (Stat) PvE Defense +30
   [закрыт] R9/C4 PvE Evasion (Stat) PvE Evasion +5
   [закрыт] R9/C5 Boss Damage Tolerance (Stat) Boss Damage Tolerance +1%
   [закрыт] R9/C6 Boss Defense (Stat) Boss Defense +30
@@ -1528,7 +1528,7 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   [ОТКРЫТ] R11/C9 PvE Defense (Stat) PvE Defense +30
   [закрыт] R11/C10  (None) 
   [закрыт] R11/C11  (None) 
-  [закрыт] R11/C12 Boss Damage Tolerance (Stat) Boss Damage Tolerance +1%
+  [ОТКРЫТ] R11/C12 Boss Damage Tolerance (Stat) Boss Damage Tolerance +1%
   [закрыт] R11/C13 Boss Attack (Stat) Boss Attack +3
   [ОТКРЫТ] R11/C14 Boss Defense (Stat) Boss Defense +30
   [ОТКРЫТ] R11/C15 PvE Accuracy, PvE Evasion (Stat) PvE Accuracy +5, PvE Evasion +5
@@ -1592,7 +1592,7 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   [ОТКРЫТ] R15/C13 Boss Attack, Boss Defense (Stat) Boss Attack +3, Boss Defense +30
   [ОТКРЫТ] R15/C14 Boss Attack (Stat) Boss Attack +3
   [ОТКРЫТ] R15/C15 PvE Damage Boost (Stat) PvE Damage Boost +1.5%
-  Все открытые бонусы характеристик: HP +200 | PvE Evasion +50 | PvE Attack +33 | MP +100 | PvE Damage Boost +6% | Boss Attack +27 | Boss Damage Tolerance +1% | Boss Defense +210 | PvE Accuracy +65 | Boss Damage Boost +3% | PvE Defense +210 | PvE Damage Tolerance +4.5%
+  Все открытые бонусы характеристик: HP +200 | PvE Evasion +60 | PvE Attack +36 | MP +100 | PvE Damage Boost +6% | Boss Attack +30 | Boss Damage Tolerance +3% | Boss Defense +210 | PvE Accuracy +70 | Boss Damage Boost +4% | PvE Defense +300 | PvE Damage Tolerance +6%
   Все открытые бонусы навыков: 
 
 [Azphel] 54/152 (ID=56)
