@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-04T15:54:24+00:00",
+    "captured_at": "2026-12-04T23:13:28+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 204482,
+      "combatPower": 204558,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -175,7 +175,7 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 2887
+          "value": 2891
         }
       ]
     },
@@ -306,8 +306,8 @@
           "id": 55,
           "name": "Ariel",
           "open": 1,
-          "openNodeCount": 74,
-          "openPercent": 49,
+          "openNodeCount": 76,
+          "openPercent": 50,
           "totalNodeCount": 152
         },
         {
@@ -17172,8 +17172,8 @@
         "id": 55,
         "name": "Ariel",
         "open": 1,
-        "openNodeCount": 74,
-        "openPercent": 49,
+        "openNodeCount": 76,
+        "openPercent": 50,
         "totalNodeCount": 152
       },
       "data": {
@@ -18925,7 +18925,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550124,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -18941,7 +18941,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Boss Damage Tolerance",
             "nodeId": 550125,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -20569,7 +20569,7 @@
             "desc": "HP +200"
           },
           {
-            "desc": "PvE Evasion +60"
+            "desc": "PvE Evasion +65"
           },
           {
             "desc": "PvE Attack +36"
@@ -20584,7 +20584,7 @@
             "desc": "Boss Attack +30"
           },
           {
-            "desc": "Boss Damage Tolerance +3%"
+            "desc": "Boss Damage Tolerance +4%"
           },
           {
             "desc": "Boss Defense +210"
