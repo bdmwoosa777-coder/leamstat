@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-06T03:17:00+00:00",
+    "captured_at": "2026-12-06T11:59:59+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 204558,
+      "combatPower": 205929,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -102,11 +102,11 @@
         {
           "name": "Illusion [Kaisinel]",
           "statSecondList": [
-            "Cooldown -3%",
-            "Endurance Penetration +3%"
+            "Cooldown -3.2%",
+            "Endurance Penetration +3.2%"
           ],
           "type": "Illusion",
-          "value": 30
+          "value": 32
         },
         {
           "name": "Life [Yustiel]",
@@ -147,20 +147,20 @@
         {
           "name": "Wisdom [Lumiel]",
           "statSecondList": [
-            "MP Cost -5.3%",
-            "Double Chance +5.3%"
+            "MP Cost -5.5%",
+            "Double Chance +5.5%"
           ],
           "type": "Wisdom",
-          "value": 53
+          "value": 55
         },
         {
           "name": "Destiny [Marchutan]",
           "statSecondList": [
-            "MP increase +5.5%",
-            "Endurance +5.5%"
+            "MP increase +5.9%",
+            "Endurance +5.9%"
           ],
           "type": "Destiny",
-          "value": 55
+          "value": 59
         },
         {
           "name": "Space [Israphel]",
@@ -175,12 +175,12 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 2891
+          "value": 2911
         }
       ]
     },
     "title": {
-      "ownedCount": 257,
+      "ownedCount": 259,
       "titleList": [
         {
           "equipCategory": "Etc",
@@ -198,8 +198,8 @@
           "grade": "Unique",
           "id": 22010061,
           "name": "Through Hell and Back",
-          "ownedCount": 80,
-          "ownedPercent": 78,
+          "ownedCount": 81,
+          "ownedPercent": 79,
           "statList": [
             {
               "desc": "Block +10"
@@ -223,8 +223,8 @@
           "grade": "Unique",
           "id": 22030003,
           "name": "Saint of Altgard",
-          "ownedCount": 84,
-          "ownedPercent": 85,
+          "ownedCount": 85,
+          "ownedPercent": 86,
           "statList": [
             {
               "desc": "MP +20"
@@ -306,8 +306,8 @@
           "id": 55,
           "name": "Ariel",
           "open": 1,
-          "openNodeCount": 76,
-          "openPercent": 50,
+          "openNodeCount": 87,
+          "openPercent": 57,
           "totalNodeCount": 152
         },
         {
@@ -676,9 +676,9 @@
       "wingSkin": {
         "enchantLevel": 0,
         "grade": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingA_011.png",
-        "id": 40101100,
-        "name": "Talisra Wings"
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
+        "id": 40201900,
+        "name": "Dark Veil Wings"
       }
     },
     "skill": {
@@ -17172,8 +17172,8 @@
         "id": 55,
         "name": "Ariel",
         "open": 1,
-        "openNodeCount": 76,
-        "openPercent": 50,
+        "openNodeCount": 87,
+        "openPercent": 57,
         "totalNodeCount": 152
       },
       "data": {
@@ -17269,7 +17269,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550013,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -17285,7 +17285,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Attack",
             "nodeId": 550014,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -17479,7 +17479,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 550028,
-            "open": 0,
+            "open": 1,
             "row": 2,
             "type": "Stat"
           },
@@ -18508,7 +18508,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 550081,
-            "open": 0,
+            "open": 1,
             "row": 6,
             "type": "Stat"
           },
@@ -18603,7 +18603,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Attack",
             "nodeId": 550087,
-            "open": 0,
+            "open": 1,
             "row": 6,
             "type": "Stat"
           },
@@ -19141,7 +19141,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Attack",
             "nodeId": 550139,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -19318,7 +19318,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "PvE Attack, PvE Defense",
             "nodeId": 550134,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -19482,7 +19482,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 550145,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -20272,7 +20272,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 550198,
-            "open": 0,
+            "open": 1,
             "row": 14,
             "type": "Stat"
           },
@@ -20475,7 +20475,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Attack",
             "nodeId": 550212,
-            "open": 0,
+            "open": 1,
             "row": 15,
             "type": "Stat"
           },
@@ -20491,7 +20491,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550213,
-            "open": 0,
+            "open": 1,
             "row": 15,
             "type": "Stat"
           },
@@ -20569,16 +20569,25 @@
             "desc": "HP +200"
           },
           {
-            "desc": "PvE Evasion +65"
+            "desc": "PvE Attack +51"
           },
           {
-            "desc": "PvE Attack +36"
+            "desc": "PvE Evasion +75"
           },
           {
             "desc": "MP +100"
           },
           {
             "desc": "PvE Damage Boost +6%"
+          },
+          {
+            "desc": "Boss Damage Boost +4%"
+          },
+          {
+            "desc": "Critical Hit +40"
+          },
+          {
+            "desc": "PvE Defense +330"
           },
           {
             "desc": "Boss Attack +30"
@@ -20591,12 +20600,6 @@
           },
           {
             "desc": "PvE Accuracy +70"
-          },
-          {
-            "desc": "Boss Damage Boost +4%"
-          },
-          {
-            "desc": "PvE Defense +300"
           },
           {
             "desc": "PvE Damage Tolerance +6%"
