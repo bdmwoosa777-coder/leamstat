@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-07T13:12:28+00:00",
+    "captured_at": "2026-12-08T02:57:26+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,14 +18,14 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 205929,
+      "combatPower": 205983,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
       "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=2317&charKey=651896046062081606",
       "raceId": 2,
       "raceName": "Asmodians",
-      "regionName": "",
+      "regionName": "Dynasty",
       "serverId": 2317,
       "serverName": "Quai",
       "titleGrade": "Legend",
@@ -69,11 +69,11 @@
         {
           "name": "Precision",
           "statSecondList": [
-            "Accuracy increase +4.7%",
-            "Critical Hit increase +4.7%"
+            "Accuracy increase +4.8%",
+            "Critical Hit increase +4.8%"
           ],
           "type": "AGI",
-          "value": 47
+          "value": 48
         },
         {
           "name": "Willpower",
@@ -180,7 +180,7 @@
       ]
     },
     "title": {
-      "ownedCount": 259,
+      "ownedCount": 260,
       "titleList": [
         {
           "equipCategory": "Etc",
@@ -198,8 +198,8 @@
           "grade": "Unique",
           "id": 22010061,
           "name": "Through Hell and Back",
-          "ownedCount": 81,
-          "ownedPercent": 79,
+          "ownedCount": 82,
+          "ownedPercent": 80,
           "statList": [
             {
               "desc": "Block +10"
