@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-09T01:17:11+00:00
+Время запроса: 2026-12-09T14:46:22+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 205997
+Боевая мощь: 206842
 Сервер: Quai
 ID сервера: 2317
 
@@ -17,14 +17,14 @@ Willpower: 0
 Justice [Nezekan]: 51 | Defense increase +5.1%, Perfect Chance +5.1%
 Freedom [Vaizel]: 59 | Accuracy increase +5.9%, Evasion increase +5.9%
 Illusion [Kaisinel]: 32 | Cooldown -3.2%, Endurance Penetration +3.2%
-Life [Yustiel]: 21 | HP increase +2.1%, Regeneration +2.1%
+Life [Yustiel]: 21 | HP increase +2.1%, Restoration +2.1%
 Time [Siel]: 73 | Combat Speed +7.3%, Double Resist +7.3%
 Destruction [Zikel]: 73 | Attack increase +7.3%, Perfect Resist +7.3%
-Death [Triniel]: 46 | Critical Hit increase +4.6%, Regeneration Penetration +4.6%
+Death [Triniel]: 46 | Critical Hit increase +4.6%, Restoration Penetration +4.6%
 Wisdom [Lumiel]: 55 | MP Cost -5.5%, Double Chance +5.5%
 Destiny [Marchutan]: 59 | MP increase +5.9%, Endurance +5.9%
 Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
-아이템레벨: 2911
+아이템레벨: 2914
 
 === ВЕЩИ: ПОЛНЫЕ СЛУЧАЙНЫЕ ХАРАКТЕРИСТИКИ И КАМНИ ===
 
@@ -194,7 +194,7 @@ Only one Theostone's effect applies when identical Theostones are engraved.
     Defense: 500 (+300 усиление)
     HP: 1100 (+500 усиление)
     HP Potion Recovery increase: 30% (+0% усиление)
-    Regeneration: 5% (+0% усиление)
+    Restoration: 5% (+0% усиление)
   Случайные:
   Манастоуны:
   Теостоны:
@@ -316,26 +316,26 @@ Only one Theostone's effect applies when identical Theostones are engraved.
     Accuracy Bonus +5
   Теостоны:
 
-[Rune2] Clash Rune +4 (Прорыв 0)
+[Rune1] Clash Rune +6 (Прорыв 0)
   Привязка души: 100%
   Основные:
     Combat Speed: 1% (+0% усиление)
-    Penetration: 100
-    Multi-hit Chance: 1% (+0% усиление)
-    PvE Damage Boost: 0.5% (+1% усиление)
-    PvE Damage Tolerance: 0.5% (+2% усиление)
+    Penetration: 100 (+100 усиление)
+    Multi-Hit Chance: 1% (+0% усиление)
+    PvE Damage Boost: 0.5% (+2% усиление)
+    PvE Damage Tolerance: 0.5% (+3% усиление)
   Случайные:
   Манастоуны:
   Теостоны:
 
-[Rune1] Clash Rune +4 (Прорыв 0)
+[Rune2] Clash Rune +5 (Прорыв 0)
   Привязка души: 100%
   Основные:
     Combat Speed: 1% (+0% усиление)
-    Penetration: 100
-    Multi-hit Chance: 1% (+0% усиление)
-    PvE Damage Boost: 0.5% (+1% усиление)
-    PvE Damage Tolerance: 0.5% (+2% усиление)
+    Penetration: 100 (+50 усиление)
+    Multi-Hit Chance: 1% (+0% усиление)
+    PvE Damage Boost: 0.5% (+1.5% усиление)
+    PvE Damage Tolerance: 0.5% (+2.5% усиление)
   Случайные:
   Манастоуны:
   Теостоны:
@@ -1154,19 +1154,19 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   [закрыт] R1/C14  (None) 
   [закрыт] R1/C15  (None) 
   [закрыт] R2/C1  (None) 
-  [ОТКРЫТ] R2/C2 Multi-Hit Resist (Stat) Multi-hit Resist +1.5%
+  [ОТКРЫТ] R2/C2 Multi-Hit Resist (Stat) Multi-Hit Resist +1.5%
   [ОТКРЫТ] R2/C3 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R2/C4 Critical Hit (Stat) Critical Hit +5
   [закрыт] R2/C5  (None) 
   [закрыт] R2/C6  (None) 
   [ОТКРЫТ] R2/C7 Attack (Stat) Attack Bonus +3
-  [ОТКРЫТ] R2/C8 Multi-Hit Chance (Stat) Multi-hit Chance +1.5%
+  [ОТКРЫТ] R2/C8 Multi-Hit Chance (Stat) Multi-Hit Chance +1.5%
   [ОТКРЫТ] R2/C9 Defense (Stat) Defense Bonus +30
   [закрыт] R2/C10  (None) 
   [закрыт] R2/C11  (None) 
   [закрыт] R2/C12 Defense (Stat) Defense Bonus +30
   [закрыт] R2/C13 Max HP (Stat) HP +100
-  [ОТКРЫТ] R2/C14 Multi-Hit Resist (Stat) Multi-hit Resist +1.5%
+  [ОТКРЫТ] R2/C14 Multi-Hit Resist (Stat) Multi-Hit Resist +1.5%
   [закрыт] R2/C15  (None) 
   [закрыт] R3/C1  (None) 
   [ОТКРЫТ] R3/C2 Max MP (Stat) MP +50
@@ -1334,19 +1334,19 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   [закрыт] R13/C14 Max HP (Stat) HP +100
   [закрыт] R13/C15  (None) 
   [закрыт] R14/C1  (None) 
-  [ОТКРЫТ] R14/C2 Multi-Hit Chance (Stat) Multi-hit Chance +1.5%
+  [ОТКРЫТ] R14/C2 Multi-Hit Chance (Stat) Multi-Hit Chance +1.5%
   [ОТКРЫТ] R14/C3 Max MP (Stat) MP +50
   [ОТКРЫТ] R14/C4 Attack (Stat) Attack Bonus +3
   [закрыт] R14/C5  (None) 
   [закрыт] R14/C6  (None) 
   [ОТКРЫТ] R14/C7 Attack (Stat) Attack Bonus +3
-  [ОТКРЫТ] R14/C8 Multi-Hit Resist (Stat) Multi-hit Resist +1.5%
+  [ОТКРЫТ] R14/C8 Multi-Hit Resist (Stat) Multi-Hit Resist +1.5%
   [закрыт] R14/C9 Defense (Stat) Defense Bonus +30
   [закрыт] R14/C10  (None) 
   [закрыт] R14/C11  (None) 
   [ОТКРЫТ] R14/C12 Critical Hit Resist (Stat) Critical Hit Resist +5
   [ОТКРЫТ] R14/C13 Defense (Stat) Defense Bonus +30
-  [ОТКРЫТ] R14/C14 Multi-Hit Chance (Stat) Multi-hit Chance +1.5%
+  [ОТКРЫТ] R14/C14 Multi-Hit Chance (Stat) Multi-Hit Chance +1.5%
   [закрыт] R14/C15  (None) 
   [закрыт] R15/C1  (None) 
   [закрыт] R15/C2  (None) 
@@ -1363,7 +1363,7 @@ Dp | Command: Proxy | ур. 0 | установлен: нет
   [закрыт] R15/C13  (None) 
   [закрыт] R15/C14  (None) 
   [закрыт] R15/C15  (None) 
-  Все открытые бонусы характеристик: HP +600 | MP +500 | Multi-hit Resist +4.5% | Critical Hit Resist +40 | Attack Bonus +27 | Critical Hit +40 | Multi-hit Chance +4.5% | Defense Bonus +210
+  Все открытые бонусы характеристик: HP +600 | MP +500 | Multi-Hit Resist +4.5% | Critical Hit Resist +40 | Attack Bonus +27 | Critical Hit +40 | Multi-Hit Chance +4.5% | Defense Bonus +210
   Все открытые бонусы навыков: Rapid Scattershot +1 | Spirit Revitalization +1 | Summon: Fire Spirit +1 | Spirit Communion +1 | Spirit's Descent +1 | Consecutive Countercurrent +1 | Summon: Earth Spirit +1 | Elemental Fusion +1 | Combustion +1 | Mental Focus +1 | Spirit Strike +1 | Jointstrike: Curse +1 | Dimensional Control +1 | Corrode +1 | Summon: Water Spirit +1 | Element Unification +1 | Spirit Protection +1 | Cold Shock +1
 
 [Ariel] 87/152 (ID=55)

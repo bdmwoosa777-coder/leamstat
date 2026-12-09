@@ -95,7 +95,7 @@
 Вещи: основные;Belt;Noble Belt;HPMax;HP;1100;ед.;
 Вещи: прибавка от усиления;Belt;Noble Belt;HPMax [усиление];HP (усиление);500;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Belt;Noble Belt;HpPotionRate;HP Potion Recovery increase;30%;%;
-Вещи: основные;Belt;Noble Belt;Restoration;Regeneration;5%;%;
+Вещи: основные;Belt;Noble Belt;Restoration;Restoration;5%;%;
 Вещи: основные;Necklace;Enraged Kromede Necklace;WeaponFixingDamage;Attack;133;ед.;
 Вещи: прибавка от усиления;Necklace;Enraged Kromede Necklace;WeaponFixingDamage [усиление];Attack (усиление);62;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Necklace;Enraged Kromede Necklace;ArmorDefense;Defense;318;ед.;
@@ -165,20 +165,22 @@
 Манастоуны;Bracelet2;Liberator Bracelet;WeaponFixingDamage;Attack;+3;ед.;
 Манастоуны;Bracelet2;Liberator Bracelet;MPMax;MP;+15;ед.;
 Манастоуны;Bracelet2;Liberator Bracelet;Accuracy;Accuracy Bonus;+5;ед.;
-Вещи: основные;Rune2;Clash Rune;CombatSpeed;Combat Speed;1%;%;
-Вещи: основные;Rune2;Clash Rune;DefensePierce;Penetration;100;ед.;
-Вещи: основные;Rune2;Clash Rune;AdditionalHitRate;Multi-hit Chance;1%;%;
-Вещи: основные;Rune2;Clash Rune;PvEAmplifyDamage;PvE Damage Boost;0.5%;%;
-Вещи: прибавка от усиления;Rune2;Clash Rune;PvEAmplifyDamage [усиление];PvE Damage Boost (усиление);1%;%;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;Rune2;Clash Rune;PvEDecreaseDamage;PvE Damage Tolerance;0.5%;%;
-Вещи: прибавка от усиления;Rune2;Clash Rune;PvEDecreaseDamage [усиление];PvE Damage Tolerance (усиление);2%;%;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Rune1;Clash Rune;CombatSpeed;Combat Speed;1%;%;
 Вещи: основные;Rune1;Clash Rune;DefensePierce;Penetration;100;ед.;
-Вещи: основные;Rune1;Clash Rune;AdditionalHitRate;Multi-hit Chance;1%;%;
+Вещи: прибавка от усиления;Rune1;Clash Rune;DefensePierce [усиление];Penetration (усиление);100;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Rune1;Clash Rune;AdditionalHitRate;Multi-Hit Chance;1%;%;
 Вещи: основные;Rune1;Clash Rune;PvEAmplifyDamage;PvE Damage Boost;0.5%;%;
-Вещи: прибавка от усиления;Rune1;Clash Rune;PvEAmplifyDamage [усиление];PvE Damage Boost (усиление);1%;%;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: прибавка от усиления;Rune1;Clash Rune;PvEAmplifyDamage [усиление];PvE Damage Boost (усиление);2%;%;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Rune1;Clash Rune;PvEDecreaseDamage;PvE Damage Tolerance;0.5%;%;
-Вещи: прибавка от усиления;Rune1;Clash Rune;PvEDecreaseDamage [усиление];PvE Damage Tolerance (усиление);2%;%;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: прибавка от усиления;Rune1;Clash Rune;PvEDecreaseDamage [усиление];PvE Damage Tolerance (усиление);3%;%;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Rune2;Clash Rune;CombatSpeed;Combat Speed;1%;%;
+Вещи: основные;Rune2;Clash Rune;DefensePierce;Penetration;100;ед.;
+Вещи: прибавка от усиления;Rune2;Clash Rune;DefensePierce [усиление];Penetration (усиление);50;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Rune2;Clash Rune;AdditionalHitRate;Multi-Hit Chance;1%;%;
+Вещи: основные;Rune2;Clash Rune;PvEAmplifyDamage;PvE Damage Boost;0.5%;%;
+Вещи: прибавка от усиления;Rune2;Clash Rune;PvEAmplifyDamage [усиление];PvE Damage Boost (усиление);1.5%;%;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Rune2;Clash Rune;PvEDecreaseDamage;PvE Damage Tolerance;0.5%;%;
+Вещи: прибавка от усиления;Rune2;Clash Rune;PvEDecreaseDamage [усиление];PvE Damage Tolerance (усиление);2.5%;%;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Amulet;Revelation Amulet;DefensePierce;Penetration;700;ед.;
 Вещи: прибавка от усиления;Amulet;Revelation Amulet;DefensePierce [усиление];Penetration (усиление);300;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Amulet;Revelation Amulet;SealStoneAddDamage;Power Shard Damage Bonus;40;ед.;
@@ -221,11 +223,11 @@
 Даэванион: бонусы открытых узлов;Vaizel;Открытые узлы;Defense Bonus;Defense Bonus;+150;ед.;Defense Bonus +150
 Даэванион: бонусы открытых узлов;Triniel;Открытые узлы;HP;HP;+600;ед.;HP +600
 Даэванион: бонусы открытых узлов;Triniel;Открытые узлы;MP;MP;+500;ед.;MP +500
-Даэванион: бонусы открытых узлов;Triniel;Открытые узлы;Multi-hit Resist;Multi-hit Resist;+4.5%;%;Multi-hit Resist +4.5%
+Даэванион: бонусы открытых узлов;Triniel;Открытые узлы;Multi-Hit Resist;Multi-Hit Resist;+4.5%;%;Multi-Hit Resist +4.5%
 Даэванион: бонусы открытых узлов;Triniel;Открытые узлы;Critical Hit Resist;Critical Hit Resist;+40;ед.;Critical Hit Resist +40
 Даэванион: бонусы открытых узлов;Triniel;Открытые узлы;Attack Bonus;Attack Bonus;+27;ед.;Attack Bonus +27
 Даэванион: бонусы открытых узлов;Triniel;Открытые узлы;Critical Hit;Critical Hit;+40;ед.;Critical Hit +40
-Даэванион: бонусы открытых узлов;Triniel;Открытые узлы;Multi-hit Chance;Multi-hit Chance;+4.5%;%;Multi-hit Chance +4.5%
+Даэванион: бонусы открытых узлов;Triniel;Открытые узлы;Multi-Hit Chance;Multi-Hit Chance;+4.5%;%;Multi-Hit Chance +4.5%
 Даэванион: бонусы открытых узлов;Triniel;Открытые узлы;Defense Bonus;Defense Bonus;+210;ед.;Defense Bonus +210
 Даэванион: бонусы открытых узлов;Ariel;Открытые узлы;HP;HP;+200;ед.;HP +200
 Даэванион: бонусы открытых узлов;Ariel;Открытые узлы;PvE Attack;PvE Attack;+51;ед.;PvE Attack +51

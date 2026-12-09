@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-09T01:17:11+00:00",
+    "captured_at": "2026-12-09T14:46:22+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 205997,
+      "combatPower": 206842,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -112,7 +112,7 @@
           "name": "Life [Yustiel]",
           "statSecondList": [
             "HP increase +2.1%",
-            "Regeneration +2.1%"
+            "Restoration +2.1%"
           ],
           "type": "Life",
           "value": 21
@@ -139,7 +139,7 @@
           "name": "Death [Triniel]",
           "statSecondList": [
             "Critical Hit increase +4.6%",
-            "Regeneration Penetration +4.6%"
+            "Restoration Penetration +4.6%"
           ],
           "type": "Death",
           "value": 46
@@ -175,12 +175,12 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 2911
+          "value": 2914
         }
       ]
     },
     "title": {
-      "ownedCount": 260,
+      "ownedCount": 261,
       "titleList": [
         {
           "equipCategory": "Etc",
@@ -248,8 +248,8 @@
           "grade": "Unique",
           "id": 23010021,
           "name": "Unbound by Genus",
-          "ownedCount": 93,
-          "ownedPercent": 88,
+          "ownedCount": 94,
+          "ownedPercent": 89,
           "statList": [
             {
               "desc": "PvE Damage Boost +1%"
@@ -496,17 +496,7 @@
           "slotPosName": "Bracelet2"
         },
         {
-          "enchantLevel": 4,
-          "exceedLevel": 0,
-          "grade": "Special",
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
-          "id": 310900001,
-          "name": "Clash Rune",
-          "slotPos": 24,
-          "slotPosName": "Rune2"
-        },
-        {
-          "enchantLevel": 4,
+          "enchantLevel": 6,
           "exceedLevel": 0,
           "grade": "Special",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
@@ -514,6 +504,16 @@
           "name": "Clash Rune",
           "slotPos": 23,
           "slotPosName": "Rune1"
+        },
+        {
+          "enchantLevel": 5,
+          "exceedLevel": 0,
+          "grade": "Special",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+          "id": 310900001,
+          "name": "Clash Rune",
+          "slotPos": 24,
+          "slotPosName": "Rune2"
         },
         {
           "enchantLevel": 10,
@@ -2281,7 +2281,7 @@
           },
           {
             "id": "Restoration",
-            "name": "Regeneration",
+            "name": "Restoration",
             "value": "5%",
             "extra": "0%",
             "exceed": false
@@ -3169,89 +3169,9 @@
       }
     },
     {
-      "slot_pos": 24,
-      "slot": {
-        "enchantLevel": 4,
-        "exceedLevel": 0,
-        "grade": "Special",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
-        "id": 310900001,
-        "name": "Clash Rune",
-        "slotPos": 24,
-        "slotPosName": "Rune2"
-      },
-      "data": {
-        "id": 310900001,
-        "name": "Clash Rune",
-        "grade": "Special",
-        "gradeName": "Special",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
-        "level": 40,
-        "levelValue": 4,
-        "enchantLevel": 4,
-        "storable": false,
-        "tradable": false,
-        "tradablePersonal": false,
-        "enchantable": true,
-        "surpassable": false,
-        "decomposable": false,
-        "maxEnchantLevel": 10,
-        "raceName": "All",
-        "categoryName": "Rune",
-        "type": "Accessory",
-        "equipLevel": 10,
-        "subStatCount": 0,
-        "subSkillCountMax": 0,
-        "subStatRandom": false,
-        "mainStats": [
-          {
-            "id": "CombatSpeed",
-            "name": "Combat Speed",
-            "value": "1%",
-            "extra": "0%",
-            "exceed": false
-          },
-          {
-            "id": "DefensePierce",
-            "name": "Penetration",
-            "value": "100",
-            "extra": "0",
-            "exceed": false
-          },
-          {
-            "id": "AdditionalHitRate",
-            "name": "Multi-hit Chance",
-            "value": "1%",
-            "extra": "0%",
-            "exceed": false
-          },
-          {
-            "id": "PvEAmplifyDamage",
-            "name": "PvE Damage Boost",
-            "value": "0.5%",
-            "extra": "1%",
-            "exceed": false
-          },
-          {
-            "id": "PvEDecreaseDamage",
-            "name": "PvE Damage Tolerance",
-            "value": "0.5%",
-            "extra": "2%",
-            "exceed": false
-          }
-        ],
-        "soulBindRate": "100",
-        "sources": [
-          "Reward Chest",
-          "Quest"
-        ],
-        "favorite": false
-      }
-    },
-    {
       "slot_pos": 23,
       "slot": {
-        "enchantLevel": 4,
+        "enchantLevel": 6,
         "exceedLevel": 0,
         "grade": "Special",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
@@ -3267,8 +3187,8 @@
         "gradeName": "Special",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
         "level": 40,
-        "levelValue": 4,
-        "enchantLevel": 4,
+        "levelValue": 6,
+        "enchantLevel": 6,
         "storable": false,
         "tradable": false,
         "tradablePersonal": false,
@@ -3295,12 +3215,12 @@
             "id": "DefensePierce",
             "name": "Penetration",
             "value": "100",
-            "extra": "0",
+            "extra": "100",
             "exceed": false
           },
           {
             "id": "AdditionalHitRate",
-            "name": "Multi-hit Chance",
+            "name": "Multi-Hit Chance",
             "value": "1%",
             "extra": "0%",
             "exceed": false
@@ -3309,14 +3229,94 @@
             "id": "PvEAmplifyDamage",
             "name": "PvE Damage Boost",
             "value": "0.5%",
-            "extra": "1%",
+            "extra": "2%",
             "exceed": false
           },
           {
             "id": "PvEDecreaseDamage",
             "name": "PvE Damage Tolerance",
             "value": "0.5%",
-            "extra": "2%",
+            "extra": "3%",
+            "exceed": false
+          }
+        ],
+        "soulBindRate": "100",
+        "sources": [
+          "Reward Chest",
+          "Quest"
+        ],
+        "favorite": false
+      }
+    },
+    {
+      "slot_pos": 24,
+      "slot": {
+        "enchantLevel": 5,
+        "exceedLevel": 0,
+        "grade": "Special",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+        "id": 310900001,
+        "name": "Clash Rune",
+        "slotPos": 24,
+        "slotPosName": "Rune2"
+      },
+      "data": {
+        "id": 310900001,
+        "name": "Clash Rune",
+        "grade": "Special",
+        "gradeName": "Special",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Rune_R_002.png",
+        "level": 40,
+        "levelValue": 5,
+        "enchantLevel": 5,
+        "storable": false,
+        "tradable": false,
+        "tradablePersonal": false,
+        "enchantable": true,
+        "surpassable": false,
+        "decomposable": false,
+        "maxEnchantLevel": 10,
+        "raceName": "All",
+        "categoryName": "Rune",
+        "type": "Accessory",
+        "equipLevel": 10,
+        "subStatCount": 0,
+        "subSkillCountMax": 0,
+        "subStatRandom": false,
+        "mainStats": [
+          {
+            "id": "CombatSpeed",
+            "name": "Combat Speed",
+            "value": "1%",
+            "extra": "0%",
+            "exceed": false
+          },
+          {
+            "id": "DefensePierce",
+            "name": "Penetration",
+            "value": "100",
+            "extra": "50",
+            "exceed": false
+          },
+          {
+            "id": "AdditionalHitRate",
+            "name": "Multi-Hit Chance",
+            "value": "1%",
+            "extra": "0%",
+            "exceed": false
+          },
+          {
+            "id": "PvEAmplifyDamage",
+            "name": "PvE Damage Boost",
+            "value": "0.5%",
+            "extra": "1.5%",
+            "exceed": false
+          },
+          {
+            "id": "PvEDecreaseDamage",
+            "name": "PvE Damage Tolerance",
+            "value": "0.5%",
+            "extra": "2.5%",
             "exceed": false
           }
         ],
@@ -14421,7 +14421,7 @@
             "col": 8,
             "effectList": [
               {
-                "desc": "Multi-hit Resist +1.5%"
+                "desc": "Multi-Hit Resist +1.5%"
               }
             ],
             "grade": "Unique",
@@ -14561,7 +14561,7 @@
             "col": 2,
             "effectList": [
               {
-                "desc": "Multi-hit Chance +1.5%"
+                "desc": "Multi-Hit Chance +1.5%"
               }
             ],
             "grade": "Unique",
@@ -14721,7 +14721,7 @@
             "col": 14,
             "effectList": [
               {
-                "desc": "Multi-hit Chance +1.5%"
+                "desc": "Multi-Hit Chance +1.5%"
               }
             ],
             "grade": "Unique",
@@ -15085,7 +15085,7 @@
             "col": 14,
             "effectList": [
               {
-                "desc": "Multi-hit Resist +1.5%"
+                "desc": "Multi-Hit Resist +1.5%"
               }
             ],
             "grade": "Unique",
@@ -15137,7 +15137,7 @@
             "col": 2,
             "effectList": [
               {
-                "desc": "Multi-hit Resist +1.5%"
+                "desc": "Multi-Hit Resist +1.5%"
               }
             ],
             "grade": "Unique",
@@ -15225,7 +15225,7 @@
             "col": 8,
             "effectList": [
               {
-                "desc": "Multi-hit Chance +1.5%"
+                "desc": "Multi-Hit Chance +1.5%"
               }
             ],
             "grade": "Unique",
@@ -17145,7 +17145,7 @@
             "desc": "MP +500"
           },
           {
-            "desc": "Multi-hit Resist +4.5%"
+            "desc": "Multi-Hit Resist +4.5%"
           },
           {
             "desc": "Critical Hit Resist +40"
@@ -17157,7 +17157,7 @@
             "desc": "Critical Hit +40"
           },
           {
-            "desc": "Multi-hit Chance +4.5%"
+            "desc": "Multi-Hit Chance +4.5%"
           },
           {
             "desc": "Defense Bonus +210"
