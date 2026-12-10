@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-09T14:46:22+00:00",
+    "captured_at": "2026-12-10T05:40:49+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -966,7 +966,7 @@
         {
           "acquired": 1,
           "category": "Dp",
-          "equip": 0,
+          "equip": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_006.png",
           "id": 16060000,
           "name": "Siphon",
@@ -1026,7 +1026,7 @@
         {
           "acquired": 0,
           "category": "Dp",
-          "equip": 0,
+          "equip": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_017.png",
           "id": 16170000,
           "name": "Command: Proxy",
