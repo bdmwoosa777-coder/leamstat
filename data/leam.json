@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-10T05:40:49+00:00",
+    "captured_at": "2026-12-11T12:00:26+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 206842,
+      "combatPower": 207254,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -175,7 +175,7 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 2914
+          "value": 2928
         }
       ]
     },
@@ -306,8 +306,8 @@
           "id": 55,
           "name": "Ariel",
           "open": 1,
-          "openNodeCount": 87,
-          "openPercent": 57,
+          "openNodeCount": 96,
+          "openPercent": 63,
           "totalNodeCount": 152
         },
         {
@@ -17172,8 +17172,8 @@
         "id": 55,
         "name": "Ariel",
         "open": 1,
-        "openNodeCount": 87,
-        "openPercent": 57,
+        "openNodeCount": 96,
+        "openPercent": 63,
         "totalNodeCount": 152
       },
       "data": {
@@ -17333,7 +17333,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Attack",
             "nodeId": 550002,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -17352,7 +17352,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "PvE Attack, PvE Defense",
             "nodeId": 550003,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -18246,7 +18246,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550079,
-            "open": 0,
+            "open": 1,
             "row": 6,
             "type": "Stat"
           },
@@ -18464,7 +18464,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "PvE Attack, PvE Defense",
             "nodeId": 550094,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -18559,7 +18559,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "PvE Attack, PvE Defense",
             "nodeId": 550084,
-            "open": 0,
+            "open": 1,
             "row": 6,
             "type": "Stat"
           },
@@ -19382,7 +19382,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Accuracy",
             "nodeId": 550154,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -19593,7 +19593,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "PvE Attack, PvE Defense",
             "nodeId": 550169,
-            "open": 0,
+            "open": 1,
             "row": 12,
             "type": "Stat"
           },
@@ -20089,7 +20089,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "PvE Attack, PvE Defense",
             "nodeId": 550202,
-            "open": 0,
+            "open": 1,
             "row": 14,
             "type": "Stat"
           },
@@ -20312,7 +20312,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 550217,
-            "open": 0,
+            "open": 1,
             "row": 15,
             "type": "Stat"
           },
@@ -20569,13 +20569,13 @@
             "desc": "HP +200"
           },
           {
-            "desc": "PvE Attack +51"
+            "desc": "PvE Evasion +80"
           },
           {
-            "desc": "PvE Evasion +75"
+            "desc": "PvE Attack +66"
           },
           {
-            "desc": "MP +100"
+            "desc": "MP +150"
           },
           {
             "desc": "PvE Damage Boost +6%"
@@ -20587,10 +20587,10 @@
             "desc": "Critical Hit +40"
           },
           {
-            "desc": "PvE Defense +330"
+            "desc": "PvE Defense +480"
           },
           {
-            "desc": "Boss Attack +30"
+            "desc": "Boss Attack +33"
           },
           {
             "desc": "Boss Damage Tolerance +4%"
@@ -20599,7 +20599,7 @@
             "desc": "Boss Defense +210"
           },
           {
-            "desc": "PvE Accuracy +70"
+            "desc": "PvE Accuracy +75"
           },
           {
             "desc": "PvE Damage Tolerance +6%"
