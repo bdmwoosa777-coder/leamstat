@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-11T12:00:26+00:00",
+    "captured_at": "2026-12-12T05:49:57+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,14 +18,14 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 207254,
+      "combatPower": 208126,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
       "profileImage": "https://profileimg.plaync.com/game_profile_images/aion2global/images?gameServerKey=2317&charKey=651896046062081606",
       "raceId": 2,
       "raceName": "Asmodians",
-      "regionName": "Dynasty",
+      "regionName": "",
       "serverId": 2317,
       "serverName": "Quai",
       "titleGrade": "Legend",
@@ -180,33 +180,8 @@
       ]
     },
     "title": {
-      "ownedCount": 261,
+      "ownedCount": 262,
       "titleList": [
-        {
-          "equipCategory": "Etc",
-          "equipStatList": [
-            {
-              "desc": "Cooldown Reduction +3%"
-            },
-            {
-              "desc": "HP +900"
-            },
-            {
-              "desc": "Stamina +225"
-            }
-          ],
-          "grade": "Unique",
-          "id": 22010061,
-          "name": "Through Hell and Back",
-          "ownedCount": 82,
-          "ownedPercent": 80,
-          "statList": [
-            {
-              "desc": "Block +10"
-            }
-          ],
-          "totalCount": 102
-        },
         {
           "equipCategory": "Defense",
           "equipStatList": [
@@ -256,6 +231,31 @@
             }
           ],
           "totalCount": 106
+        },
+        {
+          "equipCategory": "Etc",
+          "equipStatList": [
+            {
+              "desc": "Combat Speed +3.5%"
+            },
+            {
+              "desc": "Natural HP Regen +42"
+            },
+            {
+              "desc": "Cooldown Reduction +3.5%"
+            }
+          ],
+          "grade": "Unique",
+          "id": 23050009,
+          "name": "Empty Closet",
+          "ownedCount": 83,
+          "ownedPercent": 81,
+          "statList": [
+            {
+              "desc": "HP +120"
+            }
+          ],
+          "totalCount": 102
         }
       ],
       "totalCount": 307

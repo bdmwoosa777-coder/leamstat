@@ -253,10 +253,6 @@
 Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Accuracy;PvP Accuracy;+45;ед.;PvP Accuracy +45
 Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;Status Effect Chance;Status Effect Chance;+3%;%;Status Effect Chance +3%
 Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Attack;PvP Attack;+24;ед.;PvP Attack +24
-Титулы: экипированные;Etc;Through Hell and Back;Cooldown Reduction;Cooldown Reduction;+3%;%;Cooldown Reduction +3%
-Титулы: экипированные;Etc;Through Hell and Back;HP;HP;+900;ед.;HP +900
-Титулы: экипированные;Etc;Through Hell and Back;Stamina;Stamina;+225;ед.;Stamina +225
-Титулы: коллекционные;Etc;Through Hell and Back;Block;Block;+10;ед.;Block +10
 Титулы: экипированные;Defense;Saint of Altgard;Defense Bonus;Defense Bonus;+300;ед.;Defense Bonus +300
 Титулы: экипированные;Defense;Saint of Altgard;Damage Tolerance;Damage Tolerance;+3%;%;Damage Tolerance +3%
 Титулы: экипированные;Defense;Saint of Altgard;Block;Block;+100;ед.;Block +100
@@ -265,3 +261,7 @@
 Титулы: экипированные;Attack;Unbound by Genus;Attack Bonus;Attack Bonus;+34;ед.;Attack Bonus +34
 Титулы: экипированные;Attack;Unbound by Genus;Critical Hit;Critical Hit;+68;ед.;Critical Hit +68
 Титулы: коллекционные;Attack;Unbound by Genus;PvE Damage Boost;PvE Damage Boost;+1%;%;PvE Damage Boost +1%
+Титулы: экипированные;Etc;Empty Closet;Combat Speed;Combat Speed;+3.5%;%;Combat Speed +3.5%
+Титулы: экипированные;Etc;Empty Closet;Natural HP Regen;Natural HP Regen;+42;ед.;Natural HP Regen +42
+Титулы: экипированные;Etc;Empty Closet;Cooldown Reduction;Cooldown Reduction;+3.5%;%;Cooldown Reduction +3.5%
+Титулы: коллекционные;Etc;Empty Closet;HP;HP;+120;ед.;HP +120
