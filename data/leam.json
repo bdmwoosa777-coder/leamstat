@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-17T05:45:41+00:00",
+    "captured_at": "2026-12-17T22:47:10+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 216599,
+      "combatPower": 225336,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -37,10 +37,10 @@
         {
           "name": "Might",
           "statSecondList": [
-            "Attack increase +11%"
+            "Attack increase +12.7%"
           ],
           "type": "STR",
-          "value": 110
+          "value": 127
         },
         {
           "name": "Dexterity",
@@ -175,12 +175,12 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 2931
+          "value": 2969
         }
       ]
     },
     "title": {
-      "ownedCount": 263,
+      "ownedCount": 268,
       "titleList": [
         {
           "equipCategory": "Defense",
@@ -198,8 +198,8 @@
           "grade": "Unique",
           "id": 22030003,
           "name": "Saint of Altgard",
-          "ownedCount": 85,
-          "ownedPercent": 84,
+          "ownedCount": 86,
+          "ownedPercent": 85,
           "statList": [
             {
               "desc": "MP +20"
@@ -248,8 +248,8 @@
           "grade": "Unique",
           "id": 23050009,
           "name": "Empty Closet",
-          "ownedCount": 84,
-          "ownedPercent": 81,
+          "ownedCount": 88,
+          "ownedPercent": 85,
           "statList": [
             {
               "desc": "HP +120"
@@ -323,9 +323,9 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
           "id": 57,
           "name": "Marchutan",
-          "open": 0,
-          "openNodeCount": 0,
-          "openPercent": 0,
+          "open": 1,
+          "openNodeCount": 4,
+          "openPercent": 3,
           "totalNodeCount": 152
         }
       ]
@@ -338,15 +338,15 @@
           "enchantLevel": 15,
           "exceedLevel": 3,
           "grade": "Unique",
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_WP_L_OR_0041_T06.png",
-          "id": 110630051,
-          "name": "Enraged Kromede Jewel",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_OR_0108_T06.png",
+          "id": 110620003,
+          "name": "Ludra's Abyssal Jade",
           "slotPos": 1,
           "slotPosName": "MainHand"
         },
         {
-          "enchantLevel": 12,
-          "exceedLevel": 0,
+          "enchantLevel": 15,
+          "exceedLevel": 3,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
           "id": 115030053,
@@ -355,7 +355,7 @@
           "slotPosName": "SubHand"
         },
         {
-          "enchantLevel": 11,
+          "enchantLevel": 14,
           "exceedLevel": 0,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
@@ -455,7 +455,7 @@
           "slotPosName": "Earring2"
         },
         {
-          "enchantLevel": 12,
+          "enchantLevel": 13,
           "exceedLevel": 0,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
@@ -485,7 +485,7 @@
           "slotPosName": "Ring2"
         },
         {
-          "enchantLevel": 11,
+          "enchantLevel": 12,
           "exceedLevel": 0,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
@@ -700,7 +700,7 @@
           "id": 16010000,
           "name": "Cold Shock",
           "needLevel": 1,
-          "skillLevel": 16
+          "skillLevel": 15
         },
         {
           "acquired": 1,
@@ -710,7 +710,7 @@
           "id": 16040000,
           "name": "Combustion",
           "needLevel": 1,
-          "skillLevel": 17
+          "skillLevel": 18
         },
         {
           "acquired": 1,
@@ -750,7 +750,7 @@
           "id": 16340000,
           "name": "Rapid Scattershot",
           "needLevel": 1,
-          "skillLevel": 17
+          "skillLevel": 16
         },
         {
           "acquired": 1,
@@ -760,7 +760,7 @@
           "id": 16130000,
           "name": "Summon: Earth Spirit",
           "needLevel": 1,
-          "skillLevel": 16
+          "skillLevel": 15
         },
         {
           "acquired": 1,
@@ -770,7 +770,7 @@
           "id": 16330000,
           "name": "Dimensional Control",
           "needLevel": 1,
-          "skillLevel": 15
+          "skillLevel": 14
         },
         {
           "acquired": 1,
@@ -800,7 +800,7 @@
           "id": 16300000,
           "name": "Elemental Fusion",
           "needLevel": 1,
-          "skillLevel": 17
+          "skillLevel": 18
         },
         {
           "acquired": 1,
@@ -820,7 +820,7 @@
           "id": 16710000,
           "name": "Spirit Strike",
           "needLevel": 1,
-          "skillLevel": 19
+          "skillLevel": 22
         },
         {
           "acquired": 1,
@@ -830,7 +830,7 @@
           "id": 16720000,
           "name": "Spirit Protection",
           "needLevel": 1,
-          "skillLevel": 16
+          "skillLevel": 15
         },
         {
           "acquired": 1,
@@ -840,7 +840,7 @@
           "id": 16730000,
           "name": "Spirit's Descent",
           "needLevel": 1,
-          "skillLevel": 20
+          "skillLevel": 18
         },
         {
           "acquired": 1,
@@ -860,7 +860,7 @@
           "id": 16750000,
           "name": "Spirit Revitalization",
           "needLevel": 1,
-          "skillLevel": 18
+          "skillLevel": 15
         },
         {
           "acquired": 1,
@@ -870,7 +870,7 @@
           "id": 16760000,
           "name": "Mental Focus",
           "needLevel": 1,
-          "skillLevel": 19
+          "skillLevel": 22
         },
         {
           "acquired": 1,
@@ -880,7 +880,7 @@
           "id": 16800000,
           "name": "Consecutive Countercurrent",
           "needLevel": 1,
-          "skillLevel": 15
+          "skillLevel": 13
         },
         {
           "acquired": 1,
@@ -890,7 +890,7 @@
           "id": 16770000,
           "name": "Spirit Communion",
           "needLevel": 1,
-          "skillLevel": 16
+          "skillLevel": 15
         },
         {
           "acquired": 1,
@@ -910,7 +910,7 @@
           "id": 16780000,
           "name": "Element Unification",
           "needLevel": 1,
-          "skillLevel": 18
+          "skillLevel": 19
         },
         {
           "acquired": 1,
@@ -1052,19 +1052,19 @@
         "enchantLevel": 15,
         "exceedLevel": 3,
         "grade": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_WP_L_OR_0041_T06.png",
-        "id": 110630051,
-        "name": "Enraged Kromede Jewel",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_OR_0108_T06.png",
+        "id": 110620003,
+        "name": "Ludra's Abyssal Jade",
         "slotPos": 1,
         "slotPosName": "MainHand"
       },
       "data": {
-        "id": 110630051,
-        "name": "Enraged Kromede Jewel",
+        "id": 110620003,
+        "name": "Ludra's Abyssal Jade",
         "grade": "Unique",
         "gradeName": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_WP_L_OR_0041_T06.png",
-        "level": 86,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_OR_0108_T06.png",
+        "level": 102,
         "levelValue": 15,
         "enchantLevel": 15,
         "storable": true,
@@ -1085,7 +1085,7 @@
         "magicStoneSlotCount": 4,
         "godStoneSlotCount": 1,
         "costumes": [
-          "Pyromancer (Orb)"
+          "Cursed Dragonscale (Orb)"
         ],
         "subStatCount": 3,
         "subSkillCountMax": 3,
@@ -1094,9 +1094,9 @@
           {
             "id": "WeaponFixingDamage",
             "name": "Attack",
-            "minValue": "265",
-            "value": "530",
-            "extra": "146",
+            "minValue": "315",
+            "value": "630",
+            "extra": "174",
             "exceed": false
           },
           {
@@ -1114,73 +1114,63 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "96.4",
+        "soulBindRate": "98.1",
         "subStats": [
           {
             "id": "AmplifyAllDamage",
             "name": "Damage Boost",
-            "value": "6.9%",
+            "value": "7.3%",
             "added": false
           },
           {
             "id": "STR",
             "name": "Might",
-            "value": "31",
+            "value": "32",
             "added": false
           },
           {
             "id": "CombatSpeed",
             "name": "Combat Speed",
-            "value": "12.1%",
+            "value": "12.9%",
             "added": false
           }
         ],
         "magicStoneStat": [
           {
-            "id": "Evasion",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-            "value": "+10",
-            "name": "Evasion Bonus",
+            "id": "MPMax",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+65",
+            "name": "MP",
             "grade": "Legend",
             "slotPos": 0
           },
           {
             "id": "Block",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-            "value": "+15",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+13",
             "name": "Block",
-            "grade": "Legend",
+            "grade": "Rare",
             "slotPos": 1
           },
           {
-            "id": "MPMax",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-            "value": "+30",
-            "name": "MP",
-            "grade": "Rare",
+            "id": "WeaponFixingDamage",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+2",
+            "name": "Attack",
+            "grade": "Common",
             "slotPos": 2
           },
           {
-            "id": "WeaponFixingDamage",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-            "value": "+10",
-            "name": "Attack",
-            "grade": "Unique",
-            "slotPos": 3
-          }
-        ],
-        "godStoneStat": [
-          {
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Godstone_WP_r_011.png",
-            "name": "Theostone: Zikel's Vestige",
-            "desc": "Has a 1% chance to deal 5000 Fire damage to a single target on attack\nEffect Activation Cooldown: 1s\nOnly one Theostone's effect applies when identical Theostones are engraved.",
+            "id": "Critical",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+9",
+            "name": "Critical Hit",
             "grade": "Rare",
-            "slotPos": 0
+            "slotPos": 3
           }
         ],
         "sources": [
           "Reward Chest",
-          "Expedition",
           "Sanctuary"
         ],
         "favorite": false
@@ -1189,8 +1179,8 @@
     {
       "slot_pos": 2,
       "slot": {
-        "enchantLevel": 12,
-        "exceedLevel": 0,
+        "enchantLevel": 15,
+        "exceedLevel": 3,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
         "id": 115030053,
@@ -1205,8 +1195,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
         "level": 86,
-        "levelValue": 12,
-        "enchantLevel": 12,
+        "levelValue": 15,
+        "enchantLevel": 15,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -1229,7 +1219,7 @@
             "id": "WeaponFixingDamage",
             "name": "Attack",
             "value": "177",
-            "extra": "116",
+            "extra": "146",
             "exceed": false
           },
           {
@@ -1328,7 +1318,7 @@
     {
       "slot_pos": 5,
       "slot": {
-        "enchantLevel": 11,
+        "enchantLevel": 14,
         "exceedLevel": 0,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
@@ -1344,8 +1334,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
         "level": 86,
-        "levelValue": 11,
-        "enchantLevel": 11,
+        "levelValue": 14,
+        "enchantLevel": 14,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -1370,23 +1360,23 @@
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "637",
-            "extra": "275",
+            "extra": "350",
             "exceed": false
           },
           {
             "id": "HPMax",
             "name": "HP",
             "value": "344",
-            "extra": "220",
+            "extra": "283",
             "exceed": false
           }
         ],
-        "soulBindRate": "81.8",
+        "soulBindRate": "95.4",
         "subStats": [
           {
             "id": "WeaponFixingDamage",
             "name": "Attack",
-            "value": "24",
+            "value": "30",
             "added": false
           },
           {
@@ -1510,34 +1500,34 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "97.3",
+        "soulBindRate": "89.1",
         "subStats": [
           {
             "id": "DecreaseDamage",
             "name": "Damage Tolerance",
-            "value": "10.8%",
+            "value": "10.9%",
             "added": false
           },
           {
-            "id": "WeaponAccuracy",
-            "name": "Accuracy",
-            "value": "54",
+            "id": "DamageRatio",
+            "name": "Attack increase",
+            "value": "2.1%",
             "added": false
           }
         ],
         "subSkills": [
           {
-            "id": 16750000,
+            "id": 16710000,
             "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_011.png",
-            "name": "Spirit Revitalization",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_004.png",
+            "name": "Spirit Strike",
             "added": false
           },
           {
-            "id": 16730000,
+            "id": 16760000,
             "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_003.png",
-            "name": "Spirit's Descent",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_006.png",
+            "name": "Mental Focus",
             "added": false
           }
         ],
@@ -1639,12 +1629,12 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "85.5",
+        "soulBindRate": "89.5",
         "subStats": [
           {
-            "id": "AmplifyHpHealGet",
-            "name": "Incoming Heal",
-            "value": "16.8%",
+            "id": "Critical",
+            "name": "Critical Hit",
+            "value": "34",
             "added": false
           }
         ],
@@ -1769,12 +1759,12 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "82.3",
+        "soulBindRate": "88.6",
         "subStats": [
           {
             "id": "Critical",
             "name": "Critical Hit",
-            "value": "25",
+            "value": "27",
             "added": false
           },
           {
@@ -1897,29 +1887,28 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "94.2",
+        "soulBindRate": "84.2",
         "subStats": [
           {
-            "id": "WeaponAccuracy",
-            "name": "Accuracy",
-            "value": "35",
+            "id": "Critical",
+            "name": "Critical Hit",
+            "value": "25",
             "added": false
           },
           {
             "id": "CombatSpeed",
             "name": "Combat Speed",
-            "value": "6.8%",
+            "value": "6.9%",
+            "added": false
+          },
+          {
+            "id": "Perfect",
+            "name": "Perfect Chance",
+            "value": "3.1%",
             "added": false
           }
         ],
         "subSkills": [
-          {
-            "id": 16750000,
-            "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_011.png",
-            "name": "Spirit Revitalization",
-            "added": false
-          },
           {
             "id": 16710000,
             "level": 1,
@@ -2026,12 +2015,12 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "75.4",
+        "soulBindRate": "94.6",
         "subStats": [
           {
             "id": "Perfect",
             "name": "Perfect Chance",
-            "value": "3.5%",
+            "value": "4%",
             "added": false
           }
         ],
@@ -2044,17 +2033,17 @@
             "added": false
           },
           {
-            "id": 16770000,
+            "id": 16760000,
             "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_007.png",
-            "name": "Spirit Communion",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_006.png",
+            "name": "Mental Focus",
             "added": false
           },
           {
-            "id": 16720000,
+            "id": 16710000,
             "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_002.png",
-            "name": "Spirit Protection",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_004.png",
+            "name": "Spirit Strike",
             "added": false
           }
         ],
@@ -2156,12 +2145,18 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "76.9",
+        "soulBindRate": "90",
         "subStats": [
           {
-            "id": "WeaponAccuracy",
-            "name": "Accuracy",
-            "value": "30",
+            "id": "Critical",
+            "name": "Critical Hit",
+            "value": "32",
+            "added": false
+          },
+          {
+            "id": "WeaponFixingDamage",
+            "name": "Attack",
+            "value": "19",
             "added": false
           }
         ],
@@ -2174,17 +2169,10 @@
             "added": false
           },
           {
-            "id": 16750000,
+            "id": 16760000,
             "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_011.png",
-            "name": "Spirit Revitalization",
-            "added": false
-          },
-          {
-            "id": 16730000,
-            "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_003.png",
-            "name": "Spirit's Descent",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_006.png",
+            "name": "Mental Focus",
             "added": false
           }
         ],
@@ -2359,7 +2347,7 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "89.9",
+        "soulBindRate": "98.2",
         "subStats": [
           {
             "id": "CombatSpeed",
@@ -2370,7 +2358,7 @@
           {
             "id": "Critical",
             "name": "Critical Hit",
-            "value": "48",
+            "value": "51",
             "added": false
           }
         ],
@@ -2488,34 +2476,34 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "74.3",
+        "soulBindRate": "92.3",
         "subStats": [
           {
             "id": "STR",
             "name": "Might",
-            "value": "13",
+            "value": "16",
             "added": false
           },
           {
             "id": "Critical",
             "name": "Critical Hit",
-            "value": "36",
+            "value": "41",
             "added": false
           }
         ],
         "subSkills": [
           {
-            "id": 16800000,
-            "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_013.png",
-            "name": "Consecutive Countercurrent",
-            "added": false
-          },
-          {
             "id": 16760000,
             "level": 1,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_006.png",
             "name": "Mental Focus",
+            "added": false
+          },
+          {
+            "id": 16710000,
+            "level": 1,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_004.png",
+            "name": "Spirit Strike",
             "added": false
           }
         ],
@@ -2564,7 +2552,7 @@
     {
       "slot_pos": 11,
       "slot": {
-        "enchantLevel": 12,
+        "enchantLevel": 13,
         "exceedLevel": 0,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
@@ -2580,8 +2568,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
         "level": 86,
-        "levelValue": 12,
-        "enchantLevel": 12,
+        "levelValue": 13,
+        "enchantLevel": 13,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -2606,23 +2594,23 @@
             "id": "WeaponFixingDamage",
             "name": "Attack",
             "value": "111",
-            "extra": "57",
+            "extra": "62",
             "exceed": false
           },
           {
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "265",
-            "extra": "145",
+            "extra": "158",
             "exceed": false
           }
         ],
-        "soulBindRate": "83.3",
+        "soulBindRate": "86.3",
         "subStats": [
           {
-            "id": "WeaponAccuracy",
-            "name": "Accuracy",
-            "value": "49",
+            "id": "WeaponFixingDamage",
+            "name": "Attack",
+            "value": "26",
             "added": false
           }
         ],
@@ -2635,17 +2623,17 @@
             "added": false
           },
           {
-            "id": 16800000,
-            "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_013.png",
-            "name": "Consecutive Countercurrent",
-            "added": false
-          },
-          {
             "id": 16740000,
             "level": 1,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_012.png",
             "name": "Corrode",
+            "added": false
+          },
+          {
+            "id": 16780000,
+            "level": 1,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_008.png",
+            "name": "Element Unification",
             "added": false
           }
         ],
@@ -2744,35 +2732,33 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "90.9",
+        "soulBindRate": "92.8",
         "subStats": [
           {
             "id": "WeaponFixingDamage",
             "name": "Attack",
-            "value": "24",
+            "value": "27",
+            "added": false
+          },
+          {
+            "id": "Critical",
+            "name": "Critical Hit",
+            "value": "38",
+            "added": false
+          },
+          {
+            "id": "STR",
+            "name": "Might",
+            "value": "13",
             "added": false
           }
         ],
         "subSkills": [
           {
-            "id": 16130000,
+            "id": 16040000,
             "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_013.png",
-            "name": "Summon: Earth Spirit",
-            "added": false
-          },
-          {
-            "id": 16340000,
-            "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_034.png",
-            "name": "Rapid Scattershot",
-            "added": false
-          },
-          {
-            "id": 16330000,
-            "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_033.png",
-            "name": "Dimensional Control",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_004.png",
+            "name": "Combustion",
             "added": false
           }
         ],
@@ -2871,12 +2857,12 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "89.5",
+        "soulBindRate": "93.7",
         "subStats": [
           {
             "id": "Critical",
             "name": "Critical Hit",
-            "value": "34",
+            "value": "36",
             "added": false
           }
         ],
@@ -2896,10 +2882,10 @@
             "added": false
           },
           {
-            "id": 16010000,
+            "id": 16300000,
             "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_001.png",
-            "name": "Cold Shock",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_030.png",
+            "name": "Elemental Fusion",
             "added": false
           }
         ],
@@ -2948,7 +2934,7 @@
     {
       "slot_pos": 15,
       "slot": {
-        "enchantLevel": 11,
+        "enchantLevel": 12,
         "exceedLevel": 0,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
@@ -2964,8 +2950,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
         "level": 51,
-        "levelValue": 11,
-        "enchantLevel": 11,
+        "levelValue": 12,
+        "enchantLevel": 12,
         "storable": false,
         "tradable": false,
         "tradablePersonal": false,
@@ -2986,14 +2972,14 @@
             "id": "WeaponFixingDamage",
             "name": "Attack",
             "value": "65",
-            "extra": "31",
+            "extra": "34",
             "exceed": false
           },
           {
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "156",
-            "extra": "77",
+            "extra": "84",
             "exceed": false
           }
         ],
@@ -24058,9 +24044,9 @@
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
         "id": 57,
         "name": "Marchutan",
-        "open": 0,
-        "openNodeCount": 0,
-        "openPercent": 0,
+        "open": 1,
+        "openNodeCount": 4,
+        "openPercent": 3,
         "totalNodeCount": 152
       },
       "data": {
@@ -25854,7 +25840,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570127,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -26069,7 +26055,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Block",
             "nodeId": 570142,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -26097,7 +26083,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 570128,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -26306,7 +26292,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Restoration",
             "nodeId": 570157,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -27439,7 +27425,20 @@
           }
         ],
         "openSkillEffectList": [],
-        "openStatEffectList": []
+        "openStatEffectList": [
+          {
+            "desc": "Accuracy Bonus +5"
+          },
+          {
+            "desc": "Restoration +1%"
+          },
+          {
+            "desc": "Block +5"
+          },
+          {
+            "desc": "Defense Bonus +30"
+          }
+        ]
       }
     }
   ],
