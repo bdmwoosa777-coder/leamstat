@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-16T06:57:51+00:00",
+    "captured_at": "2026-12-17T05:45:41+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 208294,
+      "combatPower": 216599,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -180,7 +180,7 @@
       ]
     },
     "title": {
-      "ownedCount": 262,
+      "ownedCount": 263,
       "titleList": [
         {
           "equipCategory": "Defense",
@@ -199,13 +199,13 @@
           "id": 22030003,
           "name": "Saint of Altgard",
           "ownedCount": 85,
-          "ownedPercent": 86,
+          "ownedPercent": 84,
           "statList": [
             {
               "desc": "MP +20"
             }
           ],
-          "totalCount": 99
+          "totalCount": 101
         },
         {
           "equipCategory": "Attack",
@@ -224,13 +224,13 @@
           "id": 23010021,
           "name": "Unbound by Genus",
           "ownedCount": 94,
-          "ownedPercent": 89,
+          "ownedPercent": 87,
           "statList": [
             {
               "desc": "PvE Damage Boost +1%"
             }
           ],
-          "totalCount": 106
+          "totalCount": 108
         },
         {
           "equipCategory": "Etc",
@@ -248,17 +248,17 @@
           "grade": "Unique",
           "id": 23050009,
           "name": "Empty Closet",
-          "ownedCount": 83,
+          "ownedCount": 84,
           "ownedPercent": 81,
           "statList": [
             {
               "desc": "HP +120"
             }
           ],
-          "totalCount": 102
+          "totalCount": 104
         }
       ],
-      "totalCount": 307
+      "totalCount": 313
     },
     "ranking": {
       "rankingList": null
@@ -317,6 +317,15 @@
           "open": 1,
           "openNodeCount": 54,
           "openPercent": 36,
+          "totalNodeCount": 152
+        },
+        {
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+          "id": 57,
+          "name": "Marchutan",
+          "open": 0,
+          "openNodeCount": 0,
+          "openPercent": 0,
           "totalNodeCount": 152
         }
       ]
@@ -720,7 +729,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_011.png",
           "id": 16110000,
           "name": "Summon: Water Spirit",
-          "needLevel": 3,
+          "needLevel": 1,
           "skillLevel": 14
         },
         {
@@ -730,7 +739,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_014.png",
           "id": 16140000,
           "name": "Jointstrike: Curse",
-          "needLevel": 4,
+          "needLevel": 1,
           "skillLevel": 15
         },
         {
@@ -740,7 +749,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_034.png",
           "id": 16340000,
           "name": "Rapid Scattershot",
-          "needLevel": 5,
+          "needLevel": 1,
           "skillLevel": 17
         },
         {
@@ -750,7 +759,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_013.png",
           "id": 16130000,
           "name": "Summon: Earth Spirit",
-          "needLevel": 7,
+          "needLevel": 1,
           "skillLevel": 16
         },
         {
@@ -760,7 +769,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_033.png",
           "id": 16330000,
           "name": "Dimensional Control",
-          "needLevel": 8,
+          "needLevel": 1,
           "skillLevel": 15
         },
         {
@@ -770,7 +779,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_012.png",
           "id": 16120000,
           "name": "Summon: Wind Spirit",
-          "needLevel": 10,
+          "needLevel": 1,
           "skillLevel": 3
         },
         {
@@ -780,7 +789,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_007.png",
           "id": 16070000,
           "name": "Soul's Cry",
-          "needLevel": 12,
+          "needLevel": 1,
           "skillLevel": 1
         },
         {
@@ -790,7 +799,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_030.png",
           "id": 16300000,
           "name": "Elemental Fusion",
-          "needLevel": 14,
+          "needLevel": 1,
           "skillLevel": 17
         },
         {
@@ -800,7 +809,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
           "id": 16200000,
           "name": "Defiance",
-          "needLevel": 16,
+          "needLevel": 1,
           "skillLevel": 2
         },
         {
@@ -820,7 +829,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_002.png",
           "id": 16720000,
           "name": "Spirit Protection",
-          "needLevel": 6,
+          "needLevel": 1,
           "skillLevel": 16
         },
         {
@@ -830,7 +839,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_003.png",
           "id": 16730000,
           "name": "Spirit's Descent",
-          "needLevel": 9,
+          "needLevel": 1,
           "skillLevel": 20
         },
         {
@@ -840,7 +849,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_012.png",
           "id": 16740000,
           "name": "Corrode",
-          "needLevel": 11,
+          "needLevel": 1,
           "skillLevel": 18
         },
         {
@@ -850,7 +859,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_011.png",
           "id": 16750000,
           "name": "Spirit Revitalization",
-          "needLevel": 13,
+          "needLevel": 1,
           "skillLevel": 18
         },
         {
@@ -860,7 +869,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_006.png",
           "id": 16760000,
           "name": "Mental Focus",
-          "needLevel": 15,
+          "needLevel": 1,
           "skillLevel": 19
         },
         {
@@ -870,7 +879,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_013.png",
           "id": 16800000,
           "name": "Consecutive Countercurrent",
-          "needLevel": 17,
+          "needLevel": 1,
           "skillLevel": 15
         },
         {
@@ -880,7 +889,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_007.png",
           "id": 16770000,
           "name": "Spirit Communion",
-          "needLevel": 21,
+          "needLevel": 1,
           "skillLevel": 16
         },
         {
@@ -890,7 +899,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
           "id": 16790000,
           "name": "Revitalization Contract",
-          "needLevel": 23,
+          "needLevel": 1,
           "skillLevel": 12
         },
         {
@@ -900,7 +909,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_008.png",
           "id": 16780000,
           "name": "Element Unification",
-          "needLevel": 25,
+          "needLevel": 1,
           "skillLevel": 18
         },
         {
@@ -910,8 +919,8 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_024.png",
           "id": 16240000,
           "name": "Jointstrike: Destructive Attack",
-          "needLevel": 22,
-          "skillLevel": 13
+          "needLevel": 1,
+          "skillLevel": 20
         },
         {
           "acquired": 1,
@@ -920,7 +929,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_019.png",
           "id": 16190000,
           "name": "Enhance: Spirit's Benediction",
-          "needLevel": 22,
+          "needLevel": 1,
           "skillLevel": 20
         },
         {
@@ -930,7 +939,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_037.png",
           "id": 16370000,
           "name": "Flame Blessing",
-          "needLevel": 22,
+          "needLevel": 1,
           "skillLevel": 20
         },
         {
@@ -940,7 +949,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_025.png",
           "id": 16250000,
           "name": "Summon: Ancient Spirit",
-          "needLevel": 22,
+          "needLevel": 1,
           "skillLevel": 20
         },
         {
@@ -950,7 +959,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_015.png",
           "id": 16150000,
           "name": "Jointstrike: Corrode",
-          "needLevel": 22,
+          "needLevel": 1,
           "skillLevel": 20
         },
         {
@@ -960,7 +969,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_036.png",
           "id": 16360000,
           "name": "Kaisinel's Power",
-          "needLevel": 22,
+          "needLevel": 1,
           "skillLevel": 0
         },
         {
@@ -970,7 +979,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_006.png",
           "id": 16060000,
           "name": "Siphon",
-          "needLevel": 22,
+          "needLevel": 1,
           "skillLevel": 0
         },
         {
@@ -980,7 +989,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_008.png",
           "id": 16080000,
           "name": "Cry of Terror",
-          "needLevel": 22,
+          "needLevel": 1,
           "skillLevel": 0
         },
         {
@@ -990,7 +999,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_022.png",
           "id": 16220000,
           "name": "Cursed Cloud",
-          "needLevel": 22,
+          "needLevel": 1,
           "skillLevel": 0
         },
         {
@@ -1000,7 +1009,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_023.png",
           "id": 16230000,
           "name": "Seize Magic",
-          "needLevel": 22,
+          "needLevel": 1,
           "skillLevel": 0
         },
         {
@@ -1010,7 +1019,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_026.png",
           "id": 16260000,
           "name": "Magic Block",
-          "needLevel": 22,
+          "needLevel": 1,
           "skillLevel": 0
         },
         {
@@ -1020,7 +1029,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_003.png",
           "id": 16700000,
           "name": "Assault Terror",
-          "needLevel": 22,
+          "needLevel": 1,
           "skillLevel": 0
         },
         {
@@ -1030,7 +1039,7 @@
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_017.png",
           "id": 16170000,
           "name": "Command: Proxy",
-          "needLevel": 22,
+          "needLevel": 1,
           "skillLevel": 0
         }
       ]
@@ -24041,6 +24050,3396 @@
             "desc": "PvP Attack +24"
           }
         ]
+      }
+    },
+    {
+      "board_id": 57,
+      "summary": {
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_Weapon_Sword_1H.png",
+        "id": 57,
+        "name": "Marchutan",
+        "open": 0,
+        "openNodeCount": 0,
+        "openPercent": 0,
+        "totalNodeCount": 152
+      },
+      "data": {
+        "nodeList": [
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [
+              {
+                "desc": "Weapon Damage Boost +1.5%"
+              }
+            ],
+            "grade": "Unique",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
+            "name": "Weapon Damage Boost",
+            "nodeId": 570008,
+            "open": 0,
+            "row": 1,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570009,
+            "open": 0,
+            "row": 1,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570010,
+            "open": 0,
+            "row": 1,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570011,
+            "open": 0,
+            "row": 1,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              },
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Attack, Block",
+            "nodeId": 570012,
+            "open": 0,
+            "row": 1,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570013,
+            "open": 0,
+            "row": 1,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570014,
+            "open": 0,
+            "row": 1,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [
+              {
+                "desc": "Weapon Damage Tolerance +1.5%"
+              }
+            ],
+            "grade": "Unique",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
+            "name": "Weapon Damage Tolerance",
+            "nodeId": 570015,
+            "open": 0,
+            "row": 1,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [
+              {
+                "desc": "Weapon Damage Boost +1.5%"
+              }
+            ],
+            "grade": "Unique",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
+            "name": "Weapon Damage Boost",
+            "nodeId": 570001,
+            "open": 0,
+            "row": 1,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570002,
+            "open": 0,
+            "row": 1,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [
+              {
+                "desc": "Endurance +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Endurance",
+            "nodeId": 570003,
+            "open": 0,
+            "row": 1,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570004,
+            "open": 0,
+            "row": 1,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570005,
+            "open": 0,
+            "row": 1,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570006,
+            "open": 0,
+            "row": 1,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570007,
+            "open": 0,
+            "row": 1,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570024,
+            "open": 0,
+            "row": 2,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570025,
+            "open": 0,
+            "row": 2,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570026,
+            "open": 0,
+            "row": 2,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570027,
+            "open": 0,
+            "row": 2,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570028,
+            "open": 0,
+            "row": 2,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570029,
+            "open": 0,
+            "row": 2,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570030,
+            "open": 0,
+            "row": 2,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570031,
+            "open": 0,
+            "row": 3,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570016,
+            "open": 0,
+            "row": 2,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570017,
+            "open": 0,
+            "row": 2,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570018,
+            "open": 0,
+            "row": 2,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570019,
+            "open": 0,
+            "row": 2,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570020,
+            "open": 0,
+            "row": 2,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [
+              {
+                "desc": "Endurance Penetration +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Endurance Penetration",
+            "nodeId": 570021,
+            "open": 0,
+            "row": 2,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570022,
+            "open": 0,
+            "row": 2,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570023,
+            "open": 0,
+            "row": 2,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570040,
+            "open": 0,
+            "row": 3,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [
+              {
+                "desc": "Endurance Penetration +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Endurance Penetration",
+            "nodeId": 570041,
+            "open": 0,
+            "row": 3,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570042,
+            "open": 0,
+            "row": 3,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              },
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Block, Critical Hit",
+            "nodeId": 570043,
+            "open": 0,
+            "row": 3,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570044,
+            "open": 0,
+            "row": 3,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [
+              {
+                "desc": "Restoration Penetration +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Restoration Penetration",
+            "nodeId": 570045,
+            "open": 0,
+            "row": 3,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570046,
+            "open": 0,
+            "row": 4,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570047,
+            "open": 0,
+            "row": 4,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              },
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Defense, Critical Hit",
+            "nodeId": 570032,
+            "open": 0,
+            "row": 3,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570033,
+            "open": 0,
+            "row": 3,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              },
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Defense, Accuracy",
+            "nodeId": 570034,
+            "open": 0,
+            "row": 3,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570035,
+            "open": 0,
+            "row": 3,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570036,
+            "open": 0,
+            "row": 3,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570037,
+            "open": 0,
+            "row": 3,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570038,
+            "open": 0,
+            "row": 3,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              },
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Attack, Critical Hit Resist",
+            "nodeId": 570039,
+            "open": 0,
+            "row": 3,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570056,
+            "open": 0,
+            "row": 4,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570057,
+            "open": 0,
+            "row": 4,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570058,
+            "open": 0,
+            "row": 4,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570059,
+            "open": 0,
+            "row": 4,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570060,
+            "open": 0,
+            "row": 4,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570061,
+            "open": 0,
+            "row": 5,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570062,
+            "open": 0,
+            "row": 5,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570063,
+            "open": 0,
+            "row": 5,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570048,
+            "open": 0,
+            "row": 4,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570049,
+            "open": 0,
+            "row": 4,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570050,
+            "open": 0,
+            "row": 4,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              },
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Attack, Critical Hit Resist",
+            "nodeId": 570051,
+            "open": 0,
+            "row": 4,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570052,
+            "open": 0,
+            "row": 4,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570053,
+            "open": 0,
+            "row": 4,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570054,
+            "open": 0,
+            "row": 4,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570055,
+            "open": 0,
+            "row": 4,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [
+              {
+                "desc": "HP increase +1%"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Increases Max HP",
+            "nodeId": 570072,
+            "open": 0,
+            "row": 5,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570073,
+            "open": 0,
+            "row": 5,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570074,
+            "open": 0,
+            "row": 5,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570075,
+            "open": 0,
+            "row": 5,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [
+              {
+                "desc": "Restoration +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Restoration",
+            "nodeId": 570076,
+            "open": 0,
+            "row": 6,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570077,
+            "open": 0,
+            "row": 6,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570078,
+            "open": 0,
+            "row": 6,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570079,
+            "open": 0,
+            "row": 6,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [
+              {
+                "desc": "HP increase +1%"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Increases Max HP",
+            "nodeId": 570064,
+            "open": 0,
+            "row": 5,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570065,
+            "open": 0,
+            "row": 5,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570066,
+            "open": 0,
+            "row": 5,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570067,
+            "open": 0,
+            "row": 5,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570068,
+            "open": 0,
+            "row": 5,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [
+              {
+                "desc": "Endurance +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Endurance",
+            "nodeId": 570069,
+            "open": 0,
+            "row": 5,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570070,
+            "open": 0,
+            "row": 5,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570071,
+            "open": 0,
+            "row": 5,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570088,
+            "open": 0,
+            "row": 6,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570089,
+            "open": 0,
+            "row": 6,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              },
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Defense, Critical Hit",
+            "nodeId": 570090,
+            "open": 0,
+            "row": 6,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570091,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570092,
+            "open": 0,
+            "row": 7,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              },
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Attack, Block",
+            "nodeId": 570093,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570094,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [
+              {
+                "desc": "Restoration Penetration +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Restoration Penetration",
+            "nodeId": 570095,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570080,
+            "open": 0,
+            "row": 6,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570081,
+            "open": 0,
+            "row": 6,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570082,
+            "open": 0,
+            "row": 6,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570083,
+            "open": 0,
+            "row": 6,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570084,
+            "open": 0,
+            "row": 6,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570085,
+            "open": 0,
+            "row": 6,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570086,
+            "open": 0,
+            "row": 6,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570087,
+            "open": 0,
+            "row": 6,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570104,
+            "open": 0,
+            "row": 7,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570105,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [
+              {
+                "desc": "Weapon Damage Tolerance +1.5%"
+              }
+            ],
+            "grade": "Unique",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
+            "name": "Weapon Damage Tolerance",
+            "nodeId": 570106,
+            "open": 0,
+            "row": 8,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570107,
+            "open": 0,
+            "row": 8,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570108,
+            "open": 0,
+            "row": 8,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570109,
+            "open": 0,
+            "row": 8,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570110,
+            "open": 0,
+            "row": 8,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570111,
+            "open": 0,
+            "row": 8,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570096,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              },
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Accuracy, Critical Hit Resist",
+            "nodeId": 570097,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570098,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570099,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              },
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Defense, Accuracy",
+            "nodeId": 570100,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570101,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570102,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [
+              {
+                "desc": "Restoration +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Restoration",
+            "nodeId": 570103,
+            "open": 0,
+            "row": 7,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [
+              {
+                "desc": "Weapon Damage Tolerance +1.5%"
+              }
+            ],
+            "grade": "Unique",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
+            "name": "Weapon Damage Tolerance",
+            "nodeId": 570120,
+            "open": 0,
+            "row": 8,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570121,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570122,
+            "open": 0,
+            "row": 9,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [
+              {
+                "desc": "Endurance +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Endurance",
+            "nodeId": 570123,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570124,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570125,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              },
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Defense, Critical Hit",
+            "nodeId": 570126,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570127,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570112,
+            "open": 0,
+            "row": 8,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [
+              {
+                "desc": ""
+              }
+            ],
+            "grade": "None",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Start_Sprite.png",
+            "name": "Marchutan - Start",
+            "nodeId": 570113,
+            "open": 0,
+            "row": 8,
+            "type": "Start"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570114,
+            "open": 0,
+            "row": 8,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570115,
+            "open": 0,
+            "row": 8,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570116,
+            "open": 0,
+            "row": 8,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570117,
+            "open": 0,
+            "row": 8,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570118,
+            "open": 0,
+            "row": 8,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570119,
+            "open": 0,
+            "row": 8,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              },
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Attack, Critical Hit Resist",
+            "nodeId": 570136,
+            "open": 0,
+            "row": 10,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570137,
+            "open": 0,
+            "row": 10,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570138,
+            "open": 0,
+            "row": 10,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570139,
+            "open": 0,
+            "row": 10,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570140,
+            "open": 0,
+            "row": 10,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570141,
+            "open": 0,
+            "row": 10,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570142,
+            "open": 0,
+            "row": 10,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570143,
+            "open": 0,
+            "row": 10,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570128,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              },
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Attack, Critical Hit Resist",
+            "nodeId": 570129,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570130,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [
+              {
+                "desc": "Endurance Penetration +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Endurance Penetration",
+            "nodeId": 570131,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570132,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              },
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Defense, Accuracy",
+            "nodeId": 570133,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570134,
+            "open": 0,
+            "row": 9,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570135,
+            "open": 0,
+            "row": 9,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570152,
+            "open": 0,
+            "row": 11,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570153,
+            "open": 0,
+            "row": 11,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              },
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Attack, Block",
+            "nodeId": 570154,
+            "open": 0,
+            "row": 11,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570155,
+            "open": 0,
+            "row": 11,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570156,
+            "open": 0,
+            "row": 11,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [
+              {
+                "desc": "Restoration +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Restoration",
+            "nodeId": 570157,
+            "open": 0,
+            "row": 11,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570158,
+            "open": 0,
+            "row": 11,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570159,
+            "open": 0,
+            "row": 11,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570144,
+            "open": 0,
+            "row": 10,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570145,
+            "open": 0,
+            "row": 10,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570146,
+            "open": 0,
+            "row": 10,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570147,
+            "open": 0,
+            "row": 10,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570148,
+            "open": 0,
+            "row": 10,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570149,
+            "open": 0,
+            "row": 10,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [
+              {
+                "desc": "Endurance +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Endurance",
+            "nodeId": 570150,
+            "open": 0,
+            "row": 10,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570151,
+            "open": 0,
+            "row": 11,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570168,
+            "open": 0,
+            "row": 12,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570169,
+            "open": 0,
+            "row": 12,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570170,
+            "open": 0,
+            "row": 12,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570171,
+            "open": 0,
+            "row": 12,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570172,
+            "open": 0,
+            "row": 12,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570173,
+            "open": 0,
+            "row": 12,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570174,
+            "open": 0,
+            "row": 12,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              },
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Accuracy, Critical Hit Resist",
+            "nodeId": 570175,
+            "open": 0,
+            "row": 12,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570160,
+            "open": 0,
+            "row": 11,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570161,
+            "open": 0,
+            "row": 11,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [
+              {
+                "desc": "HP increase +1%"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Increases Max HP",
+            "nodeId": 570162,
+            "open": 0,
+            "row": 11,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570163,
+            "open": 0,
+            "row": 11,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570164,
+            "open": 0,
+            "row": 11,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570165,
+            "open": 0,
+            "row": 11,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570166,
+            "open": 0,
+            "row": 12,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570167,
+            "open": 0,
+            "row": 12,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570184,
+            "open": 0,
+            "row": 13,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [
+              {
+                "desc": "Restoration Penetration +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Restoration Penetration",
+            "nodeId": 570185,
+            "open": 0,
+            "row": 13,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570186,
+            "open": 0,
+            "row": 13,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [
+              {
+                "desc": "HP increase +1%"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Increases Max HP",
+            "nodeId": 570187,
+            "open": 0,
+            "row": 13,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570188,
+            "open": 0,
+            "row": 13,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570189,
+            "open": 0,
+            "row": 13,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570190,
+            "open": 0,
+            "row": 13,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570191,
+            "open": 0,
+            "row": 13,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570176,
+            "open": 0,
+            "row": 12,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570177,
+            "open": 0,
+            "row": 12,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570178,
+            "open": 0,
+            "row": 12,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570179,
+            "open": 0,
+            "row": 12,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570180,
+            "open": 0,
+            "row": 12,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [
+              {
+                "desc": "Endurance Penetration +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Endurance Penetration",
+            "nodeId": 570181,
+            "open": 0,
+            "row": 13,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570182,
+            "open": 0,
+            "row": 13,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              },
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Block, Critical Hit",
+            "nodeId": 570183,
+            "open": 0,
+            "row": 13,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570200,
+            "open": 0,
+            "row": 14,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570201,
+            "open": 0,
+            "row": 14,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570202,
+            "open": 0,
+            "row": 14,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570203,
+            "open": 0,
+            "row": 14,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570204,
+            "open": 0,
+            "row": 14,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [
+              {
+                "desc": "Restoration Penetration +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Restoration Penetration",
+            "nodeId": 570205,
+            "open": 0,
+            "row": 14,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570206,
+            "open": 0,
+            "row": 14,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570207,
+            "open": 0,
+            "row": 14,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              },
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Defense, Critical Hit",
+            "nodeId": 570192,
+            "open": 0,
+            "row": 13,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570193,
+            "open": 0,
+            "row": 13,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              },
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Attack, Block",
+            "nodeId": 570194,
+            "open": 0,
+            "row": 13,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [
+              {
+                "desc": "HP +100"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Max HP",
+            "nodeId": 570195,
+            "open": 0,
+            "row": 13,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570196,
+            "open": 0,
+            "row": 14,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570197,
+            "open": 0,
+            "row": 14,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570198,
+            "open": 0,
+            "row": 14,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570199,
+            "open": 0,
+            "row": 14,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 6,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570216,
+            "open": 0,
+            "row": 15,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 7,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Defense",
+            "nodeId": 570217,
+            "open": 0,
+            "row": 15,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 8,
+            "effectList": [
+              {
+                "desc": "Weapon Damage Boost +1.5%"
+              }
+            ],
+            "grade": "Unique",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
+            "name": "Weapon Damage Boost",
+            "nodeId": 570218,
+            "open": 0,
+            "row": 15,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 9,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570219,
+            "open": 0,
+            "row": 15,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 10,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570220,
+            "open": 0,
+            "row": 15,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 11,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570221,
+            "open": 0,
+            "row": 15,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 12,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570222,
+            "open": 0,
+            "row": 15,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [
+              {
+                "desc": "Restoration +1%"
+              }
+            ],
+            "grade": "Legend",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
+            "name": "Restoration",
+            "nodeId": 570223,
+            "open": 0,
+            "row": 15,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 13,
+            "effectList": [
+              {
+                "desc": "Block +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Block",
+            "nodeId": 570208,
+            "open": 0,
+            "row": 14,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [],
+            "grade": "None",
+            "icon": "",
+            "name": "",
+            "nodeId": 570209,
+            "open": 0,
+            "row": 14,
+            "type": "None"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570210,
+            "open": 0,
+            "row": 14,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 1,
+            "effectList": [
+              {
+                "desc": "Weapon Damage Tolerance +1.5%"
+              }
+            ],
+            "grade": "Unique",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
+            "name": "Weapon Damage Tolerance",
+            "nodeId": 570211,
+            "open": 0,
+            "row": 15,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 2,
+            "effectList": [
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Accuracy",
+            "nodeId": 570212,
+            "open": 0,
+            "row": 15,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 3,
+            "effectList": [
+              {
+                "desc": "Critical Hit +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit",
+            "nodeId": 570213,
+            "open": 0,
+            "row": 15,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 4,
+            "effectList": [
+              {
+                "desc": "Defense Bonus +30"
+              },
+              {
+                "desc": "Accuracy Bonus +5"
+              }
+            ],
+            "grade": "Rare",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
+            "name": "Defense, Accuracy",
+            "nodeId": 570214,
+            "open": 0,
+            "row": 15,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 5,
+            "effectList": [
+              {
+                "desc": "Critical Hit Resist +5"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Critical Hit Resist",
+            "nodeId": 570215,
+            "open": 0,
+            "row": 15,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 14,
+            "effectList": [
+              {
+                "desc": "Attack Bonus +3"
+              }
+            ],
+            "grade": "Common",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
+            "name": "Attack",
+            "nodeId": 570224,
+            "open": 0,
+            "row": 15,
+            "type": "Stat"
+          },
+          {
+            "boardId": 57,
+            "col": 15,
+            "effectList": [
+              {
+                "desc": "Weapon Damage Boost +1.5%"
+              }
+            ],
+            "grade": "Unique",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
+            "name": "Weapon Damage Boost",
+            "nodeId": 570225,
+            "open": 0,
+            "row": 15,
+            "type": "Stat"
+          }
+        ],
+        "openSkillEffectList": [],
+        "openStatEffectList": []
       }
     }
   ],

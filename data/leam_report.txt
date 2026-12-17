@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-16T06:57:51+00:00
+Время запроса: 2026-12-17T05:45:41+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 208294
+Боевая мощь: 216599
 Сервер: Quai
 ID сервера: 2317
 
@@ -434,7 +434,7 @@ Passive | Consecutive Countercurrent | ур. 15 | установлен: нет
 Passive | Spirit Communion | ур. 16 | установлен: нет
 Passive | Revitalization Contract | ур. 12 | установлен: нет
 Passive | Element Unification | ур. 18 | установлен: нет
-Dp | Jointstrike: Destructive Attack | ур. 13 | установлен: да
+Dp | Jointstrike: Destructive Attack | ур. 20 | установлен: да
 Dp | Enhance: Spirit's Benediction | ур. 20 | установлен: да
 Dp | Flame Blessing | ур. 20 | установлен: да
 Dp | Summon: Ancient Spirit | ур. 20 | установлен: да
@@ -1822,6 +1822,235 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R15/C14 PvP Attack (Stat) PvP Attack +3
   [ОТКРЫТ] R15/C15 PvP Damage Tolerance (Stat) PvP Damage Tolerance +1.5%
   Все открытые бонусы характеристик: HP +300 | PvP Damage Boost +3% | PvP Defense +300 | PvP Critical Hit Resist +20 | PvP Critical Hit +40 | MP +100 | PvP Damage Tolerance +6% | PvP Evasion +27 | PvP Accuracy +45 | Status Effect Chance +3% | PvP Attack +24
+  Все открытые бонусы навыков: 
+
+[Marchutan] 0/152 (ID=57)
+  [закрыт] R1/C1 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
+  [закрыт] R1/C2 Defense (Stat) Defense Bonus +30
+  [закрыт] R1/C3 Endurance (Stat) Endurance +1%
+  [закрыт] R1/C4  (None) 
+  [закрыт] R1/C5  (None) 
+  [закрыт] R1/C6  (None) 
+  [закрыт] R1/C7 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R1/C8 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
+  [закрыт] R1/C9 Attack (Stat) Attack Bonus +3
+  [закрыт] R1/C10  (None) 
+  [закрыт] R1/C11 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R1/C12 Attack, Block (Stat) Attack Bonus +3, Block +5
+  [закрыт] R1/C13 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R1/C14 Block (Stat) Block +5
+  [закрыт] R1/C15 Weapon Damage Tolerance (Stat) Weapon Damage Tolerance +1.5%
+  [закрыт] R2/C1 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R2/C2  (None) 
+  [закрыт] R2/C3 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R2/C4 Attack (Stat) Attack Bonus +3
+  [закрыт] R2/C5  (None) 
+  [закрыт] R2/C6 Endurance Penetration (Stat) Endurance Penetration +1%
+  [закрыт] R2/C7 Attack (Stat) Attack Bonus +3
+  [закрыт] R2/C8  (None) 
+  [закрыт] R2/C9 Defense (Stat) Defense Bonus +30
+  [закрыт] R2/C10 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R2/C11 Max HP (Stat) HP +100
+  [закрыт] R2/C12  (None) 
+  [закрыт] R2/C13 Attack (Stat) Attack Bonus +3
+  [закрыт] R2/C14  (None) 
+  [закрыт] R2/C15 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R3/C1 Max HP (Stat) HP +100
+  [закрыт] R3/C2 Defense, Critical Hit (Stat) Defense Bonus +30, Critical Hit +5
+  [закрыт] R3/C3  (None) 
+  [закрыт] R3/C4 Defense, Accuracy (Stat) Defense Bonus +30, Accuracy Bonus +5
+  [закрыт] R3/C5 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R3/C6 Defense (Stat) Defense Bonus +30
+  [закрыт] R3/C7  (None) 
+  [закрыт] R3/C8 Block (Stat) Block +5
+  [закрыт] R3/C9 Attack, Critical Hit Resist (Stat) Attack Bonus +3, Critical Hit Resist +5
+  [закрыт] R3/C10  (None) 
+  [закрыт] R3/C11 Endurance Penetration (Stat) Endurance Penetration +1%
+  [закрыт] R3/C12 Defense (Stat) Defense Bonus +30
+  [закрыт] R3/C13 Block, Critical Hit (Stat) Block +5, Critical Hit +5
+  [закрыт] R3/C14 Max HP (Stat) HP +100
+  [закрыт] R3/C15 Restoration Penetration (Stat) Restoration Penetration +1%
+  [закрыт] R4/C1  (None) 
+  [закрыт] R4/C2 Block (Stat) Block +5
+  [закрыт] R4/C3 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R4/C4 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R4/C5  (None) 
+  [закрыт] R4/C6 Attack, Critical Hit Resist (Stat) Attack Bonus +3, Critical Hit Resist +5
+  [закрыт] R4/C7 Max HP (Stat) HP +100
+  [закрыт] R4/C8 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R4/C9  (None) 
+  [закрыт] R4/C10  (None) 
+  [закрыт] R4/C11  (None) 
+  [закрыт] R4/C12 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R4/C13  (None) 
+  [закрыт] R4/C14 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R4/C15  (None) 
+  [закрыт] R5/C1  (None) 
+  [закрыт] R5/C2 Defense (Stat) Defense Bonus +30
+  [закрыт] R5/C3  (None) 
+  [закрыт] R5/C4 Increases Max HP (Stat) HP increase +1%
+  [закрыт] R5/C5 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R5/C6 Block (Stat) Block +5
+  [закрыт] R5/C7  (None) 
+  [закрыт] R5/C8 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R5/C9 Endurance (Stat) Endurance +1%
+  [закрыт] R5/C10 Max HP (Stat) HP +100
+  [закрыт] R5/C11 Attack (Stat) Attack Bonus +3
+  [закрыт] R5/C12 Increases Max HP (Stat) HP increase +1%
+  [закрыт] R5/C13  (None) 
+  [закрыт] R5/C14 Block (Stat) Block +5
+  [закрыт] R5/C15  (None) 
+  [закрыт] R6/C1 Restoration (Stat) Restoration +1%
+  [закрыт] R6/C2 Attack (Stat) Attack Bonus +3
+  [закрыт] R6/C3 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R6/C4  (None) 
+  [закрыт] R6/C5 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R6/C6  (None) 
+  [закрыт] R6/C7  (None) 
+  [закрыт] R6/C8  (None) 
+  [закрыт] R6/C9 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R6/C10  (None) 
+  [закрыт] R6/C11 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R6/C12  (None) 
+  [закрыт] R6/C13 Defense (Stat) Defense Bonus +30
+  [закрыт] R6/C14 Max HP (Stat) HP +100
+  [закрыт] R6/C15 Defense, Critical Hit (Stat) Defense Bonus +30, Critical Hit +5
+  [закрыт] R7/C1 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R7/C2  (None) 
+  [закрыт] R7/C3 Attack, Block (Stat) Attack Bonus +3, Block +5
+  [закрыт] R7/C4 Block (Stat) Block +5
+  [закрыт] R7/C5 Restoration Penetration (Stat) Restoration Penetration +1%
+  [закрыт] R7/C6 Max HP (Stat) HP +100
+  [закрыт] R7/C7 Accuracy, Critical Hit Resist (Stat) Accuracy Bonus +5, Critical Hit Resist +5
+  [закрыт] R7/C8 Attack (Stat) Attack Bonus +3
+  [закрыт] R7/C9 Block (Stat) Block +5
+  [закрыт] R7/C10 Defense, Accuracy (Stat) Defense Bonus +30, Accuracy Bonus +5
+  [закрыт] R7/C11 Max HP (Stat) HP +100
+  [закрыт] R7/C12 Block (Stat) Block +5
+  [закрыт] R7/C13 Restoration (Stat) Restoration +1%
+  [закрыт] R7/C14  (None) 
+  [закрыт] R7/C15 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R8/C1 Weapon Damage Tolerance (Stat) Weapon Damage Tolerance +1.5%
+  [закрыт] R8/C2  (None) 
+  [закрыт] R8/C3  (None) 
+  [закрыт] R8/C4 Defense (Stat) Defense Bonus +30
+  [закрыт] R8/C5  (None) 
+  [закрыт] R8/C6 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R8/C7  (None) 
+  [закрыт] R8/C8 Marchutan - Start (Start) 
+  [закрыт] R8/C9  (None) 
+  [закрыт] R8/C10 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R8/C11  (None) 
+  [закрыт] R8/C12 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R8/C13  (None) 
+  [закрыт] R8/C14  (None) 
+  [закрыт] R8/C15 Weapon Damage Tolerance (Stat) Weapon Damage Tolerance +1.5%
+  [закрыт] R9/C1 Block (Stat) Block +5
+  [закрыт] R9/C2  (None) 
+  [закрыт] R9/C3 Endurance (Stat) Endurance +1%
+  [закрыт] R9/C4 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R9/C5 Max HP (Stat) HP +100
+  [закрыт] R9/C6 Defense, Critical Hit (Stat) Defense Bonus +30, Critical Hit +5
+  [закрыт] R9/C7 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R9/C8 Defense (Stat) Defense Bonus +30
+  [закрыт] R9/C9 Attack, Critical Hit Resist (Stat) Attack Bonus +3, Critical Hit Resist +5
+  [закрыт] R9/C10 Max HP (Stat) HP +100
+  [закрыт] R9/C11 Endurance Penetration (Stat) Endurance Penetration +1%
+  [закрыт] R9/C12 Attack (Stat) Attack Bonus +3
+  [закрыт] R9/C13 Defense, Accuracy (Stat) Defense Bonus +30, Accuracy Bonus +5
+  [закрыт] R9/C14  (None) 
+  [закрыт] R9/C15 Block (Stat) Block +5
+  [закрыт] R10/C1 Attack, Critical Hit Resist (Stat) Attack Bonus +3, Critical Hit Resist +5
+  [закрыт] R10/C2 Max HP (Stat) HP +100
+  [закрыт] R10/C3 Attack (Stat) Attack Bonus +3
+  [закрыт] R10/C4  (None) 
+  [закрыт] R10/C5 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R10/C6  (None) 
+  [закрыт] R10/C7 Block (Stat) Block +5
+  [закрыт] R10/C8  (None) 
+  [закрыт] R10/C9  (None) 
+  [закрыт] R10/C10  (None) 
+  [закрыт] R10/C11 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R10/C12  (None) 
+  [закрыт] R10/C13 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R10/C14 Defense (Stat) Defense Bonus +30
+  [закрыт] R10/C15 Endurance (Stat) Endurance +1%
+  [закрыт] R11/C1  (None) 
+  [закрыт] R11/C2 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R11/C3  (None) 
+  [закрыт] R11/C4 Attack, Block (Stat) Attack Bonus +3, Block +5
+  [закрыт] R11/C5 Defense (Stat) Defense Bonus +30
+  [закрыт] R11/C6 Max HP (Stat) HP +100
+  [закрыт] R11/C7 Restoration (Stat) Restoration +1%
+  [закрыт] R11/C8 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R11/C9  (None) 
+  [закрыт] R11/C10 Block (Stat) Block +5
+  [закрыт] R11/C11 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R11/C12 Increases Max HP (Stat) HP increase +1%
+  [закрыт] R11/C13  (None) 
+  [закрыт] R11/C14 Attack (Stat) Attack Bonus +3
+  [закрыт] R11/C15  (None) 
+  [закрыт] R12/C1  (None) 
+  [закрыт] R12/C2 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R12/C3  (None) 
+  [закрыт] R12/C4 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R12/C5  (None) 
+  [закрыт] R12/C6  (None) 
+  [закрыт] R12/C7  (None) 
+  [закрыт] R12/C8 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R12/C9 Max HP (Stat) HP +100
+  [закрыт] R12/C10 Accuracy, Critical Hit Resist (Stat) Accuracy Bonus +5, Critical Hit Resist +5
+  [закрыт] R12/C11  (None) 
+  [закрыт] R12/C12 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R12/C13 Block (Stat) Block +5
+  [закрыт] R12/C14 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R12/C15  (None) 
+  [закрыт] R13/C1 Endurance Penetration (Stat) Endurance Penetration +1%
+  [закрыт] R13/C2 Max HP (Stat) HP +100
+  [закрыт] R13/C3 Block, Critical Hit (Stat) Block +5, Critical Hit +5
+  [закрыт] R13/C4 Attack (Stat) Attack Bonus +3
+  [закрыт] R13/C5 Restoration Penetration (Stat) Restoration Penetration +1%
+  [закрыт] R13/C6  (None) 
+  [закрыт] R13/C7 Increases Max HP (Stat) HP increase +1%
+  [закрыт] R13/C8 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R13/C9  (None) 
+  [закрыт] R13/C10 Attack (Stat) Attack Bonus +3
+  [закрыт] R13/C11 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R13/C12 Defense, Critical Hit (Stat) Defense Bonus +30, Critical Hit +5
+  [закрыт] R13/C13  (None) 
+  [закрыт] R13/C14 Attack, Block (Stat) Attack Bonus +3, Block +5
+  [закрыт] R13/C15 Max HP (Stat) HP +100
+  [закрыт] R14/C1 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R14/C2  (None) 
+  [закрыт] R14/C3 Defense (Stat) Defense Bonus +30
+  [закрыт] R14/C4  (None) 
+  [закрыт] R14/C5 Max HP (Stat) HP +100
+  [закрыт] R14/C6 Block (Stat) Block +5
+  [закрыт] R14/C7 Attack (Stat) Attack Bonus +3
+  [закрыт] R14/C8  (None) 
+  [закрыт] R14/C9 Defense (Stat) Defense Bonus +30
+  [закрыт] R14/C10 Restoration Penetration (Stat) Restoration Penetration +1%
+  [закрыт] R14/C11  (None) 
+  [закрыт] R14/C12 Defense (Stat) Defense Bonus +30
+  [закрыт] R14/C13 Block (Stat) Block +5
+  [закрыт] R14/C14  (None) 
+  [закрыт] R14/C15 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R15/C1 Weapon Damage Tolerance (Stat) Weapon Damage Tolerance +1.5%
+  [закрыт] R15/C2 Accuracy (Stat) Accuracy Bonus +5
+  [закрыт] R15/C3 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R15/C4 Defense, Accuracy (Stat) Defense Bonus +30, Accuracy Bonus +5
+  [закрыт] R15/C5 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R15/C6  (None) 
+  [закрыт] R15/C7 Defense (Stat) Defense Bonus +30
+  [закрыт] R15/C8 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
+  [закрыт] R15/C9 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R15/C10  (None) 
+  [закрыт] R15/C11  (None) 
+  [закрыт] R15/C12  (None) 
+  [закрыт] R15/C13 Restoration (Stat) Restoration +1%
+  [закрыт] R15/C14 Attack (Stat) Attack Bonus +3
+  [закрыт] R15/C15 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
+  Все открытые бонусы характеристик: 
   Все открытые бонусы навыков: 
 
 === ОШИБКИ API / НЕПОЛНЫЕ ДАННЫЕ ===
