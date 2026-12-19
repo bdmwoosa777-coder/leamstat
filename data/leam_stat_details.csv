@@ -1,15 +1,18 @@
 ﻿Источник;Слот/таблица;Предмет/титул;ID параметра;Параметр;Значение;Единица;Описание
-Вещи: основные;MainHand;Ludra's Abyssal Jade;WeaponFixingDamage [диапазон];Attack;315–630;;Диапазон 315–630, не суммируется как плоский бонус
-Вещи: прибавка от усиления;MainHand;Ludra's Abyssal Jade;WeaponFixingDamage [усиление];Attack (усиление);174;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;MainHand;Ludra's Abyssal Jade;WeaponAccuracy;Accuracy;50;ед.;
-Вещи: основные;MainHand;Ludra's Abyssal Jade;Critical;Critical Hit;150;ед.;
-Вещи: случайные;MainHand;Ludra's Abyssal Jade;AmplifyAllDamage;Damage Boost;7.3%;%;
-Вещи: случайные;MainHand;Ludra's Abyssal Jade;STR;Might;32;ед.;
-Вещи: случайные;MainHand;Ludra's Abyssal Jade;CombatSpeed;Combat Speed;12.9%;%;
-Манастоуны;MainHand;Ludra's Abyssal Jade;MPMax;MP;+65;ед.;
-Манастоуны;MainHand;Ludra's Abyssal Jade;Block;Block;+13;ед.;
-Манастоуны;MainHand;Ludra's Abyssal Jade;WeaponFixingDamage;Attack;+2;ед.;
-Манастоуны;MainHand;Ludra's Abyssal Jade;Critical;Critical Hit;+9;ед.;
+Вещи: основные;MainHand;Ancient Spirit Orb;WeaponFixingDamage [диапазон];Attack;340–680;;Диапазон 340–680, не суммируется как плоский бонус
+Вещи: прибавка от усиления;MainHand;Ancient Spirit Orb;WeaponFixingDamage [усиление];Attack (усиление);266;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;MainHand;Ancient Spirit Orb;WeaponAccuracy;Accuracy;50;ед.;
+Вещи: основные;MainHand;Ancient Spirit Orb;Critical;Critical Hit;150;ед.;
+Вещи: случайные;MainHand;Ancient Spirit Orb;AmplifyAllDamage;Damage Boost;8.3%;%;
+Вещи: случайные;MainHand;Ancient Spirit Orb;STR;Might;40;ед.;
+Вещи: случайные;MainHand;Ancient Spirit Orb;CombatSpeed;Combat Speed;14.5%;%;
+Вещи: случайные;MainHand;Ancient Spirit Orb;AmplifyWeaponDamage;Weapon Damage Boost;11%;%;
+Вещи: случайные;MainHand;Ancient Spirit Orb;Critical;Critical Hit;85;ед.;
+Манастоуны;MainHand;Ancient Spirit Orb;Accuracy;Accuracy Bonus;+7;ед.;
+Манастоуны;MainHand;Ancient Spirit Orb;MPMax;MP;+30;ед.;
+Манастоуны;MainHand;Ancient Spirit Orb;Block;Block;+10;ед.;
+Манастоуны;MainHand;Ancient Spirit Orb;Evasion;Evasion Bonus;+15;ед.;
+Манастоуны;MainHand;Ancient Spirit Orb;WeaponFixingDamage;Attack;+10;ед.;
 Вещи: основные;SubHand;Nuakum Guard;WeaponFixingDamage;Attack;177;ед.;
 Вещи: прибавка от усиления;SubHand;Nuakum Guard;WeaponFixingDamage [усиление];Attack (усиление);146;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;SubHand;Nuakum Guard;WeaponAccuracy;Accuracy;50;ед.;
@@ -98,16 +101,16 @@
 Вещи: прибавка от усиления;Belt;Noble Belt;HPMax [усиление];HP (усиление);500;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Belt;Noble Belt;HpPotionRate;HP Potion Recovery increase;30%;%;
 Вещи: основные;Belt;Noble Belt;Restoration;Restoration;5%;%;
-Вещи: основные;Necklace;Enraged Kromede Necklace;WeaponFixingDamage;Attack;133;ед.;
-Вещи: прибавка от усиления;Necklace;Enraged Kromede Necklace;WeaponFixingDamage [усиление];Attack (усиление);62;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;Necklace;Enraged Kromede Necklace;ArmorDefense;Defense;318;ед.;
-Вещи: прибавка от усиления;Necklace;Enraged Kromede Necklace;ArmorDefense [усиление];Defense (усиление);158;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: случайные;Necklace;Enraged Kromede Necklace;CombatSpeed;Combat Speed;4.1%;%;
-Вещи: случайные;Necklace;Enraged Kromede Necklace;Critical;Critical Hit;51;ед.;
-Манастоуны;Necklace;Enraged Kromede Necklace;Evasion;Evasion Bonus;+7;ед.;
-Манастоуны;Necklace;Enraged Kromede Necklace;WeaponFixingDamage;Attack;+3;ед.;
-Манастоуны;Necklace;Enraged Kromede Necklace;Accuracy;Accuracy Bonus;+7;ед.;
-Манастоуны;Necklace;Enraged Kromede Necklace;WeaponFixingDamage;Attack;+3;ед.;
+Вещи: основные;Necklace;Afflicted Bakarma Necklace;WeaponFixingDamage;Attack;151;ед.;
+Вещи: прибавка от усиления;Necklace;Afflicted Bakarma Necklace;WeaponFixingDamage [усиление];Attack (усиление);70;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Necklace;Afflicted Bakarma Necklace;ArmorDefense;Defense;363;ед.;
+Вещи: прибавка от усиления;Necklace;Afflicted Bakarma Necklace;ArmorDefense [усиление];Defense (усиление);181;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: случайные;Necklace;Afflicted Bakarma Necklace;CombatSpeed;Combat Speed;4.3%;%;
+Вещи: случайные;Necklace;Afflicted Bakarma Necklace;Critical;Critical Hit;54;ед.;
+Манастоуны;Necklace;Afflicted Bakarma Necklace;Block;Block;+9;ед.;
+Манастоуны;Necklace;Afflicted Bakarma Necklace;WeaponFixingDamage;Attack;+8;ед.;
+Манастоуны;Necklace;Afflicted Bakarma Necklace;ArmorDefense;Defense;+75;ед.;
+Манастоуны;Necklace;Afflicted Bakarma Necklace;Block;Block;+9;ед.;
 Вещи: основные;Earring2;Enraged Kromede Earrings;WeaponFixingDamage;Attack;111;ед.;
 Вещи: прибавка от усиления;Earring2;Enraged Kromede Earrings;WeaponFixingDamage [усиление];Attack (усиление);57;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Earring2;Enraged Kromede Earrings;ArmorDefense;Defense;265;ед.;
@@ -118,15 +121,15 @@
 Манастоуны;Earring2;Enraged Kromede Earrings;WeaponFixingDamage;Attack;+3;ед.;
 Манастоуны;Earring2;Enraged Kromede Earrings;Accuracy;Accuracy Bonus;+5;ед.;
 Манастоуны;Earring2;Enraged Kromede Earrings;Critical;Critical Hit;+7;ед.;
-Вещи: основные;Earring1;Enraged Kromede Earrings;WeaponFixingDamage;Attack;111;ед.;
-Вещи: прибавка от усиления;Earring1;Enraged Kromede Earrings;WeaponFixingDamage [усиление];Attack (усиление);62;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;Earring1;Enraged Kromede Earrings;ArmorDefense;Defense;265;ед.;
-Вещи: прибавка от усиления;Earring1;Enraged Kromede Earrings;ArmorDefense [усиление];Defense (усиление);158;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: случайные;Earring1;Enraged Kromede Earrings;WeaponFixingDamage;Attack;26;ед.;
-Манастоуны;Earring1;Enraged Kromede Earrings;CriticalResist;Critical Hit Resist;+5;ед.;
-Манастоуны;Earring1;Enraged Kromede Earrings;Critical;Critical Hit;+7;ед.;
-Манастоуны;Earring1;Enraged Kromede Earrings;WeaponFixingDamage;Attack;+3;ед.;
-Манастоуны;Earring1;Enraged Kromede Earrings;Critical;Critical Hit;+5;ед.;
+Вещи: основные;Earring1;Afflicted Bakarma Earrings;WeaponFixingDamage;Attack;126;ед.;
+Вещи: прибавка от усиления;Earring1;Afflicted Bakarma Earrings;WeaponFixingDamage [усиление];Attack (усиление);70;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Earring1;Afflicted Bakarma Earrings;ArmorDefense;Defense;303;ед.;
+Вещи: прибавка от усиления;Earring1;Afflicted Bakarma Earrings;ArmorDefense [усиление];Defense (усиление);181;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: случайные;Earring1;Afflicted Bakarma Earrings;WeaponFixingDamage;Attack;26;ед.;
+Манастоуны;Earring1;Afflicted Bakarma Earrings;MPMax;MP;+40;ед.;
+Манастоуны;Earring1;Afflicted Bakarma Earrings;WeaponFixingDamage;Attack;+2;ед.;
+Манастоуны;Earring1;Afflicted Bakarma Earrings;WeaponFixingDamage;Attack;+4;ед.;
+Манастоуны;Earring1;Afflicted Bakarma Earrings;Block;Block;+13;ед.;
 Вещи: основные;Ring1;Enraged Kromede Ring;WeaponFixingDamage;Attack;88;ед.;
 Вещи: прибавка от усиления;Ring1;Enraged Kromede Ring;WeaponFixingDamage [усиление];Attack (усиление);62;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Ring1;Enraged Kromede Ring;ArmorDefense;Defense;212;ед.;
@@ -138,15 +141,11 @@
 Манастоуны;Ring1;Enraged Kromede Ring;Block;Block;+7;ед.;
 Манастоуны;Ring1;Enraged Kromede Ring;WeaponFixingDamage;Attack;+1;ед.;
 Манастоуны;Ring1;Enraged Kromede Ring;WeaponFixingDamage;Attack;+3;ед.;
-Вещи: основные;Ring2;Enraged Kromede Ring;WeaponFixingDamage;Attack;88;ед.;
-Вещи: прибавка от усиления;Ring2;Enraged Kromede Ring;WeaponFixingDamage [усиление];Attack (усиление);62;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;Ring2;Enraged Kromede Ring;ArmorDefense;Defense;212;ед.;
-Вещи: прибавка от усиления;Ring2;Enraged Kromede Ring;ArmorDefense [усиление];Defense (усиление);158;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: случайные;Ring2;Enraged Kromede Ring;Critical;Critical Hit;36;ед.;
-Манастоуны;Ring2;Enraged Kromede Ring;Critical;Critical Hit;+7;ед.;
-Манастоуны;Ring2;Enraged Kromede Ring;CriticalResist;Critical Hit Resist;+7;ед.;
-Манастоуны;Ring2;Enraged Kromede Ring;Critical;Critical Hit;+7;ед.;
-Манастоуны;Ring2;Enraged Kromede Ring;MPMax;MP;+30;ед.;
+Вещи: основные;Ring2;Afflicted Bakarma Ring;WeaponFixingDamage;Attack;101;ед.;
+Вещи: прибавка от усиления;Ring2;Afflicted Bakarma Ring;WeaponFixingDamage [усиление];Attack (усиление);70;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Ring2;Afflicted Bakarma Ring;ArmorDefense;Defense;242;ед.;
+Вещи: прибавка от усиления;Ring2;Afflicted Bakarma Ring;ArmorDefense [усиление];Defense (усиление);181;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: случайные;Ring2;Afflicted Bakarma Ring;Critical;Critical Hit;36;ед.;
 Вещи: основные;Bracelet1;Ascension Bracelet;WeaponFixingDamage;Attack;65;ед.;
 Вещи: прибавка от усиления;Bracelet1;Ascension Bracelet;WeaponFixingDamage [усиление];Attack (усиление);34;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Bracelet1;Ascension Bracelet;ArmorDefense;Defense;156;ед.;
@@ -246,21 +245,28 @@
 Даэванион: бонусы открытых узлов;Ariel;Открытые узлы;Boss Defense;Boss Defense;+240;ед.;Boss Defense +240
 Даэванион: бонусы открытых узлов;Ariel;Открытые узлы;PvE Accuracy;PvE Accuracy;+75;ед.;PvE Accuracy +75
 Даэванион: бонусы открытых узлов;Ariel;Открытые узлы;PvE Damage Tolerance;PvE Damage Tolerance;+6%;%;PvE Damage Tolerance +6%
-Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;HP;HP;+300;ед.;HP +300
-Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Damage Boost;PvP Damage Boost;+3%;%;PvP Damage Boost +3%
-Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Defense;PvP Defense;+300;ед.;PvP Defense +300
-Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Critical Hit Resist;PvP Critical Hit Resist;+20;ед.;PvP Critical Hit Resist +20
-Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Critical Hit;PvP Critical Hit;+40;ед.;PvP Critical Hit +40
+Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;HP;HP;+400;ед.;HP +400
+Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Damage Boost;PvP Damage Boost;+6%;%;PvP Damage Boost +6%
+Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Defense;PvP Defense;+330;ед.;PvP Defense +330
+Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;Status Effect Resist;Status Effect Resist;+2%;%;Status Effect Resist +2%
+Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Critical Hit Resist;PvP Critical Hit Resist;+35;ед.;PvP Critical Hit Resist +35
+Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Critical Hit;PvP Critical Hit;+45;ед.;PvP Critical Hit +45
 Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;MP;MP;+100;ед.;MP +100
 Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Damage Tolerance;PvP Damage Tolerance;+6%;%;PvP Damage Tolerance +6%
-Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Evasion;PvP Evasion;+27;ед.;PvP Evasion +27
-Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Accuracy;PvP Accuracy;+45;ед.;PvP Accuracy +45
-Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;Status Effect Chance;Status Effect Chance;+3%;%;Status Effect Chance +3%
-Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Attack;PvP Attack;+24;ед.;PvP Attack +24
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Accuracy Bonus;Accuracy Bonus;+5;ед.;Accuracy Bonus +5
+Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Evasion;PvP Evasion;+33;ед.;PvP Evasion +33
+Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Accuracy;PvP Accuracy;+55;ед.;PvP Accuracy +55
+Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;Status Effect Chance;Status Effect Chance;+4%;%;Status Effect Chance +4%
+Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Attack;PvP Attack;+33;ед.;PvP Attack +33
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;HP;HP;+100;ед.;HP +100
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Accuracy Bonus;Accuracy Bonus;+15;ед.;Accuracy Bonus +15
 Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Restoration;Restoration;+1%;%;Restoration +1%
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Critical Hit Resist;Critical Hit Resist;+15;ед.;Critical Hit Resist +15
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Weapon Damage Boost;Weapon Damage Boost;+1.5%;%;Weapon Damage Boost +1.5%
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;HP increase;HP increase;+1%;%;HP increase +1%
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Attack Bonus;Attack Bonus;+6;ед.;Attack Bonus +6
 Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Block;Block;+5;ед.;Block +5
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Defense Bonus;Defense Bonus;+30;ед.;Defense Bonus +30
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Critical Hit;Critical Hit;+10;ед.;Critical Hit +10
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Defense Bonus;Defense Bonus;+90;ед.;Defense Bonus +90
 Титулы: экипированные;Defense;Saint of Altgard;Defense Bonus;Defense Bonus;+300;ед.;Defense Bonus +300
 Титулы: экипированные;Defense;Saint of Altgard;Damage Tolerance;Damage Tolerance;+3%;%;Damage Tolerance +3%
 Титулы: экипированные;Defense;Saint of Altgard;Block;Block;+100;ед.;Block +100

@@ -1,14 +1,14 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-18T20:29:41+00:00
+Время запроса: 2026-12-19T11:57:09+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 225336
+Боевая мощь: 236694
 Сервер: Quai
 ID сервера: 2317
 
 === ХАРАКТЕРИСТИКИ ПЕРСОНАЖА ===
-Might: 127 | Attack increase +12.7%
+Might: 135 | Attack increase +13.5%
 Dexterity: 65 | Evasion increase +6.5%, Block increase +6.5%, Critical Hit Resist increase +6.5%
 Intelligence: 0
 Constitution: 46 | HP increase +4.6%
@@ -24,26 +24,32 @@ Death [Triniel]: 46 | Critical Hit increase +4.6%, Restoration Penetration +4.6%
 Wisdom [Lumiel]: 55 | MP Cost -5.5%, Double Chance +5.5%
 Destiny [Marchutan]: 59 | MP increase +5.9%, Endurance +5.9%
 Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
-아이템레벨: 2969
+아이템레벨: 3063
 
 === ВЕЩИ: ПОЛНЫЕ СЛУЧАЙНЫЕ ХАРАКТЕРИСТИКИ И КАМНИ ===
 
-[MainHand] Ludra's Abyssal Jade +15 (Прорыв 3)
-  Привязка души: 98.1%
+[MainHand] Ancient Spirit Orb +20 (Прорыв 2)
+  Привязка души: 100%
   Основные:
-    Attack: 315–630 (+174 усиление)
+    Attack: 340–680 (+266 усиление)
     Accuracy: 50
     Critical Hit: 150
   Случайные:
-    Damage Boost: 7.3%
-    Might: 32
-    Combat Speed: 12.9%
+    Damage Boost: 8.3%
+    Might: 40
+    Combat Speed: 14.5%
+    Weapon Damage Boost: 11%
+    Critical Hit: 85
   Манастоуны:
-    MP +65
-    Block +13
-    Attack +2
-    Critical Hit +9
+    Accuracy Bonus +7
+    MP +30
+    Block +10
+    Evasion Bonus +15
+    Attack +10
   Теостоны:
+    Theostone: Feruk's Instinct: Has a 3% chance to deal 400 Bleed damage every 2s for 10s on attack
+Effect Activation Cooldown: 1s
+Only one Theostone's effect applies when identical Theostones are engraved.
 
 [SubHand] Nuakum Guard +15 (Прорыв 3)
   Привязка души: 100%
@@ -196,19 +202,19 @@ Only one Theostone's effect applies when identical Theostones are engraved.
   Манастоуны:
   Теостоны:
 
-[Necklace] Enraged Kromede Necklace +13 (Прорыв 0)
-  Привязка души: 98.2%
+[Necklace] Afflicted Bakarma Necklace +13 (Прорыв 0)
+  Привязка души: 98.4%
   Основные:
-    Attack: 133 (+62 усиление)
-    Defense: 318 (+158 усиление)
+    Attack: 151 (+70 усиление)
+    Defense: 363 (+181 усиление)
   Случайные:
-    Combat Speed: 4.1%
-    Critical Hit: 51
+    Combat Speed: 4.3%
+    Critical Hit: 54
   Манастоуны:
-    Evasion Bonus +7
-    Attack +3
-    Accuracy Bonus +7
-    Attack +3
+    Block +9
+    Attack +8
+    Defense +75
+    Block +9
   Теостоны:
   Дополнительный навык: Spirit Strike 1
   Дополнительный навык: Spirit's Descent 1
@@ -230,18 +236,18 @@ Only one Theostone's effect applies when identical Theostones are engraved.
   Дополнительный навык: Mental Focus 1
   Дополнительный навык: Spirit Strike 1
 
-[Earring1] Enraged Kromede Earrings +13 (Прорыв 0)
-  Привязка души: 86.3%
+[Earring1] Afflicted Bakarma Earrings +13 (Прорыв 0)
+  Привязка души: 84%
   Основные:
-    Attack: 111 (+62 усиление)
-    Defense: 265 (+158 усиление)
+    Attack: 126 (+70 усиление)
+    Defense: 303 (+181 усиление)
   Случайные:
     Attack: 26
   Манастоуны:
-    Critical Hit Resist +5
-    Critical Hit +7
-    Attack +3
-    Critical Hit +5
+    MP +40
+    Attack +2
+    Attack +4
+    Block +13
   Теостоны:
   Дополнительный навык: Spirit Strike 1
   Дополнительный навык: Corrode 1
@@ -264,18 +270,14 @@ Only one Theostone's effect applies when identical Theostones are engraved.
   Теостоны:
   Дополнительный навык: Combustion 1
 
-[Ring2] Enraged Kromede Ring +13 (Прорыв 0)
-  Привязка души: 93.7%
+[Ring2] Afflicted Bakarma Ring +13 (Прорыв 0)
+  Привязка души: 91.6%
   Основные:
-    Attack: 88 (+62 усиление)
-    Defense: 212 (+158 усиление)
+    Attack: 101 (+70 усиление)
+    Defense: 242 (+181 усиление)
   Случайные:
     Critical Hit: 36
   Манастоуны:
-    Critical Hit +7
-    Critical Hit Resist +7
-    Critical Hit +7
-    MP +30
   Теостоны:
   Дополнительный навык: Combustion 1
   Дополнительный навык: Summon: Fire Spirit 1
@@ -1592,7 +1594,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   Все открытые бонусы характеристик: HP +200 | PvE Evasion +80 | PvE Attack +66 | MP +150 | PvE Damage Boost +6% | Boss Damage Boost +4% | Critical Hit +40 | PvE Defense +480 | Boss Attack +39 | Boss Damage Tolerance +4% | Boss Defense +240 | PvE Accuracy +75 | PvE Damage Tolerance +6%
   Все открытые бонусы навыков: 
 
-[Azphel] 54/152 (ID=56)
+[Azphel] 70/152 (ID=56)
   [ОТКРЫТ] R1/C1 PvP Damage Tolerance (Stat) PvP Damage Tolerance +1.5%
   [ОТКРЫТ] R1/C2 PvP Attack (Stat) PvP Attack +3
   [ОТКРЫТ] R1/C3 PvP Defense (Stat) PvP Defense +30
@@ -1691,16 +1693,16 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R7/C6 PvP Evasion (Stat) PvP Evasion +3
   [ОТКРЫТ] R7/C7 PvP Attack, PvP Defense (Stat) PvP Attack +3, PvP Defense +30
   [ОТКРЫТ] R7/C8 Max HP (Stat) HP +100
-  [закрыт] R7/C9 PvP Attack (Stat) PvP Attack +3
+  [ОТКРЫТ] R7/C9 PvP Attack (Stat) PvP Attack +3
   [закрыт] R7/C10 Status Effect Resist (Stat) Status Effect Resist +1%
   [закрыт] R7/C11 PvP Defense (Stat) PvP Defense +30
   [закрыт] R7/C12 Max MP (Stat) MP +50
   [закрыт] R7/C13 PvP Accuracy, PvP Evasion (Stat) PvP Accuracy +5, PvP Evasion +3
   [закрыт] R7/C14  (None) 
   [закрыт] R7/C15 PvP Evasion (Stat) PvP Evasion +3
-  [закрыт] R8/C1 PvP Damage Boost (Stat) PvP Damage Boost +1.5%
-  [закрыт] R8/C2 PvP Attack (Stat) PvP Attack +3
-  [закрыт] R8/C3 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
+  [ОТКРЫТ] R8/C1 PvP Damage Boost (Stat) PvP Damage Boost +1.5%
+  [ОТКРЫТ] R8/C2 PvP Attack (Stat) PvP Attack +3
+  [ОТКРЫТ] R8/C3 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
   [закрыт] R8/C4  (None) 
   [закрыт] R8/C5  (None) 
   [закрыт] R8/C6 PvP Critical Hit (Stat) PvP Critical Hit +5
@@ -1715,10 +1717,10 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R8/C15 PvP Damage Boost (Stat) PvP Damage Boost +1.5%
   [закрыт] R9/C1 PvP Evasion (Stat) PvP Evasion +3
   [закрыт] R9/C2  (None) 
-  [закрыт] R9/C3 PvP Accuracy, PvP Evasion (Stat) PvP Accuracy +5, PvP Evasion +3
-  [закрыт] R9/C4 Max HP (Stat) HP +100
-  [закрыт] R9/C5 PvP Defense (Stat) PvP Defense +30
-  [закрыт] R9/C6 Status Effect Resist (Stat) Status Effect Resist +1%
+  [ОТКРЫТ] R9/C3 PvP Accuracy, PvP Evasion (Stat) PvP Accuracy +5, PvP Evasion +3
+  [ОТКРЫТ] R9/C4 Max HP (Stat) HP +100
+  [ОТКРЫТ] R9/C5 PvP Defense (Stat) PvP Defense +30
+  [ОТКРЫТ] R9/C6 Status Effect Resist (Stat) Status Effect Resist +1%
   [ОТКРЫТ] R9/C7 PvP Attack (Stat) PvP Attack +3
   [ОТКРЫТ] R9/C8 Max MP (Stat) MP +50
   [ОТКРЫТ] R9/C9 PvP Critical Hit, PvP Critical Hit Resist (Stat) PvP Critical Hit +5, PvP Critical Hit Resist +5
@@ -1778,7 +1780,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R13/C3 PvP Accuracy, PvP Evasion (Stat) PvP Accuracy +5, PvP Evasion +3
   [закрыт] R13/C4 Max MP (Stat) MP +50
   [закрыт] R13/C5 PvP Critical Hit (Stat) PvP Critical Hit +5
-  [закрыт] R13/C6 Status Effect Chance (Stat) Status Effect Chance +1%
+  [ОТКРЫТ] R13/C6 Status Effect Chance (Stat) Status Effect Chance +1%
   [ОТКРЫТ] R13/C7 PvP Defense (Stat) PvP Defense +30
   [ОТКРЫТ] R13/C8 Max HP (Stat) HP +100
   [ОТКРЫТ] R13/C9 PvP Accuracy, PvP Evasion (Stat) PvP Accuracy +5, PvP Evasion +3
@@ -1793,7 +1795,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R14/C3 PvP Defense (Stat) PvP Defense +30
   [закрыт] R14/C4  (None) 
   [закрыт] R14/C5  (None) 
-  [закрыт] R14/C6 PvP Accuracy (Stat) PvP Accuracy +5
+  [ОТКРЫТ] R14/C6 PvP Accuracy (Stat) PvP Accuracy +5
   [закрыт] R14/C7  (None) 
   [ОТКРЫТ] R14/C8 PvP Evasion (Stat) PvP Evasion +3
   [закрыт] R14/C9  (None) 
@@ -1803,12 +1805,12 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R14/C13  (None) 
   [закрыт] R14/C14  (None) 
   [ОТКРЫТ] R14/C15 PvP Critical Hit (Stat) PvP Critical Hit +5
-  [закрыт] R15/C1 PvP Damage Boost (Stat) PvP Damage Boost +1.5%
-  [закрыт] R15/C2 PvP Attack (Stat) PvP Attack +3
-  [закрыт] R15/C3 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
-  [закрыт] R15/C4 Status Effect Resist (Stat) Status Effect Resist +1%
-  [закрыт] R15/C5 PvP Evasion (Stat) PvP Evasion +3
-  [закрыт] R15/C6 PvP Critical Hit, PvP Critical Hit Resist (Stat) PvP Critical Hit +5, PvP Critical Hit Resist +5
+  [ОТКРЫТ] R15/C1 PvP Damage Boost (Stat) PvP Damage Boost +1.5%
+  [ОТКРЫТ] R15/C2 PvP Attack (Stat) PvP Attack +3
+  [ОТКРЫТ] R15/C3 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
+  [ОТКРЫТ] R15/C4 Status Effect Resist (Stat) Status Effect Resist +1%
+  [ОТКРЫТ] R15/C5 PvP Evasion (Stat) PvP Evasion +3
+  [ОТКРЫТ] R15/C6 PvP Critical Hit, PvP Critical Hit Resist (Stat) PvP Critical Hit +5, PvP Critical Hit Resist +5
   [закрыт] R15/C7  (None) 
   [ОТКРЫТ] R15/C8 PvP Damage Tolerance (Stat) PvP Damage Tolerance +1.5%
   [закрыт] R15/C9 PvP Accuracy (Stat) PvP Accuracy +5
@@ -1818,10 +1820,10 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R15/C13 PvP Defense (Stat) PvP Defense +30
   [закрыт] R15/C14 PvP Attack (Stat) PvP Attack +3
   [ОТКРЫТ] R15/C15 PvP Damage Tolerance (Stat) PvP Damage Tolerance +1.5%
-  Все открытые бонусы характеристик: HP +300 | PvP Damage Boost +3% | PvP Defense +300 | PvP Critical Hit Resist +20 | PvP Critical Hit +40 | MP +100 | PvP Damage Tolerance +6% | PvP Evasion +27 | PvP Accuracy +45 | Status Effect Chance +3% | PvP Attack +24
+  Все открытые бонусы характеристик: HP +400 | PvP Damage Boost +6% | PvP Defense +330 | Status Effect Resist +2% | PvP Critical Hit Resist +35 | PvP Critical Hit +45 | MP +100 | PvP Damage Tolerance +6% | PvP Evasion +33 | PvP Accuracy +55 | Status Effect Chance +4% | PvP Attack +33
   Все открытые бонусы навыков: 
 
-[Marchutan] 4/152 (ID=57)
+[Marchutan] 16/152 (ID=57)
   [закрыт] R1/C1 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
   [закрыт] R1/C2 Defense (Stat) Defense Bonus +30
   [закрыт] R1/C3 Endurance (Stat) Endurance +1%
@@ -1979,7 +1981,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R11/C5 Defense (Stat) Defense Bonus +30
   [закрыт] R11/C6 Max HP (Stat) HP +100
   [ОТКРЫТ] R11/C7 Restoration (Stat) Restoration +1%
-  [закрыт] R11/C8 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [ОТКРЫТ] R11/C8 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R11/C9  (None) 
   [закрыт] R11/C10 Block (Stat) Block +5
   [закрыт] R11/C11 Accuracy (Stat) Accuracy Bonus +5
@@ -1994,9 +1996,9 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R12/C5  (None) 
   [закрыт] R12/C6  (None) 
   [закрыт] R12/C7  (None) 
-  [закрыт] R12/C8 Critical Hit (Stat) Critical Hit +5
-  [закрыт] R12/C9 Max HP (Stat) HP +100
-  [закрыт] R12/C10 Accuracy, Critical Hit Resist (Stat) Accuracy Bonus +5, Critical Hit Resist +5
+  [ОТКРЫТ] R12/C8 Critical Hit (Stat) Critical Hit +5
+  [ОТКРЫТ] R12/C9 Max HP (Stat) HP +100
+  [ОТКРЫТ] R12/C10 Accuracy, Critical Hit Resist (Stat) Accuracy Bonus +5, Critical Hit Resist +5
   [закрыт] R12/C11  (None) 
   [закрыт] R12/C12 Critical Hit (Stat) Critical Hit +5
   [закрыт] R12/C13 Block (Stat) Block +5
@@ -2008,12 +2010,12 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R13/C4 Attack (Stat) Attack Bonus +3
   [закрыт] R13/C5 Restoration Penetration (Stat) Restoration Penetration +1%
   [закрыт] R13/C6  (None) 
-  [закрыт] R13/C7 Increases Max HP (Stat) HP increase +1%
-  [закрыт] R13/C8 Accuracy (Stat) Accuracy Bonus +5
+  [ОТКРЫТ] R13/C7 Increases Max HP (Stat) HP increase +1%
+  [ОТКРЫТ] R13/C8 Accuracy (Stat) Accuracy Bonus +5
   [закрыт] R13/C9  (None) 
-  [закрыт] R13/C10 Attack (Stat) Attack Bonus +3
-  [закрыт] R13/C11 Critical Hit Resist (Stat) Critical Hit Resist +5
-  [закрыт] R13/C12 Defense, Critical Hit (Stat) Defense Bonus +30, Critical Hit +5
+  [ОТКРЫТ] R13/C10 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R13/C11 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [ОТКРЫТ] R13/C12 Defense, Critical Hit (Stat) Defense Bonus +30, Critical Hit +5
   [закрыт] R13/C13  (None) 
   [закрыт] R13/C14 Attack, Block (Stat) Attack Bonus +3, Block +5
   [закрыт] R13/C15 Max HP (Stat) HP +100
@@ -2023,7 +2025,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R14/C4  (None) 
   [закрыт] R14/C5 Max HP (Stat) HP +100
   [закрыт] R14/C6 Block (Stat) Block +5
-  [закрыт] R14/C7 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R14/C7 Attack (Stat) Attack Bonus +3
   [закрыт] R14/C8  (None) 
   [закрыт] R14/C9 Defense (Stat) Defense Bonus +30
   [закрыт] R14/C10 Restoration Penetration (Stat) Restoration Penetration +1%
@@ -2038,8 +2040,8 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R15/C4 Defense, Accuracy (Stat) Defense Bonus +30, Accuracy Bonus +5
   [закрыт] R15/C5 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R15/C6  (None) 
-  [закрыт] R15/C7 Defense (Stat) Defense Bonus +30
-  [закрыт] R15/C8 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
+  [ОТКРЫТ] R15/C7 Defense (Stat) Defense Bonus +30
+  [ОТКРЫТ] R15/C8 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
   [закрыт] R15/C9 Critical Hit (Stat) Critical Hit +5
   [закрыт] R15/C10  (None) 
   [закрыт] R15/C11  (None) 
@@ -2047,7 +2049,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R15/C13 Restoration (Stat) Restoration +1%
   [закрыт] R15/C14 Attack (Stat) Attack Bonus +3
   [закрыт] R15/C15 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
-  Все открытые бонусы характеристик: Accuracy Bonus +5 | Restoration +1% | Block +5 | Defense Bonus +30
+  Все открытые бонусы характеристик: HP +100 | Accuracy Bonus +15 | Restoration +1% | Critical Hit Resist +15 | Weapon Damage Boost +1.5% | HP increase +1% | Attack Bonus +6 | Block +5 | Critical Hit +10 | Defense Bonus +90
   Все открытые бонусы навыков: 
 
 === ОШИБКИ API / НЕПОЛНЫЕ ДАННЫЕ ===
