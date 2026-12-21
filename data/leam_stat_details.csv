@@ -26,9 +26,9 @@
 Манастоуны;SubHand;Nuakum Guard;WeaponFixingDamage;Attack;+5;ед.;
 Манастоуны;SubHand;Nuakum Guard;Accuracy;Accuracy Bonus;+15;ед.;
 Вещи: основные;Torso;Nuakum Breastplate;ArmorDefense;Defense;637;ед.;
-Вещи: прибавка от усиления;Torso;Nuakum Breastplate;ArmorDefense [усиление];Defense (усиление);350;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: прибавка от усиления;Torso;Nuakum Breastplate;ArmorDefense [усиление];Defense (усиление);375;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Torso;Nuakum Breastplate;HPMax;HP;344;ед.;
-Вещи: прибавка от усиления;Torso;Nuakum Breastplate;HPMax [усиление];HP (усиление);283;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: прибавка от усиления;Torso;Nuakum Breastplate;HPMax [усиление];HP (усиление);304;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: случайные;Torso;Nuakum Breastplate;WeaponFixingDamage;Attack;30;ед.;
 Вещи: случайные;Torso;Nuakum Breastplate;AmplifyAllDamage;Damage Boost;6.2%;%;
 Манастоуны;Torso;Nuakum Breastplate;Critical;Critical Hit;+7;ед.;
@@ -54,17 +54,18 @@
 Манастоуны;Helmet;Nuakum Helm;WeaponFixingDamage;Attack;+1;ед.;
 Манастоуны;Helmet;Nuakum Helm;WeaponFixingDamage;Attack;+3;ед.;
 Манастоуны;Helmet;Nuakum Helm;MPMax;MP;+30;ед.;
-Вещи: основные;Shoulder;Nuakum Pauldrons;ArmorDefense;Defense;477;ед.;
-Вещи: прибавка от усиления;Shoulder;Nuakum Pauldrons;ArmorDefense [усиление];Defense (усиление);275;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;Shoulder;Nuakum Pauldrons;HPMax;HP;215;ед.;
-Вещи: прибавка от усиления;Shoulder;Nuakum Pauldrons;HPMax [усиление];HP (усиление);220;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: случайные;Shoulder;Nuakum Pauldrons;Critical;Critical Hit;27;ед.;
-Вещи: случайные;Shoulder;Nuakum Pauldrons;AmplifyCriticalDamage;Critical Damage Boost;12.2%;%;
-Вещи: случайные;Shoulder;Nuakum Pauldrons;HardHit;Double Chance;1.7%;%;
-Манастоуны;Shoulder;Nuakum Pauldrons;CriticalResist;Critical Hit Resist;+5;ед.;
-Манастоуны;Shoulder;Nuakum Pauldrons;WeaponFixingDamage;Attack;+3;ед.;
-Манастоуны;Shoulder;Nuakum Pauldrons;WeaponFixingDamage;Attack;+1;ед.;
-Манастоуны;Shoulder;Nuakum Pauldrons;HPMax;HP;+30;ед.;
+Вещи: основные;Shoulder;Ancient Spirit Pauldrons;ArmorDefense;Defense;612;ед.;
+Вещи: прибавка от усиления;Shoulder;Ancient Spirit Pauldrons;ArmorDefense [усиление];Defense (усиление);544;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Shoulder;Ancient Spirit Pauldrons;HPMax;HP;275;ед.;
+Вещи: прибавка от усиления;Shoulder;Ancient Spirit Pauldrons;HPMax [усиление];HP (усиление);439;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: случайные;Shoulder;Ancient Spirit Pauldrons;Critical;Critical Hit;37;ед.;
+Вещи: случайные;Shoulder;Ancient Spirit Pauldrons;AmplifyCriticalDamage;Critical Damage Boost;14.5%;%;
+Вещи: случайные;Shoulder;Ancient Spirit Pauldrons;HardHit;Double Chance;2.1%;%;
+Манастоуны;Shoulder;Ancient Spirit Pauldrons;WeaponFixingDamage;Attack;+5;ед.;
+Манастоуны;Shoulder;Ancient Spirit Pauldrons;WeaponFixingDamage;Attack;+3;ед.;
+Манастоуны;Shoulder;Ancient Spirit Pauldrons;Accuracy;Accuracy Bonus;+7;ед.;
+Манастоуны;Shoulder;Ancient Spirit Pauldrons;Critical;Critical Hit;+15;ед.;
+Манастоуны;Shoulder;Ancient Spirit Pauldrons;MPMax;MP;+80;ед.;
 Вещи: основные;Gloves;Nuakum Gloves;ArmorDefense;Defense;424;ед.;
 Вещи: прибавка от усиления;Gloves;Nuakum Gloves;ArmorDefense [усиление];Defense (усиление);275;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Gloves;Nuakum Gloves;HPMax;HP;172;ед.;
@@ -102,50 +103,54 @@
 Вещи: основные;Belt;Noble Belt;HpPotionRate;HP Potion Recovery increase;30%;%;
 Вещи: основные;Belt;Noble Belt;Restoration;Restoration;5%;%;
 Вещи: основные;Necklace;Afflicted Bakarma Necklace;WeaponFixingDamage;Attack;151;ед.;
-Вещи: прибавка от усиления;Necklace;Afflicted Bakarma Necklace;WeaponFixingDamage [усиление];Attack (усиление);70;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: прибавка от усиления;Necklace;Afflicted Bakarma Necklace;WeaponFixingDamage [усиление];Attack (усиление);82;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Necklace;Afflicted Bakarma Necklace;ArmorDefense;Defense;363;ед.;
-Вещи: прибавка от усиления;Necklace;Afflicted Bakarma Necklace;ArmorDefense [усиление];Defense (усиление);181;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: прибавка от усиления;Necklace;Afflicted Bakarma Necklace;ArmorDefense [усиление];Defense (усиление);209;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: случайные;Necklace;Afflicted Bakarma Necklace;CombatSpeed;Combat Speed;4.3%;%;
 Вещи: случайные;Necklace;Afflicted Bakarma Necklace;Critical;Critical Hit;54;ед.;
 Манастоуны;Necklace;Afflicted Bakarma Necklace;Block;Block;+9;ед.;
 Манастоуны;Necklace;Afflicted Bakarma Necklace;WeaponFixingDamage;Attack;+8;ед.;
 Манастоуны;Necklace;Afflicted Bakarma Necklace;ArmorDefense;Defense;+75;ед.;
 Манастоуны;Necklace;Afflicted Bakarma Necklace;Block;Block;+9;ед.;
-Вещи: основные;Earring2;Enraged Kromede Earrings;WeaponFixingDamage;Attack;111;ед.;
-Вещи: прибавка от усиления;Earring2;Enraged Kromede Earrings;WeaponFixingDamage [усиление];Attack (усиление);57;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;Earring2;Enraged Kromede Earrings;ArmorDefense;Defense;265;ед.;
-Вещи: прибавка от усиления;Earring2;Enraged Kromede Earrings;ArmorDefense [усиление];Defense (усиление);145;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: случайные;Earring2;Enraged Kromede Earrings;STR;Might;16;ед.;
-Вещи: случайные;Earring2;Enraged Kromede Earrings;Critical;Critical Hit;41;ед.;
-Манастоуны;Earring2;Enraged Kromede Earrings;MPMax;MP;+30;ед.;
-Манастоуны;Earring2;Enraged Kromede Earrings;WeaponFixingDamage;Attack;+3;ед.;
-Манастоуны;Earring2;Enraged Kromede Earrings;Accuracy;Accuracy Bonus;+5;ед.;
-Манастоуны;Earring2;Enraged Kromede Earrings;Critical;Critical Hit;+7;ед.;
+Вещи: основные;Earring2;Afflicted Bakarma Earrings;WeaponFixingDamage;Attack;126;ед.;
+Вещи: прибавка от усиления;Earring2;Afflicted Bakarma Earrings;WeaponFixingDamage [усиление];Attack (усиление);82;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Earring2;Afflicted Bakarma Earrings;ArmorDefense;Defense;303;ед.;
+Вещи: прибавка от усиления;Earring2;Afflicted Bakarma Earrings;ArmorDefense [усиление];Defense (усиление);209;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: случайные;Earring2;Afflicted Bakarma Earrings;WeaponFixingDamage;Attack;26;ед.;
+Манастоуны;Earring2;Afflicted Bakarma Earrings;MPMax;MP;+40;ед.;
+Манастоуны;Earring2;Afflicted Bakarma Earrings;WeaponFixingDamage;Attack;+2;ед.;
+Манастоуны;Earring2;Afflicted Bakarma Earrings;WeaponFixingDamage;Attack;+4;ед.;
+Манастоуны;Earring2;Afflicted Bakarma Earrings;Block;Block;+13;ед.;
 Вещи: основные;Earring1;Afflicted Bakarma Earrings;WeaponFixingDamage;Attack;126;ед.;
-Вещи: прибавка от усиления;Earring1;Afflicted Bakarma Earrings;WeaponFixingDamage [усиление];Attack (усиление);70;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: прибавка от усиления;Earring1;Afflicted Bakarma Earrings;WeaponFixingDamage [усиление];Attack (усиление);82;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Earring1;Afflicted Bakarma Earrings;ArmorDefense;Defense;303;ед.;
-Вещи: прибавка от усиления;Earring1;Afflicted Bakarma Earrings;ArmorDefense [усиление];Defense (усиление);181;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: случайные;Earring1;Afflicted Bakarma Earrings;WeaponFixingDamage;Attack;26;ед.;
-Манастоуны;Earring1;Afflicted Bakarma Earrings;MPMax;MP;+40;ед.;
+Вещи: прибавка от усиления;Earring1;Afflicted Bakarma Earrings;ArmorDefense [усиление];Defense (усиление);209;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: случайные;Earring1;Afflicted Bakarma Earrings;STR;Might;16;ед.;
+Вещи: случайные;Earring1;Afflicted Bakarma Earrings;Critical;Critical Hit;41;ед.;
 Манастоуны;Earring1;Afflicted Bakarma Earrings;WeaponFixingDamage;Attack;+2;ед.;
+Манастоуны;Earring1;Afflicted Bakarma Earrings;MPMax;MP;+23;ед.;
+Манастоуны;Earring1;Afflicted Bakarma Earrings;HPMax;HP;+45;ед.;
 Манастоуны;Earring1;Afflicted Bakarma Earrings;WeaponFixingDamage;Attack;+4;ед.;
-Манастоуны;Earring1;Afflicted Bakarma Earrings;Block;Block;+13;ед.;
-Вещи: основные;Ring1;Enraged Kromede Ring;WeaponFixingDamage;Attack;88;ед.;
-Вещи: прибавка от усиления;Ring1;Enraged Kromede Ring;WeaponFixingDamage [усиление];Attack (усиление);62;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;Ring1;Enraged Kromede Ring;ArmorDefense;Defense;212;ед.;
-Вещи: прибавка от усиления;Ring1;Enraged Kromede Ring;ArmorDefense [усиление];Defense (усиление);158;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: случайные;Ring1;Enraged Kromede Ring;WeaponFixingDamage;Attack;27;ед.;
-Вещи: случайные;Ring1;Enraged Kromede Ring;Critical;Critical Hit;38;ед.;
-Вещи: случайные;Ring1;Enraged Kromede Ring;STR;Might;13;ед.;
-Манастоуны;Ring1;Enraged Kromede Ring;MPMax;MP;+30;ед.;
-Манастоуны;Ring1;Enraged Kromede Ring;Block;Block;+7;ед.;
-Манастоуны;Ring1;Enraged Kromede Ring;WeaponFixingDamage;Attack;+1;ед.;
-Манастоуны;Ring1;Enraged Kromede Ring;WeaponFixingDamage;Attack;+3;ед.;
 Вещи: основные;Ring2;Afflicted Bakarma Ring;WeaponFixingDamage;Attack;101;ед.;
-Вещи: прибавка от усиления;Ring2;Afflicted Bakarma Ring;WeaponFixingDamage [усиление];Attack (усиление);70;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: прибавка от усиления;Ring2;Afflicted Bakarma Ring;WeaponFixingDamage [усиление];Attack (усиление);82;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Ring2;Afflicted Bakarma Ring;ArmorDefense;Defense;242;ед.;
-Вещи: прибавка от усиления;Ring2;Afflicted Bakarma Ring;ArmorDefense [усиление];Defense (усиление);181;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: случайные;Ring2;Afflicted Bakarma Ring;Critical;Critical Hit;36;ед.;
+Вещи: прибавка от усиления;Ring2;Afflicted Bakarma Ring;ArmorDefense [усиление];Defense (усиление);209;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: случайные;Ring2;Afflicted Bakarma Ring;WeaponFixingDamage;Attack;27;ед.;
+Вещи: случайные;Ring2;Afflicted Bakarma Ring;Critical;Critical Hit;38;ед.;
+Вещи: случайные;Ring2;Afflicted Bakarma Ring;STR;Might;13;ед.;
+Манастоуны;Ring2;Afflicted Bakarma Ring;MPMax;MP;+23;ед.;
+Манастоуны;Ring2;Afflicted Bakarma Ring;WeaponFixingDamage;Attack;+4;ед.;
+Манастоуны;Ring2;Afflicted Bakarma Ring;Evasion;Evasion Bonus;+6;ед.;
+Манастоуны;Ring2;Afflicted Bakarma Ring;Block;Block;+13;ед.;
+Вещи: основные;Ring1;Afflicted Bakarma Ring;WeaponFixingDamage;Attack;101;ед.;
+Вещи: прибавка от усиления;Ring1;Afflicted Bakarma Ring;WeaponFixingDamage [усиление];Attack (усиление);82;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Ring1;Afflicted Bakarma Ring;ArmorDefense;Defense;242;ед.;
+Вещи: прибавка от усиления;Ring1;Afflicted Bakarma Ring;ArmorDefense [усиление];Defense (усиление);209;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: случайные;Ring1;Afflicted Bakarma Ring;Critical;Critical Hit;36;ед.;
+Манастоуны;Ring1;Afflicted Bakarma Ring;Critical;Critical Hit;+9;ед.;
+Манастоуны;Ring1;Afflicted Bakarma Ring;WeaponFixingDamage;Attack;+4;ед.;
+Манастоуны;Ring1;Afflicted Bakarma Ring;MPMax;MP;+65;ед.;
+Манастоуны;Ring1;Afflicted Bakarma Ring;MPMax;MP;+23;ед.;
 Вещи: основные;Bracelet1;Ascension Bracelet;WeaponFixingDamage;Attack;65;ед.;
 Вещи: прибавка от усиления;Bracelet1;Ascension Bracelet;WeaponFixingDamage [усиление];Attack (усиление);34;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Bracelet1;Ascension Bracelet;ArmorDefense;Defense;156;ед.;
@@ -191,15 +196,19 @@
 Вещи: основные;Amulet;Revelation Amulet;AmplifyWeaponDamage;Weapon Damage Boost;10%;%;
 Вещи: основные;Amulet;Revelation Amulet;Perfect;Perfect Chance;5%;%;
 Вещи: основные;Arcana1;Chalice of Vigor;Time;Time [Siel];20;ед.;
-Вещи: прибавка от усиления;Arcana1;Chalice of Vigor;Time [усиление];Time [Siel] (усиление);2;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;Arcana2;Parchment of Magic;Destiny;Destiny [Marchutan];20;ед.;
-Вещи: прибавка от усиления;Arcana2;Parchment of Magic;Destiny [усиление];Destiny [Marchutan] (усиление);2;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;Arcana3;Compass of Vigor;Freedom;Freedom [Vaizel];20;ед.;
-Вещи: прибавка от усиления;Arcana3;Compass of Vigor;Freedom [усиление];Freedom [Vaizel] (усиление);3;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: прибавка от усиления;Arcana1;Chalice of Vigor;Time [усиление];Time [Siel] (усиление);5;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Arcana2;Parchment of Indomitability;Destiny;Destiny [Marchutan];20;ед.;
+Вещи: прибавка от усиления;Arcana2;Parchment of Indomitability;Destiny [усиление];Destiny [Marchutan] (усиление);10;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Arcana3;Compass of Magic;Death;Death [Triniel];20;ед.;
+Вещи: прибавка от усиления;Arcana3;Compass of Magic;Death [усиление];Death [Triniel] (усиление);5;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Arcana4;Bell of Magic;Destruction;Destruction [Zikel];20;ед.;
-Вещи: прибавка от усиления;Arcana4;Bell of Magic;Destruction [усиление];Destruction [Zikel] (усиление);2;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: прибавка от усиления;Arcana4;Bell of Magic;Destruction [усиление];Destruction [Zikel] (усиление);4;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Arcana5;Mirror of Magic;Wisdom;Wisdom [Lumiel];20;ед.;
-Вещи: прибавка от усиления;Arcana5;Mirror of Magic;Wisdom [усиление];Wisdom [Lumiel] (усиление);1;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: прибавка от усиления;Arcana5;Mirror of Magic;Wisdom [усиление];Wisdom [Lumiel] (усиление);2;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Arcana6;Scales of Indomitability;Life;Life [Yustiel];10;ед.;
+Вещи: прибавка от усиления;Arcana6;Scales of Indomitability;Life [усиление];Life [Yustiel] (усиление);4;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Arcana6;Scales of Indomitability;Destruction;Destruction [Zikel];10;ед.;
+Вещи: прибавка от усиления;Arcana6;Scales of Indomitability;Destruction [усиление];Destruction [Zikel] (усиление);4;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Даэванион: бонусы открытых узлов;Nezekan;Открытые узлы;HP;HP;+700;ед.;HP +700
 Даэванион: бонусы открытых узлов;Nezekan;Открытые узлы;MP;MP;+400;ед.;MP +400
 Даэванион: бонусы открытых узлов;Nezekan;Открытые узлы;Critical Hit Resist;Critical Hit Resist;+20;ед.;Critical Hit Resist +20
@@ -257,16 +266,17 @@
 Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Accuracy;PvP Accuracy;+55;ед.;PvP Accuracy +55
 Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;Status Effect Chance;Status Effect Chance;+4%;%;Status Effect Chance +4%
 Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Attack;PvP Attack;+33;ед.;PvP Attack +33
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;HP;HP;+100;ед.;HP +100
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Accuracy Bonus;Accuracy Bonus;+15;ед.;Accuracy Bonus +15
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;HP;HP;+200;ед.;HP +200
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Accuracy Bonus;Accuracy Bonus;+20;ед.;Accuracy Bonus +20
 Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Restoration;Restoration;+2%;%;Restoration +2%
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Critical Hit Resist;Critical Hit Resist;+15;ед.;Critical Hit Resist +15
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Weapon Damage Boost;Weapon Damage Boost;+1.5%;%;Weapon Damage Boost +1.5%
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Critical Hit Resist;Critical Hit Resist;+25;ед.;Critical Hit Resist +25
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Weapon Damage Boost;Weapon Damage Boost;+3%;%;Weapon Damage Boost +3%
 Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;HP increase;HP increase;+1%;%;HP increase +1%
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Attack Bonus;Attack Bonus;+9;ед.;Attack Bonus +9
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Block;Block;+10;ед.;Block +10
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Critical Hit;Critical Hit;+10;ед.;Critical Hit +10
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Block;Block;+15;ед.;Block +15
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Attack Bonus;Attack Bonus;+15;ед.;Attack Bonus +15
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Critical Hit;Critical Hit;+15;ед.;Critical Hit +15
 Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Defense Bonus;Defense Bonus;+120;ед.;Defense Bonus +120
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Endurance;Endurance;+1%;%;Endurance +1%
 Титулы: экипированные;Defense;Saint of Altgard;Defense Bonus;Defense Bonus;+300;ед.;Defense Bonus +300
 Титулы: экипированные;Defense;Saint of Altgard;Damage Tolerance;Damage Tolerance;+3%;%;Damage Tolerance +3%
 Титулы: экипированные;Defense;Saint of Altgard;Block;Block;+100;ед.;Block +100

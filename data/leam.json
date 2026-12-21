@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-20T23:29:02+00:00",
+    "captured_at": "2026-12-21T15:03:09+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 236926,
+      "combatPower": 255192,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -93,11 +93,11 @@
         {
           "name": "Freedom [Vaizel]",
           "statSecondList": [
-            "Accuracy increase +5.9%",
-            "Evasion increase +5.9%"
+            "Accuracy increase +3.6%",
+            "Evasion increase +3.6%"
           ],
           "type": "Freedom",
-          "value": 59
+          "value": 36
         },
         {
           "name": "Illusion [Kaisinel]",
@@ -111,56 +111,56 @@
         {
           "name": "Life [Yustiel]",
           "statSecondList": [
-            "HP increase +2.1%",
-            "Restoration +2.1%"
+            "HP increase +3.5%",
+            "Restoration +3.5%"
           ],
           "type": "Life",
-          "value": 21
+          "value": 35
         },
         {
           "name": "Time [Siel]",
           "statSecondList": [
-            "Combat Speed +7.3%",
-            "Double Resist +7.3%"
+            "Combat Speed +7.6%",
+            "Double Resist +7.6%"
           ],
           "type": "Time",
-          "value": 73
+          "value": 76
         },
         {
           "name": "Destruction [Zikel]",
           "statSecondList": [
-            "Attack increase +7.3%",
-            "Perfect Resist +7.3%"
+            "Attack increase +8.9%",
+            "Perfect Resist +8.9%"
           ],
           "type": "Destruction",
-          "value": 73
+          "value": 89
         },
         {
           "name": "Death [Triniel]",
           "statSecondList": [
-            "Critical Hit increase +4.6%",
-            "Restoration Penetration +4.6%"
+            "Critical Hit increase +7.1%",
+            "Restoration Penetration +7.1%"
           ],
           "type": "Death",
-          "value": 46
+          "value": 71
         },
         {
           "name": "Wisdom [Lumiel]",
           "statSecondList": [
-            "MP Cost -5.5%",
-            "Double Chance +5.5%"
+            "MP Cost -5.6%",
+            "Double Chance +5.6%"
           ],
           "type": "Wisdom",
-          "value": 55
+          "value": 56
         },
         {
           "name": "Destiny [Marchutan]",
           "statSecondList": [
-            "MP increase +5.9%",
-            "Endurance +5.9%"
+            "MP increase +6.7%",
+            "Endurance +6.7%"
           ],
           "type": "Destiny",
-          "value": 59
+          "value": 67
         },
         {
           "name": "Space [Israphel]",
@@ -175,7 +175,7 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 3069
+          "value": 3331
         }
       ]
     },
@@ -324,8 +324,8 @@
           "id": 57,
           "name": "Marchutan",
           "open": 1,
-          "openNodeCount": 20,
-          "openPercent": 13,
+          "openNodeCount": 29,
+          "openPercent": 19,
           "totalNodeCount": 152
         }
       ]
@@ -355,7 +355,7 @@
           "slotPosName": "SubHand"
         },
         {
-          "enchantLevel": 14,
+          "enchantLevel": 15,
           "exceedLevel": 0,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
@@ -385,12 +385,12 @@
           "slotPosName": "Helmet"
         },
         {
-          "enchantLevel": 11,
+          "enchantLevel": 17,
           "exceedLevel": 0,
-          "grade": "Unique",
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
-          "id": 210430053,
-          "name": "Nuakum Pauldrons",
+          "grade": "Epic",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0050_T05_Shoulder.png",
+          "id": 210420011,
+          "name": "Ancient Spirit Pauldrons",
           "slotPos": 4,
           "slotPosName": "Shoulder"
         },
@@ -435,8 +435,8 @@
           "slotPosName": "Belt"
         },
         {
-          "enchantLevel": 13,
-          "exceedLevel": 0,
+          "enchantLevel": 15,
+          "exceedLevel": 2,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Sun_09.png",
           "id": 310130095,
@@ -445,18 +445,18 @@
           "slotPosName": "Necklace"
         },
         {
-          "enchantLevel": 12,
-          "exceedLevel": 0,
+          "enchantLevel": 15,
+          "exceedLevel": 2,
           "grade": "Unique",
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
-          "id": 310230053,
-          "name": "Enraged Kromede Earrings",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
+          "id": 310230097,
+          "name": "Afflicted Bakarma Earrings",
           "slotPos": 12,
           "slotPosName": "Earring2"
         },
         {
-          "enchantLevel": 13,
-          "exceedLevel": 0,
+          "enchantLevel": 15,
+          "exceedLevel": 2,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
           "id": 310230097,
@@ -465,24 +465,24 @@
           "slotPosName": "Earring1"
         },
         {
-          "enchantLevel": 13,
-          "exceedLevel": 0,
-          "grade": "Unique",
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
-          "id": 310330053,
-          "name": "Enraged Kromede Ring",
-          "slotPos": 13,
-          "slotPosName": "Ring1"
-        },
-        {
-          "enchantLevel": 13,
-          "exceedLevel": 0,
+          "enchantLevel": 15,
+          "exceedLevel": 2,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
           "id": 310330097,
           "name": "Afflicted Bakarma Ring",
           "slotPos": 14,
           "slotPosName": "Ring2"
+        },
+        {
+          "enchantLevel": 15,
+          "exceedLevel": 2,
+          "grade": "Unique",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
+          "id": 310330097,
+          "name": "Afflicted Bakarma Ring",
+          "slotPos": 13,
+          "slotPosName": "Ring1"
         },
         {
           "enchantLevel": 12,
@@ -535,7 +535,7 @@
           "slotPosName": "Amulet"
         },
         {
-          "enchantLevel": 2,
+          "enchantLevel": 5,
           "exceedLevel": 0,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
@@ -545,27 +545,27 @@
           "slotPosName": "Arcana1"
         },
         {
-          "enchantLevel": 2,
+          "enchantLevel": 5,
           "exceedLevel": 0,
           "grade": "Unique",
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_DefenceSet2.png",
-          "id": 810230002,
-          "name": "Parchment of Magic",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PvpSet1.png",
+          "id": 810230007,
+          "name": "Parchment of Indomitability",
           "slotPos": 42,
           "slotPosName": "Arcana2"
         },
         {
-          "enchantLevel": 3,
+          "enchantLevel": 5,
           "exceedLevel": 0,
           "grade": "Unique",
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
-          "id": 810330001,
-          "name": "Compass of Vigor",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_DefenceSet2.png",
+          "id": 810330002,
+          "name": "Compass of Magic",
           "slotPos": 43,
           "slotPosName": "Arcana3"
         },
         {
-          "enchantLevel": 2,
+          "enchantLevel": 4,
           "exceedLevel": 0,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
@@ -575,7 +575,7 @@
           "slotPosName": "Arcana4"
         },
         {
-          "enchantLevel": 1,
+          "enchantLevel": 2,
           "exceedLevel": 0,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_DefenceSet2.png",
@@ -583,6 +583,16 @@
           "name": "Mirror of Magic",
           "slotPos": 45,
           "slotPosName": "Arcana5"
+        },
+        {
+          "enchantLevel": 4,
+          "exceedLevel": 0,
+          "grade": "Unique",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PvpSet1.png",
+          "id": 810630007,
+          "name": "Scales of Indomitability",
+          "slotPos": 46,
+          "slotPosName": "Arcana6"
         }
       ],
       "skinList": [
@@ -710,7 +720,7 @@
           "id": 16040000,
           "name": "Combustion",
           "needLevel": 1,
-          "skillLevel": 18
+          "skillLevel": 21
         },
         {
           "acquired": 1,
@@ -720,7 +730,7 @@
           "id": 16100000,
           "name": "Summon: Fire Spirit",
           "needLevel": 1,
-          "skillLevel": 17
+          "skillLevel": 18
         },
         {
           "acquired": 1,
@@ -730,7 +740,7 @@
           "id": 16110000,
           "name": "Summon: Water Spirit",
           "needLevel": 1,
-          "skillLevel": 14
+          "skillLevel": 17
         },
         {
           "acquired": 1,
@@ -740,7 +750,7 @@
           "id": 16140000,
           "name": "Jointstrike: Curse",
           "needLevel": 1,
-          "skillLevel": 15
+          "skillLevel": 17
         },
         {
           "acquired": 1,
@@ -760,7 +770,7 @@
           "id": 16130000,
           "name": "Summon: Earth Spirit",
           "needLevel": 1,
-          "skillLevel": 15
+          "skillLevel": 14
         },
         {
           "acquired": 1,
@@ -770,7 +780,7 @@
           "id": 16330000,
           "name": "Dimensional Control",
           "needLevel": 1,
-          "skillLevel": 14
+          "skillLevel": 16
         },
         {
           "acquired": 1,
@@ -780,7 +790,7 @@
           "id": 16120000,
           "name": "Summon: Wind Spirit",
           "needLevel": 1,
-          "skillLevel": 3
+          "skillLevel": 1
         },
         {
           "acquired": 1,
@@ -790,7 +800,7 @@
           "id": 16070000,
           "name": "Soul's Cry",
           "needLevel": 1,
-          "skillLevel": 1
+          "skillLevel": 4
         },
         {
           "acquired": 1,
@@ -800,7 +810,7 @@
           "id": 16300000,
           "name": "Elemental Fusion",
           "needLevel": 1,
-          "skillLevel": 18
+          "skillLevel": 22
         },
         {
           "acquired": 1,
@@ -820,7 +830,7 @@
           "id": 16710000,
           "name": "Spirit Strike",
           "needLevel": 1,
-          "skillLevel": 22
+          "skillLevel": 25
         },
         {
           "acquired": 1,
@@ -840,7 +850,7 @@
           "id": 16730000,
           "name": "Spirit's Descent",
           "needLevel": 1,
-          "skillLevel": 18
+          "skillLevel": 17
         },
         {
           "acquired": 1,
@@ -850,7 +860,7 @@
           "id": 16740000,
           "name": "Corrode",
           "needLevel": 1,
-          "skillLevel": 18
+          "skillLevel": 19
         },
         {
           "acquired": 1,
@@ -860,7 +870,7 @@
           "id": 16750000,
           "name": "Spirit Revitalization",
           "needLevel": 1,
-          "skillLevel": 15
+          "skillLevel": 14
         },
         {
           "acquired": 1,
@@ -870,7 +880,7 @@
           "id": 16760000,
           "name": "Mental Focus",
           "needLevel": 1,
-          "skillLevel": 22
+          "skillLevel": 24
         },
         {
           "acquired": 1,
@@ -890,7 +900,7 @@
           "id": 16770000,
           "name": "Spirit Communion",
           "needLevel": 1,
-          "skillLevel": 15
+          "skillLevel": 16
         },
         {
           "acquired": 1,
@@ -900,7 +910,7 @@
           "id": 16790000,
           "name": "Revitalization Contract",
           "needLevel": 1,
-          "skillLevel": 12
+          "skillLevel": 13
         },
         {
           "acquired": 1,
@@ -910,7 +920,7 @@
           "id": 16780000,
           "name": "Element Unification",
           "needLevel": 1,
-          "skillLevel": 19
+          "skillLevel": 18
         },
         {
           "acquired": 1,
@@ -1340,7 +1350,7 @@
     {
       "slot_pos": 5,
       "slot": {
-        "enchantLevel": 14,
+        "enchantLevel": 15,
         "exceedLevel": 0,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
@@ -1356,8 +1366,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
         "level": 86,
-        "levelValue": 14,
-        "enchantLevel": 14,
+        "levelValue": 15,
+        "enchantLevel": 15,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -1382,14 +1392,14 @@
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "637",
-            "extra": "350",
+            "extra": "375",
             "exceed": false
           },
           {
             "id": "HPMax",
             "name": "HP",
             "value": "344",
-            "extra": "283",
+            "extra": "304",
             "exceed": false
           }
         ],
@@ -1728,121 +1738,136 @@
     {
       "slot_pos": 4,
       "slot": {
-        "enchantLevel": 11,
+        "enchantLevel": 17,
         "exceedLevel": 0,
-        "grade": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
-        "id": 210430053,
-        "name": "Nuakum Pauldrons",
+        "grade": "Epic",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0050_T05_Shoulder.png",
+        "id": 210420011,
+        "name": "Ancient Spirit Pauldrons",
         "slotPos": 4,
         "slotPosName": "Shoulder"
       },
       "data": {
-        "id": 210430053,
-        "name": "Nuakum Pauldrons",
-        "grade": "Unique",
-        "gradeName": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Shoulder.png",
-        "level": 86,
-        "levelValue": 11,
-        "enchantLevel": 11,
+        "id": 210420011,
+        "name": "Ancient Spirit Pauldrons",
+        "grade": "Epic",
+        "gradeName": "Heroic",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0050_T05_Shoulder.png",
+        "level": 110,
+        "levelValue": 17,
+        "enchantLevel": 17,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
         "enchantable": true,
         "surpassable": true,
         "decomposable": true,
-        "maxEnchantLevel": 15,
+        "maxEnchantLevel": 20,
         "maxExceedEnchantLevel": 5,
         "raceName": "All",
         "categoryName": "Pauldrons",
         "type": "Equip",
         "equipLevel": 45,
-        "magicStoneSlotCount": 4,
+        "magicStoneSlotCount": 5,
         "costumes": [
-          "Guardian of Honor (Pauldrons)"
+          "Sky Song (Pauldrons)"
         ],
-        "subStatCount": 4,
-        "subSkillCountMax": 4,
+        "subStatCount": 5,
+        "subSkillCountMax": 5,
         "subStatRandom": true,
         "mainStats": [
           {
             "id": "ArmorDefense",
             "name": "Defense",
-            "value": "477",
-            "extra": "275",
+            "value": "612",
+            "extra": "544",
             "exceed": false
           },
           {
             "id": "HPMax",
             "name": "HP",
-            "value": "215",
-            "extra": "220",
+            "value": "275",
+            "extra": "439",
             "exceed": false
           }
         ],
-        "soulBindRate": "88.6",
+        "soulBindRate": "94.9",
         "subStats": [
           {
             "id": "Critical",
             "name": "Critical Hit",
-            "value": "27",
+            "value": "37",
             "added": false
           },
           {
             "id": "AmplifyCriticalDamage",
             "name": "Critical Damage Boost",
-            "value": "12.2%",
+            "value": "14.5%",
             "added": false
           },
           {
             "id": "HardHit",
             "name": "Double Chance",
-            "value": "1.7%",
+            "value": "2.1%",
             "added": false
           }
         ],
         "subSkills": [
           {
-            "id": 16770000,
+            "id": 16760000,
             "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_007.png",
-            "name": "Spirit Communion",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_006.png",
+            "name": "Mental Focus",
+            "added": false
+          },
+          {
+            "id": 16740000,
+            "level": 1,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_012.png",
+            "name": "Corrode",
             "added": false
           }
         ],
         "magicStoneStat": [
           {
-            "id": "CriticalResist",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
+            "id": "WeaponFixingDamage",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
             "value": "+5",
-            "name": "Critical Hit Resist",
-            "grade": "Common",
+            "name": "Attack",
+            "grade": "Legend",
             "slotPos": 0
           },
           {
             "id": "WeaponFixingDamage",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
             "value": "+3",
             "name": "Attack",
             "grade": "Rare",
             "slotPos": 1
           },
           {
-            "id": "WeaponFixingDamage",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+1",
-            "name": "Attack",
-            "grade": "Common",
+            "id": "Accuracy",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+            "value": "+7",
+            "name": "Accuracy Bonus",
+            "grade": "Rare",
             "slotPos": 2
           },
           {
-            "id": "HPMax",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+30",
-            "name": "HP",
-            "grade": "Common",
+            "id": "Critical",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+            "value": "+15",
+            "name": "Critical Hit",
+            "grade": "Unique",
             "slotPos": 3
+          },
+          {
+            "id": "MPMax",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+            "value": "+80",
+            "name": "MP",
+            "grade": "Unique",
+            "slotPos": 4
           }
         ],
         "sources": [
@@ -2316,8 +2341,8 @@
     {
       "slot_pos": 10,
       "slot": {
-        "enchantLevel": 13,
-        "exceedLevel": 0,
+        "enchantLevel": 15,
+        "exceedLevel": 2,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Sun_09.png",
         "id": 310130095,
@@ -2332,8 +2357,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Sun_09.png",
         "level": 98,
-        "levelValue": 13,
-        "enchantLevel": 13,
+        "levelValue": 15,
+        "enchantLevel": 15,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -2358,14 +2383,14 @@
             "id": "WeaponFixingDamage",
             "name": "Attack",
             "value": "151",
-            "extra": "70",
+            "extra": "82",
             "exceed": false
           },
           {
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "363",
-            "extra": "181",
+            "extra": "209",
             "exceed": false
           }
         ],
@@ -2445,143 +2470,14 @@
     {
       "slot_pos": 12,
       "slot": {
-        "enchantLevel": 12,
-        "exceedLevel": 0,
-        "grade": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
-        "id": 310230053,
-        "name": "Enraged Kromede Earrings",
-        "slotPos": 12,
-        "slotPosName": "Earring2"
-      },
-      "data": {
-        "id": 310230053,
-        "name": "Enraged Kromede Earrings",
-        "grade": "Unique",
-        "gradeName": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_0053.png",
-        "level": 86,
-        "levelValue": 12,
-        "enchantLevel": 12,
-        "storable": true,
-        "tradable": false,
-        "tradablePersonal": false,
-        "enchantable": true,
-        "surpassable": true,
-        "decomposable": true,
-        "maxEnchantLevel": 15,
-        "maxExceedEnchantLevel": 5,
-        "raceName": "All",
-        "categoryName": "Earrings",
-        "type": "Accessory",
-        "equipLevel": 45,
-        "magicStoneSlotCount": 4,
-        "costumes": [
-          "Eclipsing Flame (Earrings)"
-        ],
-        "subStatCount": 4,
-        "subSkillCountMax": 4,
-        "subStatRandom": true,
-        "mainStats": [
-          {
-            "id": "WeaponFixingDamage",
-            "name": "Attack",
-            "value": "111",
-            "extra": "57",
-            "exceed": false
-          },
-          {
-            "id": "ArmorDefense",
-            "name": "Defense",
-            "value": "265",
-            "extra": "145",
-            "exceed": false
-          }
-        ],
-        "soulBindRate": "92.3",
-        "subStats": [
-          {
-            "id": "STR",
-            "name": "Might",
-            "value": "16",
-            "added": false
-          },
-          {
-            "id": "Critical",
-            "name": "Critical Hit",
-            "value": "41",
-            "added": false
-          }
-        ],
-        "subSkills": [
-          {
-            "id": 16760000,
-            "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_006.png",
-            "name": "Mental Focus",
-            "added": false
-          },
-          {
-            "id": 16710000,
-            "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_004.png",
-            "name": "Spirit Strike",
-            "added": false
-          }
-        ],
-        "magicStoneStat": [
-          {
-            "id": "MPMax",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png",
-            "value": "+30",
-            "name": "MP",
-            "grade": "Rare",
-            "slotPos": 0
-          },
-          {
-            "id": "WeaponFixingDamage",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png",
-            "value": "+3",
-            "name": "Attack",
-            "grade": "Rare",
-            "slotPos": 1
-          },
-          {
-            "id": "Accuracy",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png",
-            "value": "+5",
-            "name": "Accuracy Bonus",
-            "grade": "Common",
-            "slotPos": 2
-          },
-          {
-            "id": "Critical",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png",
-            "value": "+7",
-            "name": "Critical Hit",
-            "grade": "Rare",
-            "slotPos": 3
-          }
-        ],
-        "sources": [
-          "Reward Chest",
-          "Expedition",
-          "Sanctuary"
-        ],
-        "favorite": false
-      }
-    },
-    {
-      "slot_pos": 11,
-      "slot": {
-        "enchantLevel": 13,
-        "exceedLevel": 0,
+        "enchantLevel": 15,
+        "exceedLevel": 2,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
         "id": 310230097,
         "name": "Afflicted Bakarma Earrings",
-        "slotPos": 11,
-        "slotPosName": "Earring1"
+        "slotPos": 12,
+        "slotPosName": "Earring2"
       },
       "data": {
         "id": 310230097,
@@ -2590,8 +2486,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
         "level": 98,
-        "levelValue": 13,
-        "enchantLevel": 13,
+        "levelValue": 15,
+        "enchantLevel": 15,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -2616,14 +2512,14 @@
             "id": "WeaponFixingDamage",
             "name": "Attack",
             "value": "126",
-            "extra": "70",
+            "extra": "82",
             "exceed": false
           },
           {
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "303",
-            "extra": "181",
+            "extra": "209",
             "exceed": false
           }
         ],
@@ -2702,26 +2598,155 @@
       }
     },
     {
-      "slot_pos": 13,
+      "slot_pos": 11,
       "slot": {
-        "enchantLevel": 13,
-        "exceedLevel": 0,
+        "enchantLevel": 15,
+        "exceedLevel": 2,
         "grade": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
-        "id": 310330053,
-        "name": "Enraged Kromede Ring",
-        "slotPos": 13,
-        "slotPosName": "Ring1"
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
+        "id": 310230097,
+        "name": "Afflicted Bakarma Earrings",
+        "slotPos": 11,
+        "slotPosName": "Earring1"
       },
       "data": {
-        "id": 310330053,
-        "name": "Enraged Kromede Ring",
+        "id": 310230097,
+        "name": "Afflicted Bakarma Earrings",
         "grade": "Unique",
         "gradeName": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_0053.png",
-        "level": 86,
-        "levelValue": 13,
-        "enchantLevel": 13,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
+        "level": 98,
+        "levelValue": 15,
+        "enchantLevel": 15,
+        "storable": true,
+        "tradable": false,
+        "tradablePersonal": false,
+        "enchantable": true,
+        "surpassable": true,
+        "decomposable": true,
+        "maxEnchantLevel": 15,
+        "maxExceedEnchantLevel": 5,
+        "raceName": "All",
+        "categoryName": "Earrings",
+        "type": "Accessory",
+        "equipLevel": 45,
+        "magicStoneSlotCount": 4,
+        "costumes": [
+          "Argent Star (Earrings)"
+        ],
+        "subStatCount": 4,
+        "subSkillCountMax": 4,
+        "subStatRandom": true,
+        "mainStats": [
+          {
+            "id": "WeaponFixingDamage",
+            "name": "Attack",
+            "value": "126",
+            "extra": "82",
+            "exceed": false
+          },
+          {
+            "id": "ArmorDefense",
+            "name": "Defense",
+            "value": "303",
+            "extra": "209",
+            "exceed": false
+          }
+        ],
+        "soulBindRate": "88.4",
+        "subStats": [
+          {
+            "id": "STR",
+            "name": "Might",
+            "value": "16",
+            "added": false
+          },
+          {
+            "id": "Critical",
+            "name": "Critical Hit",
+            "value": "41",
+            "added": false
+          }
+        ],
+        "subSkills": [
+          {
+            "id": 16760000,
+            "level": 1,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_006.png",
+            "name": "Mental Focus",
+            "added": false
+          },
+          {
+            "id": 16710000,
+            "level": 1,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_004.png",
+            "name": "Spirit Strike",
+            "added": false
+          }
+        ],
+        "magicStoneStat": [
+          {
+            "id": "WeaponFixingDamage",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png",
+            "value": "+2",
+            "name": "Attack",
+            "grade": "Common",
+            "slotPos": 0
+          },
+          {
+            "id": "MPMax",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png",
+            "value": "+23",
+            "name": "MP",
+            "grade": "Common",
+            "slotPos": 1
+          },
+          {
+            "id": "HPMax",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png",
+            "value": "+45",
+            "name": "HP",
+            "grade": "Common",
+            "slotPos": 2
+          },
+          {
+            "id": "WeaponFixingDamage",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png",
+            "value": "+4",
+            "name": "Attack",
+            "grade": "Rare",
+            "slotPos": 3
+          }
+        ],
+        "sources": [
+          "Reward Chest",
+          "Expedition",
+          "Sanctuary"
+        ],
+        "favorite": false
+      }
+    },
+    {
+      "slot_pos": 14,
+      "slot": {
+        "enchantLevel": 15,
+        "exceedLevel": 2,
+        "grade": "Unique",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
+        "id": 310330097,
+        "name": "Afflicted Bakarma Ring",
+        "slotPos": 14,
+        "slotPosName": "Ring2"
+      },
+      "data": {
+        "id": 310330097,
+        "name": "Afflicted Bakarma Ring",
+        "grade": "Unique",
+        "gradeName": "Unique",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
+        "level": 98,
+        "levelValue": 15,
+        "enchantLevel": 15,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -2742,19 +2767,19 @@
           {
             "id": "WeaponFixingDamage",
             "name": "Attack",
-            "value": "88",
-            "extra": "62",
+            "value": "101",
+            "extra": "82",
             "exceed": false
           },
           {
             "id": "ArmorDefense",
             "name": "Defense",
-            "value": "212",
-            "extra": "158",
+            "value": "242",
+            "extra": "209",
             "exceed": false
           }
         ],
-        "soulBindRate": "92.8",
+        "soulBindRate": "88.5",
         "subStats": [
           {
             "id": "WeaponFixingDamage",
@@ -2787,33 +2812,33 @@
         "magicStoneStat": [
           {
             "id": "MPMax",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png",
-            "value": "+30",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png",
+            "value": "+23",
             "name": "MP",
-            "grade": "Rare",
+            "grade": "Common",
             "slotPos": 0
           },
           {
-            "id": "Block",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png",
-            "value": "+7",
-            "name": "Block",
-            "grade": "Common",
+            "id": "WeaponFixingDamage",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png",
+            "value": "+4",
+            "name": "Attack",
+            "grade": "Rare",
             "slotPos": 1
           },
           {
-            "id": "WeaponFixingDamage",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png",
-            "value": "+1",
-            "name": "Attack",
+            "id": "Evasion",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png",
+            "value": "+6",
+            "name": "Evasion Bonus",
             "grade": "Common",
             "slotPos": 2
           },
           {
-            "id": "WeaponFixingDamage",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_001.png",
-            "value": "+3",
-            "name": "Attack",
+            "id": "Block",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png",
+            "value": "+13",
+            "name": "Block",
             "grade": "Rare",
             "slotPos": 3
           }
@@ -2827,16 +2852,16 @@
       }
     },
     {
-      "slot_pos": 14,
+      "slot_pos": 13,
       "slot": {
-        "enchantLevel": 13,
-        "exceedLevel": 0,
+        "enchantLevel": 15,
+        "exceedLevel": 2,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
         "id": 310330097,
         "name": "Afflicted Bakarma Ring",
-        "slotPos": 14,
-        "slotPosName": "Ring2"
+        "slotPos": 13,
+        "slotPosName": "Ring1"
       },
       "data": {
         "id": 310330097,
@@ -2845,8 +2870,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
         "level": 98,
-        "levelValue": 13,
-        "enchantLevel": 13,
+        "levelValue": 15,
+        "enchantLevel": 15,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -2868,14 +2893,14 @@
             "id": "WeaponFixingDamage",
             "name": "Attack",
             "value": "101",
-            "extra": "70",
+            "extra": "82",
             "exceed": false
           },
           {
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "242",
-            "extra": "181",
+            "extra": "209",
             "exceed": false
           }
         ],
@@ -2909,6 +2934,40 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_030.png",
             "name": "Elemental Fusion",
             "added": false
+          }
+        ],
+        "magicStoneStat": [
+          {
+            "id": "Critical",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png",
+            "value": "+9",
+            "name": "Critical Hit",
+            "grade": "Rare",
+            "slotPos": 0
+          },
+          {
+            "id": "WeaponFixingDamage",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png",
+            "value": "+4",
+            "name": "Attack",
+            "grade": "Rare",
+            "slotPos": 1
+          },
+          {
+            "id": "MPMax",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png",
+            "value": "+65",
+            "name": "MP",
+            "grade": "Legend",
+            "slotPos": 2
+          },
+          {
+            "id": "MPMax",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_SoulStone_A_c_002.png",
+            "value": "+23",
+            "name": "MP",
+            "grade": "Common",
+            "slotPos": 3
           }
         ],
         "sources": [
@@ -3387,7 +3446,7 @@
     {
       "slot_pos": 41,
       "slot": {
-        "enchantLevel": 2,
+        "enchantLevel": 5,
         "exceedLevel": 0,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
@@ -3403,8 +3462,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Grail_u_PveSet2.png",
         "level": 80,
-        "levelValue": 2,
-        "enchantLevel": 2,
+        "levelValue": 5,
+        "enchantLevel": 5,
         "storable": false,
         "tradable": false,
         "tradablePersonal": false,
@@ -3424,7 +3483,7 @@
             "id": "Time",
             "name": "Time [Siel]",
             "value": "20",
-            "extra": "2",
+            "extra": "5",
             "exceed": false
           }
         ],
@@ -3432,7 +3491,7 @@
         "subSkills": [
           {
             "id": 16300000,
-            "level": 1,
+            "level": 3,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_030.png",
             "name": "Elemental Fusion",
             "added": false
@@ -3446,7 +3505,7 @@
           },
           {
             "id": 16790000,
-            "level": 3,
+            "level": 4,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_AS_SKILL_Passive_009.png",
             "name": "Revitalization Contract",
             "added": false
@@ -3462,7 +3521,7 @@
         "set": {
           "id": "Arcana_A_set_001",
           "name": "Primal Vigor",
-          "equippedCount": 2,
+          "equippedCount": 1,
           "items": [
             {
               "id": 810130001,
@@ -3513,7 +3572,6 @@
               "id": 810330001,
               "name": "Compass of Vigor",
               "grade": "Unique",
-              "equipped": true,
               "children": [
                 {
                   "id": 810340001,
@@ -3598,24 +3656,24 @@
     {
       "slot_pos": 42,
       "slot": {
-        "enchantLevel": 2,
+        "enchantLevel": 5,
         "exceedLevel": 0,
         "grade": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_DefenceSet2.png",
-        "id": 810230002,
-        "name": "Parchment of Magic",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PvpSet1.png",
+        "id": 810230007,
+        "name": "Parchment of Indomitability",
         "slotPos": 42,
         "slotPosName": "Arcana2"
       },
       "data": {
-        "id": 810230002,
-        "name": "Parchment of Magic",
+        "id": 810230007,
+        "name": "Parchment of Indomitability",
         "grade": "Unique",
         "gradeName": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_DefenceSet2.png",
-        "level": 80,
-        "levelValue": 2,
-        "enchantLevel": 2,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Parchment_u_PvpSet1.png",
+        "level": 90,
+        "levelValue": 5,
+        "enchantLevel": 5,
         "storable": false,
         "tradable": false,
         "tradablePersonal": false,
@@ -3635,24 +3693,17 @@
             "id": "Destiny",
             "name": "Destiny [Marchutan]",
             "value": "20",
-            "extra": "2",
+            "extra": "10",
             "exceed": false
           }
         ],
         "soulBindRate": "100",
         "subSkills": [
           {
-            "id": 16300000,
-            "level": 2,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_030.png",
-            "name": "Elemental Fusion",
-            "added": false
-          },
-          {
-            "id": 16130000,
+            "id": 16140000,
             "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_013.png",
-            "name": "Summon: Earth Spirit",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_014.png",
+            "name": "Jointstrike: Curse",
             "added": false
           },
           {
@@ -3663,10 +3714,250 @@
             "added": false
           },
           {
-            "id": 16140000,
+            "id": 16300000,
+            "level": 4,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_030.png",
+            "name": "Elemental Fusion",
+            "added": false
+          },
+          {
+            "id": 16330000,
+            "level": 2,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_033.png",
+            "name": "Dimensional Control",
+            "added": false
+          }
+        ],
+        "set": {
+          "id": "Arcana_A_set_007",
+          "name": "Indomitable Dedication",
+          "equippedCount": 2,
+          "items": [
+            {
+              "id": 810130007,
+              "name": "Chalice of Indomitability",
+              "grade": "Unique",
+              "children": [
+                {
+                  "id": 810140007,
+                  "name": "Chalice of Indomitability",
+                  "grade": "Legend"
+                },
+                {
+                  "id": 810150007,
+                  "name": "Chalice of Indomitability",
+                  "grade": "Rare"
+                },
+                {
+                  "id": 810160007,
+                  "name": "Chalice of Indomitability",
+                  "grade": "Common"
+                }
+              ]
+            },
+            {
+              "id": 810230007,
+              "name": "Parchment of Indomitability",
+              "grade": "Unique",
+              "equipped": true,
+              "children": [
+                {
+                  "id": 810240007,
+                  "name": "Parchment of Indomitability",
+                  "grade": "Legend"
+                },
+                {
+                  "id": 810250007,
+                  "name": "Parchment of Indomitability",
+                  "grade": "Rare"
+                },
+                {
+                  "id": 810260007,
+                  "name": "Parchment of Indomitability",
+                  "grade": "Common"
+                }
+              ]
+            },
+            {
+              "id": 810330007,
+              "name": "Compass of Indomitability",
+              "grade": "Unique",
+              "children": [
+                {
+                  "id": 810340007,
+                  "name": "Compass of Indomitability",
+                  "grade": "Legend"
+                },
+                {
+                  "id": 810350007,
+                  "name": "Compass of Indomitability",
+                  "grade": "Rare"
+                },
+                {
+                  "id": 810360007,
+                  "name": "Compass of Indomitability",
+                  "grade": "Common"
+                }
+              ]
+            },
+            {
+              "id": 810430007,
+              "name": "Bell of Indomitability",
+              "grade": "Unique",
+              "children": [
+                {
+                  "id": 810440007,
+                  "name": "Bell of Indomitability",
+                  "grade": "Legend"
+                },
+                {
+                  "id": 810450007,
+                  "name": "Bell of Indomitability",
+                  "grade": "Rare"
+                },
+                {
+                  "id": 810460007,
+                  "name": "Bell of Indomitability",
+                  "grade": "Common"
+                }
+              ]
+            },
+            {
+              "id": 810530007,
+              "name": "Mirror of Indomitability",
+              "grade": "Unique",
+              "children": [
+                {
+                  "id": 810540007,
+                  "name": "Mirror of Indomitability",
+                  "grade": "Legend"
+                },
+                {
+                  "id": 810550007,
+                  "name": "Mirror of Indomitability",
+                  "grade": "Rare"
+                },
+                {
+                  "id": 810560007,
+                  "name": "Mirror of Indomitability",
+                  "grade": "Common"
+                }
+              ]
+            },
+            {
+              "id": 810630007,
+              "name": "Scales of Indomitability",
+              "grade": "Unique",
+              "equipped": true,
+              "children": [
+                {
+                  "id": 810640007,
+                  "name": "Scales of Indomitability",
+                  "grade": "Legend"
+                },
+                {
+                  "id": 810650007,
+                  "name": "Scales of Indomitability",
+                  "grade": "Rare"
+                },
+                {
+                  "id": 810660007,
+                  "name": "Scales of Indomitability",
+                  "grade": "Common"
+                }
+              ]
+            }
+          ],
+          "bonuses": [
+            {
+              "degree": 2,
+              "descriptions": [
+                "+5% PvP Damage Tolerance"
+              ]
+            },
+            {
+              "degree": 4,
+              "descriptions": [
+                "+50% PvP Damage Tolerance for 5s when afflicted with Stun, Knockdown, Airborne, Grab, Frost, or Fear, +1,000 Critical Hit Resist [Cooldown: 2min 30s]"
+              ]
+            }
+          ]
+        },
+        "favorite": false
+      }
+    },
+    {
+      "slot_pos": 43,
+      "slot": {
+        "enchantLevel": 5,
+        "exceedLevel": 0,
+        "grade": "Unique",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_DefenceSet2.png",
+        "id": 810330002,
+        "name": "Compass of Magic",
+        "slotPos": 43,
+        "slotPosName": "Arcana3"
+      },
+      "data": {
+        "id": 810330002,
+        "name": "Compass of Magic",
+        "grade": "Unique",
+        "gradeName": "Unique",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_DefenceSet2.png",
+        "level": 80,
+        "levelValue": 5,
+        "enchantLevel": 5,
+        "storable": false,
+        "tradable": false,
+        "tradablePersonal": false,
+        "enchantable": true,
+        "surpassable": false,
+        "decomposable": true,
+        "maxEnchantLevel": 5,
+        "raceName": "All",
+        "categoryName": "Compass",
+        "type": "Equip",
+        "equipLevel": 45,
+        "subStatCount": 0,
+        "subSkillCountMax": 4,
+        "subStatRandom": true,
+        "mainStats": [
+          {
+            "id": "Death",
+            "name": "Death [Triniel]",
+            "value": "20",
+            "extra": "5",
+            "exceed": false
+          }
+        ],
+        "soulBindRate": "100",
+        "subSkills": [
+          {
+            "id": 16110000,
+            "level": 3,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_011.png",
+            "name": "Summon: Water Spirit",
+            "added": false
+          },
+          {
+            "id": 16340000,
+            "level": 2,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_034.png",
+            "name": "Rapid Scattershot",
+            "added": false
+          },
+          {
+            "id": 16040000,
+            "level": 3,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_004.png",
+            "name": "Combustion",
+            "added": false
+          },
+          {
+            "id": 16200000,
             "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_014.png",
-            "name": "Jointstrike: Curse",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
+            "name": "Defiance",
             "added": false
           }
         ],
@@ -3701,7 +3992,6 @@
               "id": 810230002,
               "name": "Parchment of Magic",
               "grade": "Unique",
-              "equipped": true,
               "children": [
                 {
                   "id": 810240002,
@@ -3724,6 +4014,7 @@
               "id": 810330002,
               "name": "Compass of Magic",
               "grade": "Unique",
+              "equipped": true,
               "children": [
                 {
                   "id": 810340002,
@@ -3808,220 +4099,9 @@
       }
     },
     {
-      "slot_pos": 43,
-      "slot": {
-        "enchantLevel": 3,
-        "exceedLevel": 0,
-        "grade": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
-        "id": 810330001,
-        "name": "Compass of Vigor",
-        "slotPos": 43,
-        "slotPosName": "Arcana3"
-      },
-      "data": {
-        "id": 810330001,
-        "name": "Compass of Vigor",
-        "grade": "Unique",
-        "gradeName": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Compass_u_PveSet2.png",
-        "level": 80,
-        "levelValue": 3,
-        "enchantLevel": 3,
-        "storable": false,
-        "tradable": false,
-        "tradablePersonal": false,
-        "enchantable": true,
-        "surpassable": false,
-        "decomposable": true,
-        "maxEnchantLevel": 5,
-        "raceName": "All",
-        "categoryName": "Compass",
-        "type": "Equip",
-        "equipLevel": 45,
-        "subStatCount": 0,
-        "subSkillCountMax": 4,
-        "subStatRandom": true,
-        "mainStats": [
-          {
-            "id": "Freedom",
-            "name": "Freedom [Vaizel]",
-            "value": "20",
-            "extra": "3",
-            "exceed": false
-          }
-        ],
-        "soulBindRate": "100",
-        "subSkills": [
-          {
-            "id": 16040000,
-            "level": 2,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_004.png",
-            "name": "Combustion",
-            "added": false
-          },
-          {
-            "id": 16200000,
-            "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_CO_SKILL_002.png",
-            "name": "Defiance",
-            "added": false
-          },
-          {
-            "id": 16120000,
-            "level": 2,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_012.png",
-            "name": "Summon: Wind Spirit",
-            "added": false
-          },
-          {
-            "id": 16340000,
-            "level": 2,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_034.png",
-            "name": "Rapid Scattershot",
-            "added": false
-          }
-        ],
-        "set": {
-          "id": "Arcana_A_set_001",
-          "name": "Primal Vigor",
-          "equippedCount": 2,
-          "items": [
-            {
-              "id": 810130001,
-              "name": "Chalice of Vigor",
-              "grade": "Unique",
-              "equipped": true,
-              "children": [
-                {
-                  "id": 810140001,
-                  "name": "Chalice of Vigor",
-                  "grade": "Legend"
-                },
-                {
-                  "id": 810150001,
-                  "name": "Chalice of Vigor",
-                  "grade": "Rare"
-                },
-                {
-                  "id": 810160001,
-                  "name": "Chalice of Vigor",
-                  "grade": "Common"
-                }
-              ]
-            },
-            {
-              "id": 810230001,
-              "name": "Parchment of Vigor",
-              "grade": "Unique",
-              "children": [
-                {
-                  "id": 810240001,
-                  "name": "Parchment of Vigor",
-                  "grade": "Legend"
-                },
-                {
-                  "id": 810250001,
-                  "name": "Parchment of Vigor",
-                  "grade": "Rare"
-                },
-                {
-                  "id": 810260001,
-                  "name": "Parchment of Vigor",
-                  "grade": "Common"
-                }
-              ]
-            },
-            {
-              "id": 810330001,
-              "name": "Compass of Vigor",
-              "grade": "Unique",
-              "equipped": true,
-              "children": [
-                {
-                  "id": 810340001,
-                  "name": "Compass of Vigor",
-                  "grade": "Legend"
-                },
-                {
-                  "id": 810350001,
-                  "name": "Compass of Vigor",
-                  "grade": "Rare"
-                },
-                {
-                  "id": 810360001,
-                  "name": "Compass of Vigor",
-                  "grade": "Common"
-                }
-              ]
-            },
-            {
-              "id": 810430001,
-              "name": "Bell of Vigor",
-              "grade": "Unique",
-              "children": [
-                {
-                  "id": 810440001,
-                  "name": "Bell of Vigor",
-                  "grade": "Legend"
-                },
-                {
-                  "id": 810450001,
-                  "name": "Bell of Vigor",
-                  "grade": "Rare"
-                },
-                {
-                  "id": 810460001,
-                  "name": "Bell of Vigor",
-                  "grade": "Common"
-                }
-              ]
-            },
-            {
-              "id": 810530001,
-              "name": "Mirror of Vigor",
-              "grade": "Unique",
-              "children": [
-                {
-                  "id": 810540001,
-                  "name": "Mirror of Vigor",
-                  "grade": "Legend"
-                },
-                {
-                  "id": 810550001,
-                  "name": "Mirror of Vigor",
-                  "grade": "Rare"
-                },
-                {
-                  "id": 810560001,
-                  "name": "Mirror of Vigor",
-                  "grade": "Common"
-                }
-              ]
-            }
-          ],
-          "bonuses": [
-            {
-              "degree": 2,
-              "descriptions": [
-                "+60 PvE Attack when HP is 70% or more"
-              ]
-            },
-            {
-              "degree": 4,
-              "descriptions": [
-                "+150 PvE Attack when HP is 70% or more"
-              ]
-            }
-          ]
-        },
-        "favorite": false
-      }
-    },
-    {
       "slot_pos": 44,
       "slot": {
-        "enchantLevel": 2,
+        "enchantLevel": 4,
         "exceedLevel": 0,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
@@ -4037,8 +4117,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
         "level": 80,
-        "levelValue": 2,
-        "enchantLevel": 2,
+        "levelValue": 4,
+        "enchantLevel": 4,
         "storable": false,
         "tradable": false,
         "tradablePersonal": false,
@@ -4058,38 +4138,38 @@
             "id": "Destruction",
             "name": "Destruction [Zikel]",
             "value": "20",
-            "extra": "2",
+            "extra": "4",
             "exceed": false
           }
         ],
         "soulBindRate": "100",
         "subSkills": [
           {
-            "id": 16750000,
-            "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_011.png",
-            "name": "Spirit Revitalization",
+            "id": 16770000,
+            "level": 2,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_007.png",
+            "name": "Spirit Communion",
             "added": false
           },
           {
-            "id": 16710000,
+            "id": 16730000,
             "level": 1,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_004.png",
-            "name": "Spirit Strike",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_003.png",
+            "name": "Spirit's Descent",
             "added": false
           },
           {
             "id": 16780000,
-            "level": 2,
+            "level": 1,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_008.png",
             "name": "Element Unification",
             "added": false
           },
           {
-            "id": 16730000,
-            "level": 2,
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_003.png",
-            "name": "Spirit's Descent",
+            "id": 16710000,
+            "level": 4,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_004.png",
+            "name": "Spirit Strike",
             "added": false
           }
         ],
@@ -4124,7 +4204,6 @@
               "id": 810230002,
               "name": "Parchment of Magic",
               "grade": "Unique",
-              "equipped": true,
               "children": [
                 {
                   "id": 810240002,
@@ -4147,6 +4226,7 @@
               "id": 810330002,
               "name": "Compass of Magic",
               "grade": "Unique",
+              "equipped": true,
               "children": [
                 {
                   "id": 810340002,
@@ -4233,7 +4313,7 @@
     {
       "slot_pos": 45,
       "slot": {
-        "enchantLevel": 1,
+        "enchantLevel": 2,
         "exceedLevel": 0,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_DefenceSet2.png",
@@ -4249,8 +4329,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_DefenceSet2.png",
         "level": 80,
-        "levelValue": 1,
-        "enchantLevel": 1,
+        "levelValue": 2,
+        "enchantLevel": 2,
         "storable": false,
         "tradable": false,
         "tradablePersonal": false,
@@ -4270,7 +4350,7 @@
             "id": "Wisdom",
             "name": "Wisdom [Lumiel]",
             "value": "20",
-            "extra": "1",
+            "extra": "2",
             "exceed": false
           }
         ],
@@ -4278,7 +4358,7 @@
         "subSkills": [
           {
             "id": 16760000,
-            "level": 1,
+            "level": 2,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_006.png",
             "name": "Mental Focus",
             "added": false
@@ -4336,7 +4416,6 @@
               "id": 810230002,
               "name": "Parchment of Magic",
               "grade": "Unique",
-              "equipped": true,
               "children": [
                 {
                   "id": 810240002,
@@ -4359,6 +4438,7 @@
               "id": 810330002,
               "name": "Compass of Magic",
               "grade": "Unique",
+              "equipped": true,
               "children": [
                 {
                   "id": 810340002,
@@ -4435,6 +4515,246 @@
               "degree": 4,
               "descriptions": [
                 "+1,000 PvE Defense when MP is 50% or more"
+              ]
+            }
+          ]
+        },
+        "favorite": false
+      }
+    },
+    {
+      "slot_pos": 46,
+      "slot": {
+        "enchantLevel": 4,
+        "exceedLevel": 0,
+        "grade": "Unique",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PvpSet1.png",
+        "id": 810630007,
+        "name": "Scales of Indomitability",
+        "slotPos": 46,
+        "slotPosName": "Arcana6"
+      },
+      "data": {
+        "id": 810630007,
+        "name": "Scales of Indomitability",
+        "grade": "Unique",
+        "gradeName": "Unique",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Libra_u_PvpSet1.png",
+        "level": 90,
+        "levelValue": 4,
+        "enchantLevel": 4,
+        "storable": false,
+        "tradable": false,
+        "tradablePersonal": false,
+        "enchantable": true,
+        "surpassable": false,
+        "decomposable": true,
+        "maxEnchantLevel": 5,
+        "raceName": "All",
+        "categoryName": "Scales",
+        "type": "Equip",
+        "equipLevel": 45,
+        "subStatCount": 0,
+        "subSkillCountMax": 4,
+        "subStatRandom": true,
+        "mainStats": [
+          {
+            "id": "Life",
+            "name": "Life [Yustiel]",
+            "value": "10",
+            "extra": "4",
+            "exceed": false
+          },
+          {
+            "id": "Destruction",
+            "name": "Destruction [Zikel]",
+            "value": "10",
+            "extra": "4",
+            "exceed": false
+          }
+        ],
+        "soulBindRate": "100",
+        "subSkills": [
+          {
+            "id": 16140000,
+            "level": 2,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_014.png",
+            "name": "Jointstrike: Curse",
+            "added": false
+          },
+          {
+            "id": 16040000,
+            "level": 2,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_004.png",
+            "name": "Combustion",
+            "added": false
+          },
+          {
+            "id": 16100000,
+            "level": 1,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_010.png",
+            "name": "Summon: Fire Spirit",
+            "added": false
+          },
+          {
+            "id": 16070000,
+            "level": 3,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_007.png",
+            "name": "Soul's Cry",
+            "added": false
+          }
+        ],
+        "set": {
+          "id": "Arcana_A_set_007",
+          "name": "Indomitable Dedication",
+          "equippedCount": 2,
+          "items": [
+            {
+              "id": 810130007,
+              "name": "Chalice of Indomitability",
+              "grade": "Unique",
+              "children": [
+                {
+                  "id": 810140007,
+                  "name": "Chalice of Indomitability",
+                  "grade": "Legend"
+                },
+                {
+                  "id": 810150007,
+                  "name": "Chalice of Indomitability",
+                  "grade": "Rare"
+                },
+                {
+                  "id": 810160007,
+                  "name": "Chalice of Indomitability",
+                  "grade": "Common"
+                }
+              ]
+            },
+            {
+              "id": 810230007,
+              "name": "Parchment of Indomitability",
+              "grade": "Unique",
+              "equipped": true,
+              "children": [
+                {
+                  "id": 810240007,
+                  "name": "Parchment of Indomitability",
+                  "grade": "Legend"
+                },
+                {
+                  "id": 810250007,
+                  "name": "Parchment of Indomitability",
+                  "grade": "Rare"
+                },
+                {
+                  "id": 810260007,
+                  "name": "Parchment of Indomitability",
+                  "grade": "Common"
+                }
+              ]
+            },
+            {
+              "id": 810330007,
+              "name": "Compass of Indomitability",
+              "grade": "Unique",
+              "children": [
+                {
+                  "id": 810340007,
+                  "name": "Compass of Indomitability",
+                  "grade": "Legend"
+                },
+                {
+                  "id": 810350007,
+                  "name": "Compass of Indomitability",
+                  "grade": "Rare"
+                },
+                {
+                  "id": 810360007,
+                  "name": "Compass of Indomitability",
+                  "grade": "Common"
+                }
+              ]
+            },
+            {
+              "id": 810430007,
+              "name": "Bell of Indomitability",
+              "grade": "Unique",
+              "children": [
+                {
+                  "id": 810440007,
+                  "name": "Bell of Indomitability",
+                  "grade": "Legend"
+                },
+                {
+                  "id": 810450007,
+                  "name": "Bell of Indomitability",
+                  "grade": "Rare"
+                },
+                {
+                  "id": 810460007,
+                  "name": "Bell of Indomitability",
+                  "grade": "Common"
+                }
+              ]
+            },
+            {
+              "id": 810530007,
+              "name": "Mirror of Indomitability",
+              "grade": "Unique",
+              "children": [
+                {
+                  "id": 810540007,
+                  "name": "Mirror of Indomitability",
+                  "grade": "Legend"
+                },
+                {
+                  "id": 810550007,
+                  "name": "Mirror of Indomitability",
+                  "grade": "Rare"
+                },
+                {
+                  "id": 810560007,
+                  "name": "Mirror of Indomitability",
+                  "grade": "Common"
+                }
+              ]
+            },
+            {
+              "id": 810630007,
+              "name": "Scales of Indomitability",
+              "grade": "Unique",
+              "equipped": true,
+              "children": [
+                {
+                  "id": 810640007,
+                  "name": "Scales of Indomitability",
+                  "grade": "Legend"
+                },
+                {
+                  "id": 810650007,
+                  "name": "Scales of Indomitability",
+                  "grade": "Rare"
+                },
+                {
+                  "id": 810660007,
+                  "name": "Scales of Indomitability",
+                  "grade": "Common"
+                }
+              ]
+            }
+          ],
+          "bonuses": [
+            {
+              "degree": 2,
+              "descriptions": [
+                "+5% PvP Damage Tolerance"
+              ]
+            },
+            {
+              "degree": 4,
+              "descriptions": [
+                "+50% PvP Damage Tolerance for 5s when afflicted with Stun, Knockdown, Airborne, Grab, Frost, or Fear, +1,000 Critical Hit Resist [Cooldown: 2min 30s]"
               ]
             }
           ]
@@ -24036,8 +24356,8 @@
         "id": 57,
         "name": "Marchutan",
         "open": 1,
-        "openNodeCount": 20,
-        "openPercent": 13,
+        "openNodeCount": 29,
+        "openPercent": 19,
         "totalNodeCount": 152
       },
       "data": {
@@ -24924,7 +25244,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Attack, Critical Hit Resist",
             "nodeId": 570051,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -24940,7 +25260,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 570052,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -24956,7 +25276,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570053,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -25172,7 +25492,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 570068,
-            "open": 0,
+            "open": 1,
             "row": 5,
             "type": "Stat"
           },
@@ -25188,7 +25508,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Endurance",
             "nodeId": 570069,
-            "open": 0,
+            "open": 1,
             "row": 5,
             "type": "Stat"
           },
@@ -25418,7 +25738,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570084,
-            "open": 0,
+            "open": 1,
             "row": 6,
             "type": "Stat"
           },
@@ -25621,7 +25941,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 570098,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -25637,7 +25957,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Block",
             "nodeId": 570099,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -27410,7 +27730,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
             "name": "Weapon Damage Boost",
             "nodeId": 570225,
-            "open": 0,
+            "open": 1,
             "row": 15,
             "type": "Stat"
           }
@@ -27418,34 +27738,37 @@
         "openSkillEffectList": [],
         "openStatEffectList": [
           {
-            "desc": "HP +100"
+            "desc": "HP +200"
           },
           {
-            "desc": "Accuracy Bonus +15"
+            "desc": "Accuracy Bonus +20"
           },
           {
             "desc": "Restoration +2%"
           },
           {
-            "desc": "Critical Hit Resist +15"
+            "desc": "Critical Hit Resist +25"
           },
           {
-            "desc": "Weapon Damage Boost +1.5%"
+            "desc": "Weapon Damage Boost +3%"
           },
           {
             "desc": "HP increase +1%"
           },
           {
-            "desc": "Attack Bonus +9"
+            "desc": "Block +15"
           },
           {
-            "desc": "Block +10"
+            "desc": "Attack Bonus +15"
           },
           {
-            "desc": "Critical Hit +10"
+            "desc": "Critical Hit +15"
           },
           {
             "desc": "Defense Bonus +120"
+          },
+          {
+            "desc": "Endurance +1%"
           }
         ]
       }
