@@ -86,16 +86,16 @@
 Манастоуны;Boots;Nuakum Boots;WeaponFixingDamage;Attack;+1;ед.;
 Манастоуны;Boots;Nuakum Boots;Evasion;Evasion Bonus;+7;ед.;
 Манастоуны;Boots;Nuakum Boots;Critical;Critical Hit;+7;ед.;
-Вещи: основные;Cape;Nuakum Cloak;ArmorDefense;Defense;424;ед.;
-Вещи: прибавка от усиления;Cape;Nuakum Cloak;ArmorDefense [усиление];Defense (усиление);275;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;Cape;Nuakum Cloak;HPMax;HP;172;ед.;
-Вещи: прибавка от усиления;Cape;Nuakum Cloak;HPMax [усиление];HP (усиление);220;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: случайные;Cape;Nuakum Cloak;Critical;Critical Hit;32;ед.;
-Вещи: случайные;Cape;Nuakum Cloak;WeaponFixingDamage;Attack;19;ед.;
-Манастоуны;Cape;Nuakum Cloak;CriticalResist;Critical Hit Resist;+5;ед.;
-Манастоуны;Cape;Nuakum Cloak;CriticalResist;Critical Hit Resist;+5;ед.;
-Манастоуны;Cape;Nuakum Cloak;Accuracy;Accuracy Bonus;+5;ед.;
-Манастоуны;Cape;Nuakum Cloak;WeaponFixingDamage;Attack;+3;ед.;
+Вещи: основные;Cape;Durvati Cloak;ArmorDefense;Defense;484;ед.;
+Вещи: прибавка от усиления;Cape;Durvati Cloak;ArmorDefense [усиление];Defense (усиление);311;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Cape;Durvati Cloak;HPMax;HP;196;ед.;
+Вещи: прибавка от усиления;Cape;Durvati Cloak;HPMax [усиление];HP (усиление);253;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: случайные;Cape;Durvati Cloak;Critical;Critical Hit;33;ед.;
+Вещи: случайные;Cape;Durvati Cloak;WeaponFixingDamage;Attack;20;ед.;
+Манастоуны;Cape;Durvati Cloak;Block;Block;+13;ед.;
+Манастоуны;Cape;Durvati Cloak;Critical;Critical Hit;+6;ед.;
+Манастоуны;Cape;Durvati Cloak;MPMax;MP;+23;ед.;
+Манастоуны;Cape;Durvati Cloak;WeaponFixingDamage;Attack;+8;ед.;
 Вещи: основные;Belt;Noble Belt;ArmorDefense;Defense;500;ед.;
 Вещи: прибавка от усиления;Belt;Noble Belt;ArmorDefense [усиление];Defense (усиление);300;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Belt;Noble Belt;HPMax;HP;1100;ед.;
@@ -267,16 +267,17 @@
 Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;Status Effect Chance;Status Effect Chance;+4%;%;Status Effect Chance +4%
 Даэванион: бонусы открытых узлов;Azphel;Открытые узлы;PvP Attack;PvP Attack;+33;ед.;PvP Attack +33
 Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;HP;HP;+200;ед.;HP +200
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Accuracy Bonus;Accuracy Bonus;+20;ед.;Accuracy Bonus +20
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Endurance Penetration;Endurance Penetration;+1%;%;Endurance Penetration +1%
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Accuracy Bonus;Accuracy Bonus;+30;ед.;Accuracy Bonus +30
 Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Restoration;Restoration;+2%;%;Restoration +2%
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Critical Hit Resist;Critical Hit Resist;+25;ед.;Critical Hit Resist +25
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Weapon Damage Boost;Weapon Damage Boost;+3%;%;Weapon Damage Boost +3%
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Critical Hit Resist;Critical Hit Resist;+35;ед.;Critical Hit Resist +35
 Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;HP increase;HP increase;+1%;%;HP increase +1%
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Weapon Damage Boost;Weapon Damage Boost;+6%;%;Weapon Damage Boost +6%
 Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Block;Block;+15;ед.;Block +15
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Attack Bonus;Attack Bonus;+15;ед.;Attack Bonus +15
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Critical Hit;Critical Hit;+15;ед.;Critical Hit +15
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Defense Bonus;Defense Bonus;+120;ед.;Defense Bonus +120
-Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Endurance;Endurance;+1%;%;Endurance +1%
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Attack Bonus;Attack Bonus;+21;ед.;Attack Bonus +21
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Critical Hit;Critical Hit;+20;ед.;Critical Hit +20
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Defense Bonus;Defense Bonus;+210;ед.;Defense Bonus +210
+Даэванион: бонусы открытых узлов;Marchutan;Открытые узлы;Endurance;Endurance;+2%;%;Endurance +2%
 Титулы: экипированные;Defense;Saint of Altgard;Defense Bonus;Defense Bonus;+300;ед.;Defense Bonus +300
 Титулы: экипированные;Defense;Saint of Altgard;Damage Tolerance;Damage Tolerance;+3%;%;Damage Tolerance +3%
 Титулы: экипированные;Defense;Saint of Altgard;Block;Block;+100;ед.;Block +100

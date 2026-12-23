@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-23T13:39:55+00:00",
+    "captured_at": "2026-12-23T19:56:00+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 258192,
+      "combatPower": 260404,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -175,12 +175,12 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 3331
+          "value": 3369
         }
       ]
     },
     "title": {
-      "ownedCount": 273,
+      "ownedCount": 275,
       "titleList": [
         {
           "equipCategory": "Defense",
@@ -198,8 +198,8 @@
           "grade": "Unique",
           "id": 22030003,
           "name": "Saint of Altgard",
-          "ownedCount": 87,
-          "ownedPercent": 86,
+          "ownedCount": 88,
+          "ownedPercent": 87,
           "statList": [
             {
               "desc": "MP +20"
@@ -223,8 +223,8 @@
           "grade": "Unique",
           "id": 23010021,
           "name": "Unbound by Genus",
-          "ownedCount": 96,
-          "ownedPercent": 89,
+          "ownedCount": 97,
+          "ownedPercent": 90,
           "statList": [
             {
               "desc": "PvE Damage Boost +1%"
@@ -324,8 +324,8 @@
           "id": 57,
           "name": "Marchutan",
           "open": 1,
-          "openNodeCount": 29,
-          "openPercent": 19,
+          "openNodeCount": 42,
+          "openPercent": 28,
           "totalNodeCount": 152
         }
       ]
@@ -418,9 +418,9 @@
           "enchantLevel": 11,
           "exceedLevel": 0,
           "grade": "Unique",
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
-          "id": 210730053,
-          "name": "Nuakum Cloak",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Cape.png",
+          "id": 210730093,
+          "name": "Durvati Cloak",
           "slotPos": 19,
           "slotPosName": "Cape"
         },
@@ -695,9 +695,9 @@
       "wingSkin": {
         "enchantLevel": 0,
         "grade": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_019.png",
-        "id": 40201900,
-        "name": "Dark Veil Wings"
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WingB_007A.png",
+        "id": 40200701,
+        "name": "Dramata Nest Wings"
       }
     },
     "skill": {
@@ -2142,20 +2142,20 @@
         "enchantLevel": 11,
         "exceedLevel": 0,
         "grade": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
-        "id": 210730053,
-        "name": "Nuakum Cloak",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Cape.png",
+        "id": 210730093,
+        "name": "Durvati Cloak",
         "slotPos": 19,
         "slotPosName": "Cape"
       },
       "data": {
-        "id": 210730053,
-        "name": "Nuakum Cloak",
+        "id": 210730093,
+        "name": "Durvati Cloak",
         "grade": "Unique",
         "gradeName": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Cape.png",
-        "level": 86,
-        "levelValue": 16,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Cape.png",
+        "level": 98,
+        "levelValue": 18,
         "enchantLevel": 11,
         "storable": true,
         "tradable": false,
@@ -2171,7 +2171,7 @@
         "equipLevel": 45,
         "magicStoneSlotCount": 4,
         "costumes": [
-          "Guardian of Honor (Cloak)"
+          "Concealed Truth (Cloak)"
         ],
         "subStatCount": 4,
         "subSkillCountMax": 4,
@@ -2180,15 +2180,15 @@
           {
             "id": "ArmorDefense",
             "name": "Defense",
-            "value": "424",
-            "extra": "275",
+            "value": "484",
+            "extra": "311",
             "exceed": false
           },
           {
             "id": "HPMax",
             "name": "HP",
-            "value": "172",
-            "extra": "220",
+            "value": "196",
+            "extra": "253",
             "exceed": false
           }
         ],
@@ -2197,13 +2197,13 @@
           {
             "id": "Critical",
             "name": "Critical Hit",
-            "value": "32",
+            "value": "33",
             "added": false
           },
           {
             "id": "WeaponFixingDamage",
             "name": "Attack",
-            "value": "19",
+            "value": "20",
             "added": false
           }
         ],
@@ -2225,35 +2225,35 @@
         ],
         "magicStoneStat": [
           {
-            "id": "CriticalResist",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+5",
-            "name": "Critical Hit Resist",
-            "grade": "Common",
+            "id": "Block",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+13",
+            "name": "Block",
+            "grade": "Rare",
             "slotPos": 0
           },
           {
-            "id": "CriticalResist",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+5",
-            "name": "Critical Hit Resist",
+            "id": "Critical",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+6",
+            "name": "Critical Hit",
             "grade": "Common",
             "slotPos": 1
           },
           {
-            "id": "Accuracy",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+5",
-            "name": "Accuracy Bonus",
+            "id": "MPMax",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+23",
+            "name": "MP",
             "grade": "Common",
             "slotPos": 2
           },
           {
             "id": "WeaponFixingDamage",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+3",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+8",
             "name": "Attack",
-            "grade": "Rare",
+            "grade": "Legend",
             "slotPos": 3
           }
         ],
@@ -24356,8 +24356,8 @@
         "id": 57,
         "name": "Marchutan",
         "open": 1,
-        "openNodeCount": 29,
-        "openPercent": 19,
+        "openNodeCount": 42,
+        "openPercent": 28,
         "totalNodeCount": 152
       },
       "data": {
@@ -24374,7 +24374,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
             "name": "Weapon Damage Boost",
             "nodeId": 570008,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -24501,7 +24501,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
             "name": "Weapon Damage Boost",
             "nodeId": 570001,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -24517,7 +24517,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 570002,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -24533,7 +24533,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Endurance",
             "nodeId": 570003,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -24585,7 +24585,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570007,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -24749,7 +24749,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570018,
-            "open": 0,
+            "open": 1,
             "row": 2,
             "type": "Stat"
           },
@@ -24765,7 +24765,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 570019,
-            "open": 0,
+            "open": 1,
             "row": 2,
             "type": "Stat"
           },
@@ -24793,7 +24793,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Endurance Penetration",
             "nodeId": 570021,
-            "open": 0,
+            "open": 1,
             "row": 2,
             "type": "Stat"
           },
@@ -24809,7 +24809,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 570022,
-            "open": 0,
+            "open": 1,
             "row": 2,
             "type": "Stat"
           },
@@ -24994,7 +24994,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Defense, Accuracy",
             "nodeId": 570034,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -25010,7 +25010,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 570035,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -25026,7 +25026,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 570036,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -25213,7 +25213,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570049,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -27741,34 +27741,37 @@
             "desc": "HP +200"
           },
           {
-            "desc": "Accuracy Bonus +20"
+            "desc": "Endurance Penetration +1%"
+          },
+          {
+            "desc": "Accuracy Bonus +30"
           },
           {
             "desc": "Restoration +2%"
           },
           {
-            "desc": "Critical Hit Resist +25"
-          },
-          {
-            "desc": "Weapon Damage Boost +3%"
+            "desc": "Critical Hit Resist +35"
           },
           {
             "desc": "HP increase +1%"
           },
           {
+            "desc": "Weapon Damage Boost +6%"
+          },
+          {
             "desc": "Block +15"
           },
           {
-            "desc": "Attack Bonus +15"
+            "desc": "Attack Bonus +21"
           },
           {
-            "desc": "Critical Hit +15"
+            "desc": "Critical Hit +20"
           },
           {
-            "desc": "Defense Bonus +120"
+            "desc": "Defense Bonus +210"
           },
           {
-            "desc": "Endurance +1%"
+            "desc": "Endurance +2%"
           }
         ]
       }

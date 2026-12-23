@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-23T13:39:55+00:00
+Время запроса: 2026-12-23T19:56:00+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 258192
+Боевая мощь: 260404
 Сервер: Quai
 ID сервера: 2317
 
@@ -24,7 +24,7 @@ Death [Triniel]: 71 | Critical Hit increase +7.1%, Restoration Penetration +7.1%
 Wisdom [Lumiel]: 56 | MP Cost -5.6%, Double Chance +5.6%
 Destiny [Marchutan]: 67 | MP increase +6.7%, Endurance +6.7%
 Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
-아이템레벨: 3331
+아이템레벨: 3369
 
 === ВЕЩИ: ПОЛНЫЕ СЛУЧАЙНЫЕ ХАРАКТЕРИСТИКИ И КАМНИ ===
 
@@ -176,19 +176,19 @@ Only one Theostone's effect applies when identical Theostones are engraved.
   Дополнительный навык: Mental Focus 1
   Дополнительный навык: Spirit Strike 1
 
-[Cape] Nuakum Cloak +11 (Прорыв 0)
+[Cape] Durvati Cloak +11 (Прорыв 0)
   Привязка души: 90%
   Основные:
-    Defense: 424 (+275 усиление)
-    HP: 172 (+220 усиление)
+    Defense: 484 (+311 усиление)
+    HP: 196 (+253 усиление)
   Случайные:
-    Critical Hit: 32
-    Attack: 19
+    Critical Hit: 33
+    Attack: 20
   Манастоуны:
-    Critical Hit Resist +5
-    Critical Hit Resist +5
-    Accuracy Bonus +5
-    Attack +3
+    Block +13
+    Critical Hit +6
+    MP +23
+    Attack +8
   Теостоны:
   Дополнительный навык: Spirit Strike 1
   Дополнительный навык: Mental Focus 1
@@ -1842,15 +1842,15 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   Все открытые бонусы характеристик: HP +400 | PvP Damage Boost +6% | PvP Defense +330 | Status Effect Resist +2% | PvP Critical Hit Resist +35 | PvP Critical Hit +45 | MP +100 | PvP Damage Tolerance +6% | PvP Evasion +33 | PvP Accuracy +55 | Status Effect Chance +4% | PvP Attack +33
   Все открытые бонусы навыков: 
 
-[Marchutan] 29/152 (ID=57)
-  [закрыт] R1/C1 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
-  [закрыт] R1/C2 Defense (Stat) Defense Bonus +30
-  [закрыт] R1/C3 Endurance (Stat) Endurance +1%
+[Marchutan] 42/152 (ID=57)
+  [ОТКРЫТ] R1/C1 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
+  [ОТКРЫТ] R1/C2 Defense (Stat) Defense Bonus +30
+  [ОТКРЫТ] R1/C3 Endurance (Stat) Endurance +1%
   [закрыт] R1/C4  (None) 
   [закрыт] R1/C5  (None) 
   [закрыт] R1/C6  (None) 
-  [закрыт] R1/C7 Critical Hit Resist (Stat) Critical Hit Resist +5
-  [закрыт] R1/C8 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
+  [ОТКРЫТ] R1/C7 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [ОТКРЫТ] R1/C8 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
   [закрыт] R1/C9 Attack (Stat) Attack Bonus +3
   [закрыт] R1/C10  (None) 
   [закрыт] R1/C11 Critical Hit (Stat) Critical Hit +5
@@ -1860,11 +1860,11 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R1/C15 Weapon Damage Tolerance (Stat) Weapon Damage Tolerance +1.5%
   [закрыт] R2/C1 Critical Hit (Stat) Critical Hit +5
   [закрыт] R2/C2  (None) 
-  [закрыт] R2/C3 Accuracy (Stat) Accuracy Bonus +5
-  [закрыт] R2/C4 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R2/C3 Accuracy (Stat) Accuracy Bonus +5
+  [ОТКРЫТ] R2/C4 Attack (Stat) Attack Bonus +3
   [закрыт] R2/C5  (None) 
-  [закрыт] R2/C6 Endurance Penetration (Stat) Endurance Penetration +1%
-  [закрыт] R2/C7 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R2/C6 Endurance Penetration (Stat) Endurance Penetration +1%
+  [ОТКРЫТ] R2/C7 Attack (Stat) Attack Bonus +3
   [закрыт] R2/C8  (None) 
   [закрыт] R2/C9 Defense (Stat) Defense Bonus +30
   [закрыт] R2/C10 Accuracy (Stat) Accuracy Bonus +5
@@ -1876,9 +1876,9 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R3/C1 Max HP (Stat) HP +100
   [закрыт] R3/C2 Defense, Critical Hit (Stat) Defense Bonus +30, Critical Hit +5
   [закрыт] R3/C3  (None) 
-  [закрыт] R3/C4 Defense, Accuracy (Stat) Defense Bonus +30, Accuracy Bonus +5
-  [закрыт] R3/C5 Critical Hit (Stat) Critical Hit +5
-  [закрыт] R3/C6 Defense (Stat) Defense Bonus +30
+  [ОТКРЫТ] R3/C4 Defense, Accuracy (Stat) Defense Bonus +30, Accuracy Bonus +5
+  [ОТКРЫТ] R3/C5 Critical Hit (Stat) Critical Hit +5
+  [ОТКРЫТ] R3/C6 Defense (Stat) Defense Bonus +30
   [закрыт] R3/C7  (None) 
   [закрыт] R3/C8 Block (Stat) Block +5
   [закрыт] R3/C9 Attack, Critical Hit Resist (Stat) Attack Bonus +3, Critical Hit Resist +5
@@ -1891,7 +1891,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R4/C1  (None) 
   [закрыт] R4/C2 Block (Stat) Block +5
   [закрыт] R4/C3 Accuracy (Stat) Accuracy Bonus +5
-  [закрыт] R4/C4 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [ОТКРЫТ] R4/C4 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R4/C5  (None) 
   [ОТКРЫТ] R4/C6 Attack, Critical Hit Resist (Stat) Attack Bonus +3, Critical Hit Resist +5
   [ОТКРЫТ] R4/C7 Max HP (Stat) HP +100
@@ -2068,7 +2068,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R15/C13 Restoration (Stat) Restoration +1%
   [ОТКРЫТ] R15/C14 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R15/C15 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
-  Все открытые бонусы характеристик: HP +200 | Accuracy Bonus +20 | Restoration +2% | Critical Hit Resist +25 | Weapon Damage Boost +3% | HP increase +1% | Block +15 | Attack Bonus +15 | Critical Hit +15 | Defense Bonus +120 | Endurance +1%
+  Все открытые бонусы характеристик: HP +200 | Endurance Penetration +1% | Accuracy Bonus +30 | Restoration +2% | Critical Hit Resist +35 | HP increase +1% | Weapon Damage Boost +6% | Block +15 | Attack Bonus +21 | Critical Hit +20 | Defense Bonus +210 | Endurance +2%
   Все открытые бонусы навыков: 
 
 === ОШИБКИ API / НЕПОЛНЫЕ ДАННЫЕ ===
