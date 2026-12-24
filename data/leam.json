@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-23T19:56:00+00:00",
+    "captured_at": "2026-12-24T00:16:07+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 260404,
+      "combatPower": 260604,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -175,7 +175,7 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 3369
+          "value": 3377
         }
       ]
     },
@@ -324,8 +324,8 @@
           "id": 57,
           "name": "Marchutan",
           "open": 1,
-          "openNodeCount": 42,
-          "openPercent": 28,
+          "openNodeCount": 48,
+          "openPercent": 32,
           "totalNodeCount": 152
         }
       ]
@@ -24356,8 +24356,8 @@
         "id": 57,
         "name": "Marchutan",
         "open": 1,
-        "openNodeCount": 42,
-        "openPercent": 28,
+        "openNodeCount": 48,
+        "openPercent": 32,
         "totalNodeCount": 152
       },
       "data": {
@@ -24944,7 +24944,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Block",
             "nodeId": 570047,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -25169,7 +25169,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 570062,
-            "open": 0,
+            "open": 1,
             "row": 5,
             "type": "Stat"
           },
@@ -25197,7 +25197,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570048,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -25372,7 +25372,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Restoration",
             "nodeId": 570076,
-            "open": 0,
+            "open": 1,
             "row": 6,
             "type": "Stat"
           },
@@ -25388,7 +25388,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 570077,
-            "open": 0,
+            "open": 1,
             "row": 6,
             "type": "Stat"
           },
@@ -25607,7 +25607,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570091,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -27744,10 +27744,10 @@
             "desc": "Endurance Penetration +1%"
           },
           {
-            "desc": "Accuracy Bonus +30"
+            "desc": "Accuracy Bonus +40"
           },
           {
-            "desc": "Restoration +2%"
+            "desc": "Restoration +3%"
           },
           {
             "desc": "Critical Hit Resist +35"
@@ -27759,16 +27759,16 @@
             "desc": "Weapon Damage Boost +6%"
           },
           {
-            "desc": "Block +15"
+            "desc": "Block +20"
           },
           {
-            "desc": "Attack Bonus +21"
+            "desc": "Attack Bonus +24"
           },
           {
             "desc": "Critical Hit +20"
           },
           {
-            "desc": "Defense Bonus +210"
+            "desc": "Defense Bonus +240"
           },
           {
             "desc": "Endurance +2%"

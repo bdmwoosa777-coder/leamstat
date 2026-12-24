@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-23T19:56:00+00:00
+Время запроса: 2026-12-24T00:16:07+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 260404
+Боевая мощь: 260604
 Сервер: Quai
 ID сервера: 2317
 
@@ -24,7 +24,7 @@ Death [Triniel]: 71 | Critical Hit increase +7.1%, Restoration Penetration +7.1%
 Wisdom [Lumiel]: 56 | MP Cost -5.6%, Double Chance +5.6%
 Destiny [Marchutan]: 67 | MP increase +6.7%, Endurance +6.7%
 Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
-아이템레벨: 3369
+아이템레벨: 3377
 
 === ВЕЩИ: ПОЛНЫЕ СЛУЧАЙНЫЕ ХАРАКТЕРИСТИКИ И КАМНИ ===
 
@@ -1842,7 +1842,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   Все открытые бонусы характеристик: HP +400 | PvP Damage Boost +6% | PvP Defense +330 | Status Effect Resist +2% | PvP Critical Hit Resist +35 | PvP Critical Hit +45 | MP +100 | PvP Damage Tolerance +6% | PvP Evasion +33 | PvP Accuracy +55 | Status Effect Chance +4% | PvP Attack +33
   Все открытые бонусы навыков: 
 
-[Marchutan] 42/152 (ID=57)
+[Marchutan] 48/152 (ID=57)
   [ОТКРЫТ] R1/C1 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
   [ОТКРЫТ] R1/C2 Defense (Stat) Defense Bonus +30
   [ОТКРЫТ] R1/C3 Endurance (Stat) Endurance +1%
@@ -1889,8 +1889,8 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R3/C14 Max HP (Stat) HP +100
   [закрыт] R3/C15 Restoration Penetration (Stat) Restoration Penetration +1%
   [закрыт] R4/C1  (None) 
-  [закрыт] R4/C2 Block (Stat) Block +5
-  [закрыт] R4/C3 Accuracy (Stat) Accuracy Bonus +5
+  [ОТКРЫТ] R4/C2 Block (Stat) Block +5
+  [ОТКРЫТ] R4/C3 Accuracy (Stat) Accuracy Bonus +5
   [ОТКРЫТ] R4/C4 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R4/C5  (None) 
   [ОТКРЫТ] R4/C6 Attack, Critical Hit Resist (Stat) Attack Bonus +3, Critical Hit Resist +5
@@ -1904,7 +1904,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R4/C14 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R4/C15  (None) 
   [закрыт] R5/C1  (None) 
-  [закрыт] R5/C2 Defense (Stat) Defense Bonus +30
+  [ОТКРЫТ] R5/C2 Defense (Stat) Defense Bonus +30
   [закрыт] R5/C3  (None) 
   [закрыт] R5/C4 Increases Max HP (Stat) HP increase +1%
   [закрыт] R5/C5 Accuracy (Stat) Accuracy Bonus +5
@@ -1918,8 +1918,8 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R5/C13  (None) 
   [закрыт] R5/C14 Block (Stat) Block +5
   [закрыт] R5/C15  (None) 
-  [закрыт] R6/C1 Restoration (Stat) Restoration +1%
-  [закрыт] R6/C2 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R6/C1 Restoration (Stat) Restoration +1%
+  [ОТКРЫТ] R6/C2 Attack (Stat) Attack Bonus +3
   [закрыт] R6/C3 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R6/C4  (None) 
   [закрыт] R6/C5 Critical Hit (Stat) Critical Hit +5
@@ -1933,7 +1933,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R6/C13 Defense (Stat) Defense Bonus +30
   [закрыт] R6/C14 Max HP (Stat) HP +100
   [закрыт] R6/C15 Defense, Critical Hit (Stat) Defense Bonus +30, Critical Hit +5
-  [закрыт] R7/C1 Accuracy (Stat) Accuracy Bonus +5
+  [ОТКРЫТ] R7/C1 Accuracy (Stat) Accuracy Bonus +5
   [закрыт] R7/C2  (None) 
   [закрыт] R7/C3 Attack, Block (Stat) Attack Bonus +3, Block +5
   [закрыт] R7/C4 Block (Stat) Block +5
@@ -2068,7 +2068,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R15/C13 Restoration (Stat) Restoration +1%
   [ОТКРЫТ] R15/C14 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R15/C15 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
-  Все открытые бонусы характеристик: HP +200 | Endurance Penetration +1% | Accuracy Bonus +30 | Restoration +2% | Critical Hit Resist +35 | HP increase +1% | Weapon Damage Boost +6% | Block +15 | Attack Bonus +21 | Critical Hit +20 | Defense Bonus +210 | Endurance +2%
+  Все открытые бонусы характеристик: HP +200 | Endurance Penetration +1% | Accuracy Bonus +40 | Restoration +3% | Critical Hit Resist +35 | HP increase +1% | Weapon Damage Boost +6% | Block +20 | Attack Bonus +24 | Critical Hit +20 | Defense Bonus +240 | Endurance +2%
   Все открытые бонусы навыков: 
 
 === ОШИБКИ API / НЕПОЛНЫЕ ДАННЫЕ ===
