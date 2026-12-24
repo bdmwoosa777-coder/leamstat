@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-24T13:45:22+00:00
+Время запроса: 2026-12-24T19:57:32+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 273263
+Боевая мощь: 273313
 Сервер: Quai
 ID сервера: 2317
 
@@ -24,7 +24,7 @@ Death [Triniel]: 71 | Critical Hit increase +7.1%, Restoration Penetration +7.1%
 Wisdom [Lumiel]: 56 | MP Cost -5.6%, Double Chance +5.6%
 Destiny [Marchutan]: 67 | MP increase +6.7%, Endurance +6.7%
 Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
-아이템레벨: 3498
+아이템레벨: 3499
 
 === ВЕЩИ: ПОЛНЫЕ СЛУЧАЙНЫЕ ХАРАКТЕРИСТИКИ И КАМНИ ===
 
@@ -1845,7 +1845,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   Все открытые бонусы характеристик: HP +400 | PvP Damage Boost +6% | PvP Defense +330 | Status Effect Resist +2% | PvP Critical Hit Resist +35 | PvP Critical Hit +45 | MP +100 | PvP Damage Tolerance +6% | PvP Evasion +33 | PvP Accuracy +55 | Status Effect Chance +4% | PvP Attack +33
   Все открытые бонусы навыков: 
 
-[Marchutan] 54/152 (ID=57)
+[Marchutan] 55/152 (ID=57)
   [ОТКРЫТ] R1/C1 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
   [ОТКРЫТ] R1/C2 Defense (Stat) Defense Bonus +30
   [ОТКРЫТ] R1/C3 Endurance (Stat) Endurance +1%
@@ -2057,7 +2057,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R14/C14  (None) 
   [закрыт] R14/C15 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R15/C1 Weapon Damage Tolerance (Stat) Weapon Damage Tolerance +1.5%
-  [закрыт] R15/C2 Accuracy (Stat) Accuracy Bonus +5
+  [ОТКРЫТ] R15/C2 Accuracy (Stat) Accuracy Bonus +5
   [ОТКРЫТ] R15/C3 Critical Hit (Stat) Critical Hit +5
   [ОТКРЫТ] R15/C4 Defense, Accuracy (Stat) Defense Bonus +30, Accuracy Bonus +5
   [ОТКРЫТ] R15/C5 Critical Hit Resist (Stat) Critical Hit Resist +5
@@ -2071,7 +2071,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R15/C13 Restoration (Stat) Restoration +1%
   [ОТКРЫТ] R15/C14 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R15/C15 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
-  Все открытые бонусы характеристик: Weapon Damage Tolerance +1.5% | HP +300 | Endurance Penetration +1% | Attack Bonus +24 | Critical Hit +25 | Defense Bonus +270 | Endurance +2% | Accuracy Bonus +45 | Restoration +3% | Critical Hit Resist +40 | HP increase +1% | Weapon Damage Boost +6% | Block +25
+  Все открытые бонусы характеристик: Weapon Damage Tolerance +1.5% | HP +300 | Endurance Penetration +1% | Attack Bonus +24 | Critical Hit +25 | Defense Bonus +270 | Endurance +2% | Accuracy Bonus +50 | Restoration +3% | Critical Hit Resist +40 | HP increase +1% | Weapon Damage Boost +6% | Block +25
   Все открытые бонусы навыков: 
 
 === ОШИБКИ API / НЕПОЛНЫЕ ДАННЫЕ ===

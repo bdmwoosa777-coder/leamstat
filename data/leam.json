@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-24T13:45:22+00:00",
+    "captured_at": "2026-12-24T19:57:32+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 273263,
+      "combatPower": 273313,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -28,9 +28,9 @@
       "regionName": "FREAKS",
       "serverId": 2317,
       "serverName": "Quai",
-      "titleGrade": "Legend",
-      "titleId": 21020045,
-      "titleName": "Food, Please"
+      "titleGrade": "Rare",
+      "titleId": 23051012,
+      "titleName": "Abyssal Forge Tour Guide"
     },
     "stat": {
       "statList": [
@@ -175,12 +175,12 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 3498
+          "value": 3499
         }
       ]
     },
     "title": {
-      "ownedCount": 275,
+      "ownedCount": 276,
       "titleList": [
         {
           "equipCategory": "Defense",
@@ -198,8 +198,8 @@
           "grade": "Unique",
           "id": 22030003,
           "name": "Saint of Altgard",
-          "ownedCount": 88,
-          "ownedPercent": 87,
+          "ownedCount": 89,
+          "ownedPercent": 88,
           "statList": [
             {
               "desc": "MP +20"
@@ -324,7 +324,7 @@
           "id": 57,
           "name": "Marchutan",
           "open": 1,
-          "openNodeCount": 54,
+          "openNodeCount": 55,
           "openPercent": 36,
           "totalNodeCount": 152
         }
@@ -24371,7 +24371,7 @@
         "id": 57,
         "name": "Marchutan",
         "open": 1,
-        "openNodeCount": 54,
+        "openNodeCount": 55,
         "openPercent": 36,
         "totalNodeCount": 152
       },
@@ -27662,7 +27662,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570212,
-            "open": 0,
+            "open": 1,
             "row": 15,
             "type": "Stat"
           },
@@ -27774,7 +27774,7 @@
             "desc": "Endurance +2%"
           },
           {
-            "desc": "Accuracy Bonus +45"
+            "desc": "Accuracy Bonus +50"
           },
           {
             "desc": "Restoration +3%"
