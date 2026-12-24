@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-24T00:16:07+00:00",
+    "captured_at": "2026-12-24T06:09:22+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 260604,
+      "combatPower": 273263,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -37,10 +37,10 @@
         {
           "name": "Might",
           "statSecondList": [
-            "Attack increase +13.5%"
+            "Attack increase +14.3%"
           ],
           "type": "STR",
-          "value": 135
+          "value": 143
         },
         {
           "name": "Dexterity",
@@ -175,7 +175,7 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 3377
+          "value": 3498
         }
       ]
     },
@@ -324,8 +324,8 @@
           "id": 57,
           "name": "Marchutan",
           "open": 1,
-          "openNodeCount": 48,
-          "openPercent": 32,
+          "openNodeCount": 54,
+          "openPercent": 36,
           "totalNodeCount": 152
         }
       ]
@@ -345,18 +345,18 @@
           "slotPosName": "MainHand"
         },
         {
-          "enchantLevel": 15,
-          "exceedLevel": 3,
-          "grade": "Unique",
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
-          "id": 115030053,
-          "name": "Nuakum Guard",
+          "enchantLevel": 20,
+          "exceedLevel": 2,
+          "grade": "Epic",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_E_001.png",
+          "id": 115020011,
+          "name": "Ancient Spirit Guard",
           "slotPos": 2,
           "slotPosName": "SubHand"
         },
         {
           "enchantLevel": 15,
-          "exceedLevel": 0,
+          "exceedLevel": 2,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
           "id": 210130053,
@@ -365,8 +365,8 @@
           "slotPosName": "Torso"
         },
         {
-          "enchantLevel": 11,
-          "exceedLevel": 0,
+          "enchantLevel": 15,
+          "exceedLevel": 2,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
           "id": 210230053,
@@ -375,8 +375,8 @@
           "slotPosName": "Pants"
         },
         {
-          "enchantLevel": 11,
-          "exceedLevel": 0,
+          "enchantLevel": 15,
+          "exceedLevel": 2,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
           "id": 210330053,
@@ -385,7 +385,7 @@
           "slotPosName": "Helmet"
         },
         {
-          "enchantLevel": 17,
+          "enchantLevel": 20,
           "exceedLevel": 0,
           "grade": "Epic",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0050_T05_Shoulder.png",
@@ -395,8 +395,8 @@
           "slotPosName": "Shoulder"
         },
         {
-          "enchantLevel": 11,
-          "exceedLevel": 0,
+          "enchantLevel": 15,
+          "exceedLevel": 2,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
           "id": 210530053,
@@ -405,8 +405,8 @@
           "slotPosName": "Gloves"
         },
         {
-          "enchantLevel": 11,
-          "exceedLevel": 0,
+          "enchantLevel": 15,
+          "exceedLevel": 2,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
           "id": 210630053,
@@ -415,8 +415,8 @@
           "slotPosName": "Boots"
         },
         {
-          "enchantLevel": 11,
-          "exceedLevel": 0,
+          "enchantLevel": 15,
+          "exceedLevel": 2,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Cape.png",
           "id": 210730093,
@@ -485,7 +485,7 @@
           "slotPosName": "Ring1"
         },
         {
-          "enchantLevel": 12,
+          "enchantLevel": 15,
           "exceedLevel": 0,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
@@ -1211,47 +1211,47 @@
     {
       "slot_pos": 2,
       "slot": {
-        "enchantLevel": 15,
-        "exceedLevel": 3,
-        "grade": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
-        "id": 115030053,
-        "name": "Nuakum Guard",
+        "enchantLevel": 20,
+        "exceedLevel": 2,
+        "grade": "Epic",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_E_001.png",
+        "id": 115020011,
+        "name": "Ancient Spirit Guard",
         "slotPos": 2,
         "slotPosName": "SubHand"
       },
       "data": {
-        "id": 115030053,
-        "name": "Nuakum Guard",
-        "grade": "Unique",
-        "gradeName": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_L_012.png",
-        "level": 86,
-        "levelValue": 27,
-        "enchantLevel": 15,
+        "id": 115020011,
+        "name": "Ancient Spirit Guard",
+        "grade": "Epic",
+        "gradeName": "Heroic",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_E_001.png",
+        "level": 110,
+        "levelValue": 33,
+        "enchantLevel": 20,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
         "enchantable": true,
         "surpassable": true,
         "decomposable": true,
-        "maxEnchantLevel": 15,
+        "maxEnchantLevel": 20,
         "maxExceedEnchantLevel": 5,
         "raceName": "All",
         "categoryName": "Guard",
         "type": "Equip",
         "equipLevel": 45,
-        "magicStoneSlotCount": 4,
+        "magicStoneSlotCount": 5,
         "godStoneSlotCount": 1,
-        "subStatCount": 4,
-        "subSkillCountMax": 4,
+        "subStatCount": 5,
+        "subSkillCountMax": 5,
         "subStatRandom": true,
         "mainStats": [
           {
             "id": "WeaponFixingDamage",
             "name": "Attack",
-            "value": "177",
-            "extra": "146",
+            "value": "227",
+            "extra": "266",
             "exceed": false
           },
           {
@@ -1269,65 +1269,85 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "100",
+        "soulBindRate": "94.6",
         "subStats": [
           {
             "id": "CombatSpeed",
             "name": "Combat Speed",
-            "value": "9.6%",
+            "value": "12%",
             "added": false
           },
           {
             "id": "STR",
             "name": "Might",
-            "value": "25",
+            "value": "33",
             "added": false
           },
           {
             "id": "WeaponFixingDamage",
             "name": "Attack",
-            "value": "40",
+            "value": "47",
             "added": false
           },
           {
             "id": "AmplifyWeaponDamage",
             "name": "Weapon Damage Boost",
-            "value": "7.3%",
+            "value": "8.8%",
             "added": false
+          },
+          {
+            "id": "AmplifyAllDamage",
+            "name": "Damage Boost",
+            "value": "6.7%",
+            "added": false
+          },
+          {
+            "id": "AdditionalHitRate",
+            "name": "Multi-Hit Chance",
+            "value": "8.4%",
+            "added": true
           }
         ],
         "magicStoneStat": [
           {
-            "id": "MPMax",
+            "id": "WeaponFixingDamage",
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-            "value": "+50",
-            "name": "MP",
-            "grade": "Legend",
+            "value": "+10",
+            "name": "Attack",
+            "grade": "Unique",
             "slotPos": 0
           },
           {
-            "id": "Block",
+            "id": "Critical",
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-            "value": "+10",
-            "name": "Block",
+            "value": "+7",
+            "name": "Critical Hit",
             "grade": "Rare",
             "slotPos": 1
           },
           {
-            "id": "WeaponFixingDamage",
+            "id": "Critical",
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-            "value": "+5",
-            "name": "Attack",
-            "grade": "Legend",
+            "value": "+7",
+            "name": "Critical Hit",
+            "grade": "Rare",
             "slotPos": 2
+          },
+          {
+            "id": "Evasion",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
+            "value": "+10",
+            "name": "Evasion Bonus",
+            "grade": "Legend",
+            "slotPos": 3
           },
           {
             "id": "Accuracy",
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_003.png",
-            "value": "+15",
+            "value": "+7",
             "name": "Accuracy Bonus",
-            "grade": "Unique",
-            "slotPos": 3
+            "grade": "Rare",
+            "slotPos": 4
           }
         ],
         "godStoneStat": [
@@ -1339,11 +1359,6 @@
             "slotPos": 0
           }
         ],
-        "sources": [
-          "Reward Chest",
-          "Expedition",
-          "Sanctuary"
-        ],
         "favorite": false
       }
     },
@@ -1351,7 +1366,7 @@
       "slot_pos": 5,
       "slot": {
         "enchantLevel": 15,
-        "exceedLevel": 0,
+        "exceedLevel": 2,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Torso.png",
         "id": 210130053,
@@ -1479,8 +1494,8 @@
     {
       "slot_pos": 6,
       "slot": {
-        "enchantLevel": 11,
-        "exceedLevel": 0,
+        "enchantLevel": 15,
+        "exceedLevel": 2,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
         "id": 210230053,
@@ -1495,8 +1510,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Pants.png",
         "level": 86,
-        "levelValue": 16,
-        "enchantLevel": 11,
+        "levelValue": 20,
+        "enchantLevel": 15,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -1521,14 +1536,14 @@
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "531",
-            "extra": "275",
+            "extra": "375",
             "exceed": false
           },
           {
             "id": "HPMax",
             "name": "HP",
             "value": "258",
-            "extra": "220",
+            "extra": "304",
             "exceed": false
           }
         ],
@@ -1608,8 +1623,8 @@
     {
       "slot_pos": 3,
       "slot": {
-        "enchantLevel": 11,
-        "exceedLevel": 0,
+        "enchantLevel": 15,
+        "exceedLevel": 2,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
         "id": 210330053,
@@ -1624,8 +1639,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Helmet.png",
         "level": 86,
-        "levelValue": 17,
-        "enchantLevel": 11,
+        "levelValue": 21,
+        "enchantLevel": 15,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -1650,14 +1665,14 @@
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "477",
-            "extra": "275",
+            "extra": "375",
             "exceed": false
           },
           {
             "id": "HPMax",
             "name": "HP",
             "value": "215",
-            "extra": "220",
+            "extra": "304",
             "exceed": false
           }
         ],
@@ -1738,7 +1753,7 @@
     {
       "slot_pos": 4,
       "slot": {
-        "enchantLevel": 17,
+        "enchantLevel": 20,
         "exceedLevel": 0,
         "grade": "Epic",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0050_T05_Shoulder.png",
@@ -1754,8 +1769,8 @@
         "gradeName": "Heroic",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0050_T05_Shoulder.png",
         "level": 110,
-        "levelValue": 32,
-        "enchantLevel": 17,
+        "levelValue": 35,
+        "enchantLevel": 20,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -1780,14 +1795,14 @@
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "612",
-            "extra": "544",
+            "extra": "640",
             "exceed": false
           },
           {
             "id": "HPMax",
             "name": "HP",
             "value": "275",
-            "extra": "439",
+            "extra": "517",
             "exceed": false
           }
         ],
@@ -1881,8 +1896,8 @@
     {
       "slot_pos": 7,
       "slot": {
-        "enchantLevel": 11,
-        "exceedLevel": 0,
+        "enchantLevel": 15,
+        "exceedLevel": 2,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
         "id": 210530053,
@@ -1897,8 +1912,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
         "level": 86,
-        "levelValue": 16,
-        "enchantLevel": 11,
+        "levelValue": 20,
+        "enchantLevel": 15,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -1923,14 +1938,14 @@
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "424",
-            "extra": "275",
+            "extra": "375",
             "exceed": false
           },
           {
             "id": "HPMax",
             "name": "HP",
             "value": "172",
-            "extra": "220",
+            "extra": "304",
             "exceed": false
           }
         ],
@@ -2009,8 +2024,8 @@
     {
       "slot_pos": 8,
       "slot": {
-        "enchantLevel": 11,
-        "exceedLevel": 0,
+        "enchantLevel": 15,
+        "exceedLevel": 2,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
         "id": 210630053,
@@ -2025,8 +2040,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
         "level": 86,
-        "levelValue": 17,
-        "enchantLevel": 11,
+        "levelValue": 21,
+        "enchantLevel": 15,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -2051,14 +2066,14 @@
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "424",
-            "extra": "275",
+            "extra": "375",
             "exceed": false
           },
           {
             "id": "HPMax",
             "name": "HP",
             "value": "172",
-            "extra": "220",
+            "extra": "304",
             "exceed": false
           }
         ],
@@ -2139,8 +2154,8 @@
     {
       "slot_pos": 19,
       "slot": {
-        "enchantLevel": 11,
-        "exceedLevel": 0,
+        "enchantLevel": 15,
+        "exceedLevel": 2,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Cape.png",
         "id": 210730093,
@@ -2155,8 +2170,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Cape.png",
         "level": 98,
-        "levelValue": 18,
-        "enchantLevel": 11,
+        "levelValue": 22,
+        "enchantLevel": 15,
         "storable": true,
         "tradable": false,
         "tradablePersonal": false,
@@ -2181,14 +2196,14 @@
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "484",
-            "extra": "311",
+            "extra": "427",
             "exceed": false
           },
           {
             "id": "HPMax",
             "name": "HP",
             "value": "196",
-            "extra": "253",
+            "extra": "346",
             "exceed": false
           }
         ],
@@ -2981,7 +2996,7 @@
     {
       "slot_pos": 15,
       "slot": {
-        "enchantLevel": 12,
+        "enchantLevel": 15,
         "exceedLevel": 0,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
@@ -2997,8 +3012,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Bracelet_R_027.png",
         "level": 51,
-        "levelValue": 18,
-        "enchantLevel": 12,
+        "levelValue": 21,
+        "enchantLevel": 15,
         "storable": false,
         "tradable": false,
         "tradablePersonal": false,
@@ -3019,14 +3034,14 @@
             "id": "WeaponFixingDamage",
             "name": "Attack",
             "value": "65",
-            "extra": "34",
+            "extra": "43",
             "exceed": false
           },
           {
             "id": "ArmorDefense",
             "name": "Defense",
             "value": "156",
-            "extra": "84",
+            "extra": "108",
             "exceed": false
           }
         ],
@@ -24356,8 +24371,8 @@
         "id": 57,
         "name": "Marchutan",
         "open": 1,
-        "openNodeCount": 48,
-        "openPercent": 32,
+        "openNodeCount": 54,
+        "openPercent": 36,
         "totalNodeCount": 152
       },
       "data": {
@@ -25822,7 +25837,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
             "name": "Weapon Damage Tolerance",
             "nodeId": 570106,
-            "open": 0,
+            "open": 1,
             "row": 8,
             "type": "Stat"
           },
@@ -27233,7 +27248,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 570200,
-            "open": 0,
+            "open": 1,
             "row": 14,
             "type": "Stat"
           },
@@ -27249,7 +27264,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Block",
             "nodeId": 570201,
-            "open": 0,
+            "open": 1,
             "row": 14,
             "type": "Stat"
           },
@@ -27663,7 +27678,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 570213,
-            "open": 0,
+            "open": 1,
             "row": 15,
             "type": "Stat"
           },
@@ -27682,7 +27697,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Defense, Accuracy",
             "nodeId": 570214,
-            "open": 0,
+            "open": 1,
             "row": 15,
             "type": "Stat"
           },
@@ -27698,7 +27713,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570215,
-            "open": 0,
+            "open": 1,
             "row": 15,
             "type": "Stat"
           },
@@ -27738,19 +27753,34 @@
         "openSkillEffectList": [],
         "openStatEffectList": [
           {
-            "desc": "HP +200"
+            "desc": "Weapon Damage Tolerance +1.5%"
+          },
+          {
+            "desc": "HP +300"
           },
           {
             "desc": "Endurance Penetration +1%"
           },
           {
-            "desc": "Accuracy Bonus +40"
+            "desc": "Attack Bonus +24"
+          },
+          {
+            "desc": "Critical Hit +25"
+          },
+          {
+            "desc": "Defense Bonus +270"
+          },
+          {
+            "desc": "Endurance +2%"
+          },
+          {
+            "desc": "Accuracy Bonus +45"
           },
           {
             "desc": "Restoration +3%"
           },
           {
-            "desc": "Critical Hit Resist +35"
+            "desc": "Critical Hit Resist +40"
           },
           {
             "desc": "HP increase +1%"
@@ -27759,19 +27789,7 @@
             "desc": "Weapon Damage Boost +6%"
           },
           {
-            "desc": "Block +20"
-          },
-          {
-            "desc": "Attack Bonus +24"
-          },
-          {
-            "desc": "Critical Hit +20"
-          },
-          {
-            "desc": "Defense Bonus +240"
-          },
-          {
-            "desc": "Endurance +2%"
+            "desc": "Block +25"
           }
         ]
       }

@@ -1,14 +1,14 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-24T00:16:07+00:00
+Время запроса: 2026-12-24T06:09:22+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 260604
+Боевая мощь: 273263
 Сервер: Quai
 ID сервера: 2317
 
 === ХАРАКТЕРИСТИКИ ПЕРСОНАЖА ===
-Might: 135 | Attack increase +13.5%
+Might: 143 | Attack increase +14.3%
 Dexterity: 65 | Evasion increase +6.5%, Block increase +6.5%, Critical Hit Resist increase +6.5%
 Intelligence: 0
 Constitution: 46 | HP increase +4.6%
@@ -24,7 +24,7 @@ Death [Triniel]: 71 | Critical Hit increase +7.1%, Restoration Penetration +7.1%
 Wisdom [Lumiel]: 56 | MP Cost -5.6%, Double Chance +5.6%
 Destiny [Marchutan]: 67 | MP increase +6.7%, Endurance +6.7%
 Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
-아이템레벨: 3377
+아이템레벨: 3498
 
 === ВЕЩИ: ПОЛНЫЕ СЛУЧАЙНЫЕ ХАРАКТЕРИСТИКИ И КАМНИ ===
 
@@ -51,28 +51,31 @@ Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
 Effect Activation Cooldown: 1s
 Only one Theostone's effect applies when identical Theostones are engraved.
 
-[SubHand] Nuakum Guard +15 (Прорыв 3)
-  Привязка души: 100%
+[SubHand] Ancient Spirit Guard +20 (Прорыв 2)
+  Привязка души: 94.6%
   Основные:
-    Attack: 177 (+146 усиление)
+    Attack: 227 (+266 усиление)
     Accuracy: 50
     Critical Hit: 50
   Случайные:
-    Combat Speed: 9.6%
-    Might: 25
-    Attack: 40
-    Weapon Damage Boost: 7.3%
+    Combat Speed: 12%
+    Might: 33
+    Attack: 47
+    Weapon Damage Boost: 8.8%
+    Damage Boost: 6.7%
+    Multi-Hit Chance: 8.4%
   Манастоуны:
-    MP +50
-    Block +10
-    Attack +5
-    Accuracy Bonus +15
+    Attack +10
+    Critical Hit +7
+    Critical Hit +7
+    Evasion Bonus +10
+    Accuracy Bonus +7
   Теостоны:
     Theostone: Santras's Secret: Has a 5% chance to deal 300 Poison damage every 2s for 20s on attack
 Effect Activation Cooldown: 1s
 Only one Theostone's effect applies when identical Theostones are engraved.
 
-[Torso] Nuakum Breastplate +15 (Прорыв 0)
+[Torso] Nuakum Breastplate +15 (Прорыв 2)
   Привязка души: 95.4%
   Основные:
     Defense: 637 (+375 усиление)
@@ -89,11 +92,11 @@ Only one Theostone's effect applies when identical Theostones are engraved.
   Дополнительный навык: Element Unification 1
   Дополнительный навык: Mental Focus 1
 
-[Pants] Nuakum Greaves +11 (Прорыв 0)
+[Pants] Nuakum Greaves +15 (Прорыв 2)
   Привязка души: 89.1%
   Основные:
-    Defense: 531 (+275 усиление)
-    HP: 258 (+220 усиление)
+    Defense: 531 (+375 усиление)
+    HP: 258 (+304 усиление)
   Случайные:
     Damage Tolerance: 10.9%
     Attack increase: 2.1%
@@ -106,11 +109,11 @@ Only one Theostone's effect applies when identical Theostones are engraved.
   Дополнительный навык: Spirit Strike 1
   Дополнительный навык: Mental Focus 1
 
-[Helmet] Nuakum Helm +11 (Прорыв 0)
+[Helmet] Nuakum Helm +15 (Прорыв 2)
   Привязка души: 89.5%
   Основные:
-    Defense: 477 (+275 усиление)
-    HP: 215 (+220 усиление)
+    Defense: 477 (+375 усиление)
+    HP: 215 (+304 усиление)
   Случайные:
     Critical Hit: 34
   Манастоуны:
@@ -123,11 +126,11 @@ Only one Theostone's effect applies when identical Theostones are engraved.
   Дополнительный навык: Element Unification 1
   Дополнительный навык: Corrode 1
 
-[Shoulder] Ancient Spirit Pauldrons +17 (Прорыв 0)
+[Shoulder] Ancient Spirit Pauldrons +20 (Прорыв 0)
   Привязка души: 94.9%
   Основные:
-    Defense: 612 (+544 усиление)
-    HP: 275 (+439 усиление)
+    Defense: 612 (+640 усиление)
+    HP: 275 (+517 усиление)
   Случайные:
     Critical Hit: 37
     Critical Damage Boost: 14.5%
@@ -142,11 +145,11 @@ Only one Theostone's effect applies when identical Theostones are engraved.
   Дополнительный навык: Mental Focus 1
   Дополнительный навык: Corrode 1
 
-[Gloves] Nuakum Gloves +11 (Прорыв 0)
+[Gloves] Nuakum Gloves +15 (Прорыв 2)
   Привязка души: 84.2%
   Основные:
-    Defense: 424 (+275 усиление)
-    HP: 172 (+220 усиление)
+    Defense: 424 (+375 усиление)
+    HP: 172 (+304 усиление)
   Случайные:
     Critical Hit: 25
     Combat Speed: 6.9%
@@ -159,11 +162,11 @@ Only one Theostone's effect applies when identical Theostones are engraved.
   Теостоны:
   Дополнительный навык: Spirit Strike 1
 
-[Boots] Nuakum Boots +11 (Прорыв 0)
+[Boots] Nuakum Boots +15 (Прорыв 2)
   Привязка души: 94.6%
   Основные:
-    Defense: 424 (+275 усиление)
-    HP: 172 (+220 усиление)
+    Defense: 424 (+375 усиление)
+    HP: 172 (+304 усиление)
   Случайные:
     Perfect Chance: 4%
   Манастоуны:
@@ -176,11 +179,11 @@ Only one Theostone's effect applies when identical Theostones are engraved.
   Дополнительный навык: Mental Focus 1
   Дополнительный навык: Spirit Strike 1
 
-[Cape] Durvati Cloak +11 (Прорыв 0)
+[Cape] Durvati Cloak +15 (Прорыв 2)
   Привязка души: 90%
   Основные:
-    Defense: 484 (+311 усиление)
-    HP: 196 (+253 усиление)
+    Defense: 484 (+427 усиление)
+    HP: 196 (+346 усиление)
   Случайные:
     Critical Hit: 33
     Attack: 20
@@ -289,11 +292,11 @@ Only one Theostone's effect applies when identical Theostones are engraved.
   Дополнительный навык: Summon: Fire Spirit 1
   Дополнительный навык: Elemental Fusion 1
 
-[Bracelet1] Ascension Bracelet +12 (Прорыв 0)
+[Bracelet1] Ascension Bracelet +15 (Прорыв 0)
   Привязка души: 100%
   Основные:
-    Attack: 65 (+34 усиление)
-    Defense: 156 (+84 усиление)
+    Attack: 65 (+43 усиление)
+    Defense: 156 (+108 усиление)
   Случайные:
     Evasion: 12–12
     Critical Hit: 9–9
@@ -1842,7 +1845,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   Все открытые бонусы характеристик: HP +400 | PvP Damage Boost +6% | PvP Defense +330 | Status Effect Resist +2% | PvP Critical Hit Resist +35 | PvP Critical Hit +45 | MP +100 | PvP Damage Tolerance +6% | PvP Evasion +33 | PvP Accuracy +55 | Status Effect Chance +4% | PvP Attack +33
   Все открытые бонусы навыков: 
 
-[Marchutan] 48/152 (ID=57)
+[Marchutan] 54/152 (ID=57)
   [ОТКРЫТ] R1/C1 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
   [ОТКРЫТ] R1/C2 Defense (Stat) Defense Bonus +30
   [ОТКРЫТ] R1/C3 Endurance (Stat) Endurance +1%
@@ -1948,7 +1951,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R7/C13 Restoration (Stat) Restoration +1%
   [закрыт] R7/C14  (None) 
   [закрыт] R7/C15 Accuracy (Stat) Accuracy Bonus +5
-  [закрыт] R8/C1 Weapon Damage Tolerance (Stat) Weapon Damage Tolerance +1.5%
+  [ОТКРЫТ] R8/C1 Weapon Damage Tolerance (Stat) Weapon Damage Tolerance +1.5%
   [закрыт] R8/C2  (None) 
   [закрыт] R8/C3  (None) 
   [закрыт] R8/C4 Defense (Stat) Defense Bonus +30
@@ -2042,8 +2045,8 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R14/C2  (None) 
   [закрыт] R14/C3 Defense (Stat) Defense Bonus +30
   [закрыт] R14/C4  (None) 
-  [закрыт] R14/C5 Max HP (Stat) HP +100
-  [закрыт] R14/C6 Block (Stat) Block +5
+  [ОТКРЫТ] R14/C5 Max HP (Stat) HP +100
+  [ОТКРЫТ] R14/C6 Block (Stat) Block +5
   [ОТКРЫТ] R14/C7 Attack (Stat) Attack Bonus +3
   [закрыт] R14/C8  (None) 
   [закрыт] R14/C9 Defense (Stat) Defense Bonus +30
@@ -2055,9 +2058,9 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R14/C15 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R15/C1 Weapon Damage Tolerance (Stat) Weapon Damage Tolerance +1.5%
   [закрыт] R15/C2 Accuracy (Stat) Accuracy Bonus +5
-  [закрыт] R15/C3 Critical Hit (Stat) Critical Hit +5
-  [закрыт] R15/C4 Defense, Accuracy (Stat) Defense Bonus +30, Accuracy Bonus +5
-  [закрыт] R15/C5 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [ОТКРЫТ] R15/C3 Critical Hit (Stat) Critical Hit +5
+  [ОТКРЫТ] R15/C4 Defense, Accuracy (Stat) Defense Bonus +30, Accuracy Bonus +5
+  [ОТКРЫТ] R15/C5 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R15/C6  (None) 
   [ОТКРЫТ] R15/C7 Defense (Stat) Defense Bonus +30
   [ОТКРЫТ] R15/C8 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
@@ -2068,7 +2071,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R15/C13 Restoration (Stat) Restoration +1%
   [ОТКРЫТ] R15/C14 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R15/C15 Weapon Damage Boost (Stat) Weapon Damage Boost +1.5%
-  Все открытые бонусы характеристик: HP +200 | Endurance Penetration +1% | Accuracy Bonus +40 | Restoration +3% | Critical Hit Resist +35 | HP increase +1% | Weapon Damage Boost +6% | Block +20 | Attack Bonus +24 | Critical Hit +20 | Defense Bonus +240 | Endurance +2%
+  Все открытые бонусы характеристик: Weapon Damage Tolerance +1.5% | HP +300 | Endurance Penetration +1% | Attack Bonus +24 | Critical Hit +25 | Defense Bonus +270 | Endurance +2% | Accuracy Bonus +45 | Restoration +3% | Critical Hit Resist +40 | HP increase +1% | Weapon Damage Boost +6% | Block +25
   Все открытые бонусы навыков: 
 
 === ОШИБКИ API / НЕПОЛНЫЕ ДАННЫЕ ===
