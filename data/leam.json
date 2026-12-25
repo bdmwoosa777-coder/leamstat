@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-25T00:11:12+00:00",
+    "captured_at": "2026-12-25T05:54:01+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 267276,
+      "combatPower": 279880,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -129,11 +129,11 @@
         {
           "name": "Destruction [Zikel]",
           "statSecondList": [
-            "Attack increase +8.9%",
-            "Perfect Resist +8.9%"
+            "Attack increase +9%",
+            "Perfect Resist +9%"
           ],
           "type": "Destruction",
-          "value": 89
+          "value": 90
         },
         {
           "name": "Death [Triniel]",
@@ -147,11 +147,11 @@
         {
           "name": "Wisdom [Lumiel]",
           "statSecondList": [
-            "MP Cost -6%",
-            "Double Chance +6%"
+            "MP Cost -6.2%",
+            "Double Chance +6.2%"
           ],
           "type": "Wisdom",
-          "value": 60
+          "value": 62
         },
         {
           "name": "Destiny [Marchutan]",
@@ -175,7 +175,7 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 3504
+          "value": 3561
         }
       ]
     },
@@ -306,8 +306,8 @@
           "id": 55,
           "name": "Ariel",
           "open": 1,
-          "openNodeCount": 98,
-          "openPercent": 64,
+          "openNodeCount": 112,
+          "openPercent": 74,
           "totalNodeCount": 152
         },
         {
@@ -324,8 +324,8 @@
           "id": 57,
           "name": "Marchutan",
           "open": 1,
-          "openNodeCount": 55,
-          "openPercent": 36,
+          "openNodeCount": 59,
+          "openPercent": 39,
           "totalNodeCount": 152
         }
       ]
@@ -336,7 +336,7 @@
       "equipmentList": [
         {
           "enchantLevel": 20,
-          "exceedLevel": 2,
+          "exceedLevel": 3,
           "grade": "Epic",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_OR_0137_T06.png",
           "id": 110620011,
@@ -346,7 +346,7 @@
         },
         {
           "enchantLevel": 20,
-          "exceedLevel": 2,
+          "exceedLevel": 3,
           "grade": "Epic",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_E_001.png",
           "id": 115020011,
@@ -436,7 +436,7 @@
         },
         {
           "enchantLevel": 15,
-          "exceedLevel": 2,
+          "exceedLevel": 3,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Sun_09.png",
           "id": 310130095,
@@ -446,7 +446,7 @@
         },
         {
           "enchantLevel": 15,
-          "exceedLevel": 2,
+          "exceedLevel": 3,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
           "id": 310230097,
@@ -456,7 +456,7 @@
         },
         {
           "enchantLevel": 15,
-          "exceedLevel": 2,
+          "exceedLevel": 3,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
           "id": 310230097,
@@ -466,7 +466,7 @@
         },
         {
           "enchantLevel": 15,
-          "exceedLevel": 2,
+          "exceedLevel": 3,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
           "id": 310330097,
@@ -476,7 +476,7 @@
         },
         {
           "enchantLevel": 15,
-          "exceedLevel": 2,
+          "exceedLevel": 3,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
           "id": 310330097,
@@ -565,7 +565,7 @@
           "slotPosName": "Arcana3"
         },
         {
-          "enchantLevel": 4,
+          "enchantLevel": 5,
           "exceedLevel": 0,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
@@ -575,7 +575,7 @@
           "slotPosName": "Arcana4"
         },
         {
-          "enchantLevel": 2,
+          "enchantLevel": 4,
           "exceedLevel": 0,
           "grade": "Unique",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_DefenceSet2.png",
@@ -840,7 +840,7 @@
           "id": 16720000,
           "name": "Spirit Protection",
           "needLevel": 1,
-          "skillLevel": 15
+          "skillLevel": 16
         },
         {
           "acquired": 1,
@@ -860,7 +860,7 @@
           "id": 16740000,
           "name": "Corrode",
           "needLevel": 1,
-          "skillLevel": 19
+          "skillLevel": 20
         },
         {
           "acquired": 1,
@@ -900,7 +900,7 @@
           "id": 16770000,
           "name": "Spirit Communion",
           "needLevel": 1,
-          "skillLevel": 16
+          "skillLevel": 17
         },
         {
           "acquired": 1,
@@ -1060,7 +1060,7 @@
       "slot_pos": 1,
       "slot": {
         "enchantLevel": 20,
-        "exceedLevel": 2,
+        "exceedLevel": 3,
         "grade": "Epic",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_WP_OR_0137_T06.png",
         "id": 110620011,
@@ -1212,7 +1212,7 @@
       "slot_pos": 2,
       "slot": {
         "enchantLevel": 20,
-        "exceedLevel": 2,
+        "exceedLevel": 3,
         "grade": "Epic",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Weapon_Guarder_E_001.png",
         "id": 115020011,
@@ -2357,7 +2357,7 @@
       "slot_pos": 10,
       "slot": {
         "enchantLevel": 15,
-        "exceedLevel": 2,
+        "exceedLevel": 3,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_NL_Sun_09.png",
         "id": 310130095,
@@ -2486,7 +2486,7 @@
       "slot_pos": 12,
       "slot": {
         "enchantLevel": 15,
-        "exceedLevel": 2,
+        "exceedLevel": 3,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
         "id": 310230097,
@@ -2616,7 +2616,7 @@
       "slot_pos": 11,
       "slot": {
         "enchantLevel": 15,
-        "exceedLevel": 2,
+        "exceedLevel": 3,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_ER_Sun_09.png",
         "id": 310230097,
@@ -2745,7 +2745,7 @@
       "slot_pos": 14,
       "slot": {
         "enchantLevel": 15,
-        "exceedLevel": 2,
+        "exceedLevel": 3,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
         "id": 310330097,
@@ -2870,7 +2870,7 @@
       "slot_pos": 13,
       "slot": {
         "enchantLevel": 15,
-        "exceedLevel": 2,
+        "exceedLevel": 3,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_ACC_Ring_Sun_09.png",
         "id": 310330097,
@@ -4116,7 +4116,7 @@
     {
       "slot_pos": 44,
       "slot": {
-        "enchantLevel": 4,
+        "enchantLevel": 5,
         "exceedLevel": 0,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
@@ -4132,8 +4132,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Bell_u_DefenceSet2.png",
         "level": 80,
-        "levelValue": 4,
-        "enchantLevel": 4,
+        "levelValue": 5,
+        "enchantLevel": 5,
         "storable": false,
         "tradable": false,
         "tradablePersonal": false,
@@ -4153,7 +4153,7 @@
             "id": "Destruction",
             "name": "Destruction [Zikel]",
             "value": "20",
-            "extra": "4",
+            "extra": "5",
             "exceed": false
           }
         ],
@@ -4161,7 +4161,7 @@
         "subSkills": [
           {
             "id": 16770000,
-            "level": 2,
+            "level": 3,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_007.png",
             "name": "Spirit Communion",
             "added": false
@@ -4328,7 +4328,7 @@
     {
       "slot_pos": 45,
       "slot": {
-        "enchantLevel": 2,
+        "enchantLevel": 4,
         "exceedLevel": 0,
         "grade": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_DefenceSet2.png",
@@ -4344,8 +4344,8 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Arcana_Card_Mirror_u_DefenceSet2.png",
         "level": 80,
-        "levelValue": 2,
-        "enchantLevel": 2,
+        "levelValue": 4,
+        "enchantLevel": 4,
         "storable": false,
         "tradable": false,
         "tradablePersonal": false,
@@ -4365,7 +4365,7 @@
             "id": "Wisdom",
             "name": "Wisdom [Lumiel]",
             "value": "20",
-            "extra": "2",
+            "extra": "4",
             "exceed": false
           }
         ],
@@ -4380,14 +4380,14 @@
           },
           {
             "id": 16740000,
-            "level": 2,
+            "level": 3,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_012.png",
             "name": "Corrode",
             "added": false
           },
           {
             "id": 16720000,
-            "level": 1,
+            "level": 2,
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_002.png",
             "name": "Spirit Protection",
             "added": false
@@ -17490,8 +17490,8 @@
         "id": 55,
         "name": "Ariel",
         "open": 1,
-        "openNodeCount": 98,
-        "openPercent": 64,
+        "openNodeCount": 112,
+        "openPercent": 74,
         "totalNodeCount": 152
       },
       "data": {
@@ -17524,7 +17524,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 550009,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -17587,7 +17587,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550013,
-            "open": 1,
+            "open": 0,
             "row": 1,
             "type": "Stat"
           },
@@ -17741,7 +17741,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Boss Attack, Boss Defense",
             "nodeId": 550024,
-            "open": 0,
+            "open": 1,
             "row": 2,
             "type": "Stat"
           },
@@ -17769,7 +17769,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Attack",
             "nodeId": 550026,
-            "open": 0,
+            "open": 1,
             "row": 2,
             "type": "Stat"
           },
@@ -17977,7 +17977,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Defense",
             "nodeId": 550040,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -17993,7 +17993,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Attack",
             "nodeId": 550041,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -18009,7 +18009,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550042,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -18025,7 +18025,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Defense",
             "nodeId": 550043,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -18207,7 +18207,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Accuracy",
             "nodeId": 550039,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -18238,7 +18238,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Boss Attack, Boss Defense",
             "nodeId": 550057,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -18266,7 +18266,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550059,
-            "open": 1,
+            "open": 0,
             "row": 4,
             "type": "Stat"
           },
@@ -18297,7 +18297,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "PvE Accuracy, PvE Evasion",
             "nodeId": 550061,
-            "open": 1,
+            "open": 0,
             "row": 5,
             "type": "Stat"
           },
@@ -18464,7 +18464,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Accuracy",
             "nodeId": 550072,
-            "open": 0,
+            "open": 1,
             "row": 5,
             "type": "Stat"
           },
@@ -18480,7 +18480,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Defense",
             "nodeId": 550073,
-            "open": 0,
+            "open": 1,
             "row": 5,
             "type": "Stat"
           },
@@ -18524,7 +18524,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Defense",
             "nodeId": 550076,
-            "open": 1,
+            "open": 0,
             "row": 6,
             "type": "Stat"
           },
@@ -18564,7 +18564,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550079,
-            "open": 1,
+            "open": 0,
             "row": 6,
             "type": "Stat"
           },
@@ -18620,7 +18620,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Defense",
             "nodeId": 550067,
-            "open": 1,
+            "open": 0,
             "row": 5,
             "type": "Stat"
           },
@@ -18728,7 +18728,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 550091,
-            "open": 1,
+            "open": 0,
             "row": 7,
             "type": "Stat"
           },
@@ -18747,7 +18747,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Boss Attack, Boss Defense",
             "nodeId": 550092,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -18763,7 +18763,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Accuracy",
             "nodeId": 550093,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -18798,7 +18798,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Defense",
             "nodeId": 550095,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -18842,7 +18842,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550082,
-            "open": 1,
+            "open": 0,
             "row": 6,
             "type": "Stat"
           },
@@ -18893,7 +18893,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Attack",
             "nodeId": 550085,
-            "open": 0,
+            "open": 1,
             "row": 6,
             "type": "Stat"
           },
@@ -19040,7 +19040,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Accuracy",
             "nodeId": 550111,
-            "open": 0,
+            "open": 1,
             "row": 8,
             "type": "Stat"
           },
@@ -19112,7 +19112,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Defense",
             "nodeId": 550100,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -19144,7 +19144,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550102,
-            "open": 1,
+            "open": 0,
             "row": 7,
             "type": "Stat"
           },
@@ -19160,7 +19160,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Defense",
             "nodeId": 550103,
-            "open": 1,
+            "open": 0,
             "row": 7,
             "type": "Stat"
           },
@@ -19227,7 +19227,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Defense",
             "nodeId": 550123,
-            "open": 1,
+            "open": 0,
             "row": 9,
             "type": "Stat"
           },
@@ -19243,7 +19243,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550124,
-            "open": 1,
+            "open": 0,
             "row": 9,
             "type": "Stat"
           },
@@ -19275,7 +19275,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Defense",
             "nodeId": 550126,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -19303,7 +19303,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Defense",
             "nodeId": 550112,
-            "open": 0,
+            "open": 1,
             "row": 8,
             "type": "Stat"
           },
@@ -19351,7 +19351,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Accuracy",
             "nodeId": 550115,
-            "open": 0,
+            "open": 1,
             "row": 8,
             "type": "Stat"
           },
@@ -19487,7 +19487,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Attack",
             "nodeId": 550141,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -19506,7 +19506,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Boss Attack, Boss Defense",
             "nodeId": 550142,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -19522,7 +19522,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 550143,
-            "open": 1,
+            "open": 0,
             "row": 10,
             "type": "Stat"
           },
@@ -19566,7 +19566,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Attack",
             "nodeId": 550130,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -19582,7 +19582,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Defense",
             "nodeId": 550131,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -19601,7 +19601,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Boss Attack, Boss Defense",
             "nodeId": 550132,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -19617,7 +19617,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Accuracy",
             "nodeId": 550133,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -19684,7 +19684,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Defense",
             "nodeId": 550153,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -19768,7 +19768,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Defense",
             "nodeId": 550159,
-            "open": 1,
+            "open": 0,
             "row": 11,
             "type": "Stat"
           },
@@ -19784,7 +19784,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550144,
-            "open": 1,
+            "open": 0,
             "row": 10,
             "type": "Stat"
           },
@@ -19828,7 +19828,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550147,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -19868,7 +19868,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Defense",
             "nodeId": 550150,
-            "open": 1,
+            "open": 0,
             "row": 10,
             "type": "Stat"
           },
@@ -20054,7 +20054,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Attack",
             "nodeId": 550163,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -20089,7 +20089,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "PvE Accuracy, PvE Evasion",
             "nodeId": 550165,
-            "open": 1,
+            "open": 0,
             "row": 11,
             "type": "Stat"
           },
@@ -20117,7 +20117,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550167,
-            "open": 1,
+            "open": 0,
             "row": 12,
             "type": "Stat"
           },
@@ -20133,7 +20133,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550184,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -20149,7 +20149,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Attack",
             "nodeId": 550185,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -20165,7 +20165,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Defense",
             "nodeId": 550186,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -20181,7 +20181,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Accuracy",
             "nodeId": 550187,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -20197,7 +20197,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550188,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -20360,7 +20360,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Defense",
             "nodeId": 550183,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -20376,7 +20376,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Attack",
             "nodeId": 550200,
-            "open": 0,
+            "open": 1,
             "row": 14,
             "type": "Stat"
           },
@@ -20483,7 +20483,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550207,
-            "open": 1,
+            "open": 0,
             "row": 14,
             "type": "Stat"
           },
@@ -20630,7 +20630,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 550217,
-            "open": 1,
+            "open": 0,
             "row": 15,
             "type": "Stat"
           },
@@ -20733,7 +20733,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Boss Defense",
             "nodeId": 550208,
-            "open": 1,
+            "open": 0,
             "row": 14,
             "type": "Stat"
           },
@@ -20809,7 +20809,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvE Evasion",
             "nodeId": 550213,
-            "open": 1,
+            "open": 0,
             "row": 15,
             "type": "Stat"
           },
@@ -20884,19 +20884,28 @@
         "openSkillEffectList": [],
         "openStatEffectList": [
           {
-            "desc": "HP +200"
+            "desc": "PvE Evasion +40"
           },
           {
-            "desc": "PvE Evasion +80"
+            "desc": "HP +300"
           },
           {
-            "desc": "PvE Attack +66"
-          },
-          {
-            "desc": "MP +150"
+            "desc": "PvE Attack +72"
           },
           {
             "desc": "PvE Damage Boost +6%"
+          },
+          {
+            "desc": "Boss Attack +72"
+          },
+          {
+            "desc": "Boss Damage Tolerance +4%"
+          },
+          {
+            "desc": "Boss Defense +600"
+          },
+          {
+            "desc": "PvE Accuracy +100"
           },
           {
             "desc": "Boss Damage Boost +4%"
@@ -20905,19 +20914,7 @@
             "desc": "Critical Hit +40"
           },
           {
-            "desc": "PvE Defense +480"
-          },
-          {
-            "desc": "Boss Attack +39"
-          },
-          {
-            "desc": "Boss Damage Tolerance +4%"
-          },
-          {
-            "desc": "Boss Defense +240"
-          },
-          {
-            "desc": "PvE Accuracy +75"
+            "desc": "PvE Defense +390"
           },
           {
             "desc": "PvE Damage Tolerance +6%"
@@ -24371,8 +24368,8 @@
         "id": 57,
         "name": "Marchutan",
         "open": 1,
-        "openNodeCount": 55,
-        "openPercent": 36,
+        "openNodeCount": 59,
+        "openPercent": 39,
         "totalNodeCount": 152
       },
       "data": {
@@ -24405,7 +24402,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 570009,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -24433,7 +24430,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 570011,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -24452,7 +24449,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Attack, Block",
             "nodeId": 570012,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -24468,7 +24465,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570013,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -24616,7 +24613,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 570024,
-            "open": 0,
+            "open": 1,
             "row": 2,
             "type": "Stat"
           },
@@ -24632,7 +24629,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570025,
-            "open": 0,
+            "open": 1,
             "row": 2,
             "type": "Stat"
           },
@@ -24648,7 +24645,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 570026,
-            "open": 0,
+            "open": 1,
             "row": 2,
             "type": "Stat"
           },
@@ -24676,7 +24673,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 570028,
-            "open": 0,
+            "open": 1,
             "row": 2,
             "type": "Stat"
           },
@@ -24880,7 +24877,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 570042,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -24899,7 +24896,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Block, Critical Hit",
             "nodeId": 570043,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -24959,7 +24956,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Block",
             "nodeId": 570047,
-            "open": 1,
+            "open": 0,
             "row": 4,
             "type": "Stat"
           },
@@ -25088,7 +25085,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Attack, Critical Hit Resist",
             "nodeId": 570039,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -25116,7 +25113,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 570057,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -25184,7 +25181,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 570062,
-            "open": 1,
+            "open": 0,
             "row": 5,
             "type": "Stat"
           },
@@ -25212,7 +25209,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570048,
-            "open": 1,
+            "open": 0,
             "row": 4,
             "type": "Stat"
           },
@@ -25228,7 +25225,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570049,
-            "open": 1,
+            "open": 0,
             "row": 4,
             "type": "Stat"
           },
@@ -25275,7 +25272,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 570052,
-            "open": 1,
+            "open": 0,
             "row": 4,
             "type": "Stat"
           },
@@ -25291,7 +25288,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570053,
-            "open": 1,
+            "open": 0,
             "row": 4,
             "type": "Stat"
           },
@@ -25331,7 +25328,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Increases Max HP",
             "nodeId": 570072,
-            "open": 0,
+            "open": 1,
             "row": 5,
             "type": "Stat"
           },
@@ -25387,7 +25384,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Restoration",
             "nodeId": 570076,
-            "open": 1,
+            "open": 0,
             "row": 6,
             "type": "Stat"
           },
@@ -25403,7 +25400,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 570077,
-            "open": 1,
+            "open": 0,
             "row": 6,
             "type": "Stat"
           },
@@ -25507,7 +25504,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 570068,
-            "open": 1,
+            "open": 0,
             "row": 5,
             "type": "Stat"
           },
@@ -25523,7 +25520,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Endurance",
             "nodeId": 570069,
-            "open": 1,
+            "open": 0,
             "row": 5,
             "type": "Stat"
           },
@@ -25555,7 +25552,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 570071,
-            "open": 0,
+            "open": 1,
             "row": 5,
             "type": "Stat"
           },
@@ -25622,7 +25619,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570091,
-            "open": 1,
+            "open": 0,
             "row": 7,
             "type": "Stat"
           },
@@ -25753,7 +25750,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570084,
-            "open": 1,
+            "open": 0,
             "row": 6,
             "type": "Stat"
           },
@@ -25781,7 +25778,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570086,
-            "open": 0,
+            "open": 1,
             "row": 6,
             "type": "Stat"
           },
@@ -25837,7 +25834,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Unique_Sprite.png",
             "name": "Weapon Damage Tolerance",
             "nodeId": 570106,
-            "open": 1,
+            "open": 0,
             "row": 8,
             "type": "Stat"
           },
@@ -25956,7 +25953,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 570098,
-            "open": 1,
+            "open": 0,
             "row": 7,
             "type": "Stat"
           },
@@ -25972,7 +25969,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Block",
             "nodeId": 570099,
-            "open": 1,
+            "open": 0,
             "row": 7,
             "type": "Stat"
           },
@@ -26007,7 +26004,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 570101,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -26023,7 +26020,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Block",
             "nodeId": 570102,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -26166,7 +26163,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570127,
-            "open": 1,
+            "open": 0,
             "row": 9,
             "type": "Stat"
           },
@@ -26250,7 +26247,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570117,
-            "open": 0,
+            "open": 1,
             "row": 8,
             "type": "Stat"
           },
@@ -26381,7 +26378,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Block",
             "nodeId": 570142,
-            "open": 1,
+            "open": 0,
             "row": 10,
             "type": "Stat"
           },
@@ -26428,7 +26425,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Attack, Critical Hit Resist",
             "nodeId": 570129,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -26444,7 +26441,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 570130,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -26460,7 +26457,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Endurance Penetration",
             "nodeId": 570131,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -26476,7 +26473,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 570132,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -26495,7 +26492,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Defense, Accuracy",
             "nodeId": 570133,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -26618,7 +26615,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Restoration",
             "nodeId": 570157,
-            "open": 1,
+            "open": 0,
             "row": 11,
             "type": "Stat"
           },
@@ -26634,7 +26631,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570158,
-            "open": 1,
+            "open": 0,
             "row": 11,
             "type": "Stat"
           },
@@ -26686,7 +26683,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570146,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -26714,7 +26711,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 570148,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -26730,7 +26727,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 570149,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -26746,7 +26743,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Endurance",
             "nodeId": 570150,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -26889,7 +26886,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Block",
             "nodeId": 570160,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -26905,7 +26902,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570161,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -26949,7 +26946,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 570164,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -27109,7 +27106,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570191,
-            "open": 1,
+            "open": 0,
             "row": 13,
             "type": "Stat"
           },
@@ -27169,7 +27166,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570179,
-            "open": 0,
+            "open": 1,
             "row": 12,
             "type": "Stat"
           },
@@ -27248,7 +27245,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 570200,
-            "open": 1,
+            "open": 0,
             "row": 14,
             "type": "Stat"
           },
@@ -27264,7 +27261,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Block",
             "nodeId": 570201,
-            "open": 1,
+            "open": 0,
             "row": 14,
             "type": "Stat"
           },
@@ -27352,7 +27349,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 570207,
-            "open": 1,
+            "open": 0,
             "row": 14,
             "type": "Stat"
           },
@@ -27371,7 +27368,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Defense, Critical Hit",
             "nodeId": 570192,
-            "open": 1,
+            "open": 0,
             "row": 13,
             "type": "Stat"
           },
@@ -27402,7 +27399,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Attack, Block",
             "nodeId": 570194,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -27418,7 +27415,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 570195,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -27586,7 +27583,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Restoration",
             "nodeId": 570223,
-            "open": 1,
+            "open": 0,
             "row": 15,
             "type": "Stat"
           },
@@ -27602,7 +27599,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Block",
             "nodeId": 570208,
-            "open": 1,
+            "open": 0,
             "row": 14,
             "type": "Stat"
           },
@@ -27630,7 +27627,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570210,
-            "open": 0,
+            "open": 1,
             "row": 14,
             "type": "Stat"
           },
@@ -27662,7 +27659,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Accuracy",
             "nodeId": 570212,
-            "open": 1,
+            "open": 0,
             "row": 15,
             "type": "Stat"
           },
@@ -27678,7 +27675,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 570213,
-            "open": 1,
+            "open": 0,
             "row": 15,
             "type": "Stat"
           },
@@ -27697,7 +27694,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "Defense, Accuracy",
             "nodeId": 570214,
-            "open": 1,
+            "open": 0,
             "row": 15,
             "type": "Stat"
           },
@@ -27713,7 +27710,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 570215,
-            "open": 1,
+            "open": 0,
             "row": 15,
             "type": "Stat"
           },
@@ -27753,43 +27750,37 @@
         "openSkillEffectList": [],
         "openStatEffectList": [
           {
-            "desc": "Weapon Damage Tolerance +1.5%"
+            "desc": "HP +500"
           },
           {
-            "desc": "HP +300"
+            "desc": "Endurance Penetration +2%"
           },
           {
-            "desc": "Endurance Penetration +1%"
+            "desc": "Accuracy Bonus +45"
           },
           {
-            "desc": "Attack Bonus +24"
+            "desc": "Critical Hit Resist +45"
           },
           {
-            "desc": "Critical Hit +25"
-          },
-          {
-            "desc": "Defense Bonus +270"
-          },
-          {
-            "desc": "Endurance +2%"
-          },
-          {
-            "desc": "Accuracy Bonus +50"
-          },
-          {
-            "desc": "Restoration +3%"
-          },
-          {
-            "desc": "Critical Hit Resist +40"
-          },
-          {
-            "desc": "HP increase +1%"
+            "desc": "HP increase +2%"
           },
           {
             "desc": "Weapon Damage Boost +6%"
           },
           {
             "desc": "Block +25"
+          },
+          {
+            "desc": "Attack Bonus +45"
+          },
+          {
+            "desc": "Critical Hit +30"
+          },
+          {
+            "desc": "Defense Bonus +270"
+          },
+          {
+            "desc": "Endurance +2%"
           }
         ]
       }
