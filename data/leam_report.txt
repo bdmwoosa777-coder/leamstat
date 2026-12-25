@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-24T19:57:32+00:00
+Время запроса: 2026-12-25T00:11:12+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 273313
+Боевая мощь: 267276
 Сервер: Quai
 ID сервера: 2317
 
@@ -16,15 +16,15 @@ Precision: 48 | Accuracy increase +4.8%, Critical Hit increase +4.8%
 Willpower: 0
 Justice [Nezekan]: 51 | Defense increase +5.1%, Perfect Chance +5.1%
 Freedom [Vaizel]: 36 | Accuracy increase +3.6%, Evasion increase +3.6%
-Illusion [Kaisinel]: 32 | Cooldown -3.2%, Endurance Penetration +3.2%
-Life [Yustiel]: 35 | HP increase +3.5%, Restoration +3.5%
+Illusion [Kaisinel]: 36 | Cooldown -3.6%, Endurance Penetration +3.6%
+Life [Yustiel]: 36 | HP increase +3.6%, Restoration +3.6%
 Time [Siel]: 76 | Combat Speed +7.6%, Double Resist +7.6%
 Destruction [Zikel]: 89 | Attack increase +8.9%, Perfect Resist +8.9%
 Death [Triniel]: 71 | Critical Hit increase +7.1%, Restoration Penetration +7.1%
-Wisdom [Lumiel]: 56 | MP Cost -5.6%, Double Chance +5.6%
-Destiny [Marchutan]: 67 | MP increase +6.7%, Endurance +6.7%
+Wisdom [Lumiel]: 60 | MP Cost -6%, Double Chance +6%
+Destiny [Marchutan]: 64 | MP increase +6.4%, Endurance +6.4%
 Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
-아이템레벨: 3499
+아이템레벨: 3504
 
 === ВЕЩИ: ПОЛНЫЕ СЛУЧАЙНЫЕ ХАРАКТЕРИСТИКИ И КАМНИ ===
 
@@ -126,7 +126,7 @@ Only one Theostone's effect applies when identical Theostones are engraved.
   Дополнительный навык: Element Unification 1
   Дополнительный навык: Corrode 1
 
-[Shoulder] Ancient Spirit Pauldrons +20 (Прорыв 0)
+[Shoulder] Ancient Spirit Pauldrons +20 (Прорыв 1)
   Привязка души: 94.9%
   Основные:
     Defense: 612 (+640 усиление)

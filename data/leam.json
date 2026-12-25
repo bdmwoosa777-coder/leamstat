@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-24T19:57:32+00:00",
+    "captured_at": "2026-12-25T00:11:12+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 273313,
+      "combatPower": 267276,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -102,20 +102,20 @@
         {
           "name": "Illusion [Kaisinel]",
           "statSecondList": [
-            "Cooldown -3.2%",
-            "Endurance Penetration +3.2%"
+            "Cooldown -3.6%",
+            "Endurance Penetration +3.6%"
           ],
           "type": "Illusion",
-          "value": 32
+          "value": 36
         },
         {
           "name": "Life [Yustiel]",
           "statSecondList": [
-            "HP increase +3.5%",
-            "Restoration +3.5%"
+            "HP increase +3.6%",
+            "Restoration +3.6%"
           ],
           "type": "Life",
-          "value": 35
+          "value": 36
         },
         {
           "name": "Time [Siel]",
@@ -147,20 +147,20 @@
         {
           "name": "Wisdom [Lumiel]",
           "statSecondList": [
-            "MP Cost -5.6%",
-            "Double Chance +5.6%"
+            "MP Cost -6%",
+            "Double Chance +6%"
           ],
           "type": "Wisdom",
-          "value": 56
+          "value": 60
         },
         {
           "name": "Destiny [Marchutan]",
           "statSecondList": [
-            "MP increase +6.7%",
-            "Endurance +6.7%"
+            "MP increase +6.4%",
+            "Endurance +6.4%"
           ],
           "type": "Destiny",
-          "value": 67
+          "value": 64
         },
         {
           "name": "Space [Israphel]",
@@ -175,7 +175,7 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 3499
+          "value": 3504
         }
       ]
     },
@@ -386,7 +386,7 @@
         },
         {
           "enchantLevel": 20,
-          "exceedLevel": 0,
+          "exceedLevel": 1,
           "grade": "Epic",
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0050_T05_Shoulder.png",
           "id": 210420011,
@@ -1754,7 +1754,7 @@
       "slot_pos": 4,
       "slot": {
         "enchantLevel": 20,
-        "exceedLevel": 0,
+        "exceedLevel": 1,
         "grade": "Epic",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_GM_0050_T05_Shoulder.png",
         "id": 210420011,
