@@ -69,17 +69,13 @@
 Манастоуны;Shoulder;Ancient Spirit Pauldrons;Accuracy;Accuracy Bonus;+7;ед.;
 Манастоуны;Shoulder;Ancient Spirit Pauldrons;Critical;Critical Hit;+15;ед.;
 Манастоуны;Shoulder;Ancient Spirit Pauldrons;MPMax;MP;+80;ед.;
-Вещи: основные;Gloves;Nuakum Gloves;ArmorDefense;Defense;424;ед.;
-Вещи: прибавка от усиления;Gloves;Nuakum Gloves;ArmorDefense [усиление];Defense (усиление);375;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;Gloves;Nuakum Gloves;HPMax;HP;172;ед.;
-Вещи: прибавка от усиления;Gloves;Nuakum Gloves;HPMax [усиление];HP (усиление);304;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: случайные;Gloves;Nuakum Gloves;Critical;Critical Hit;25;ед.;
-Вещи: случайные;Gloves;Nuakum Gloves;CombatSpeed;Combat Speed;6.9%;%;
-Вещи: случайные;Gloves;Nuakum Gloves;Perfect;Perfect Chance;3.1%;%;
-Манастоуны;Gloves;Nuakum Gloves;Critical;Critical Hit;+5;ед.;
-Манастоуны;Gloves;Nuakum Gloves;ArmorDefense;Defense;+10;ед.;
-Манастоуны;Gloves;Nuakum Gloves;WeaponFixingDamage;Attack;+3;ед.;
-Манастоуны;Gloves;Nuakum Gloves;HPMax;HP;+30;ед.;
+Вещи: основные;Gloves;Durvati Gloves;ArmorDefense;Defense;484;ед.;
+Вещи: прибавка от усиления;Gloves;Durvati Gloves;ArmorDefense [усиление];Defense (усиление);427;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Gloves;Durvati Gloves;HPMax;HP;196;ед.;
+Вещи: прибавка от усиления;Gloves;Durvati Gloves;HPMax [усиление];HP (усиление);346;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: случайные;Gloves;Durvati Gloves;Critical;Critical Hit;29;ед.;
+Вещи: случайные;Gloves;Durvati Gloves;CombatSpeed;Combat Speed;7.3%;%;
+Вещи: случайные;Gloves;Durvati Gloves;Perfect;Perfect Chance;3.4%;%;
 Вещи: основные;Boots;Nuakum Boots;ArmorDefense;Defense;424;ед.;
 Вещи: прибавка от усиления;Boots;Nuakum Boots;ArmorDefense [усиление];Defense (усиление);375;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Boots;Nuakum Boots;HPMax;HP;172;ед.;

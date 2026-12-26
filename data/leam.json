@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-26T05:46:11+00:00",
+    "captured_at": "2026-12-26T12:55:05+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 279880,
+      "combatPower": 280112,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -175,7 +175,7 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 3561
+          "value": 3568
         }
       ]
     },
@@ -398,9 +398,9 @@
           "enchantLevel": 15,
           "exceedLevel": 2,
           "grade": "Unique",
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
-          "id": 210530053,
-          "name": "Nuakum Gloves",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Gloves.png",
+          "id": 210530093,
+          "name": "Durvati Gloves",
           "slotPos": 7,
           "slotPosName": "Gloves"
         },
@@ -1899,20 +1899,20 @@
         "enchantLevel": 15,
         "exceedLevel": 2,
         "grade": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
-        "id": 210530053,
-        "name": "Nuakum Gloves",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Gloves.png",
+        "id": 210530093,
+        "name": "Durvati Gloves",
         "slotPos": 7,
         "slotPosName": "Gloves"
       },
       "data": {
-        "id": 210530053,
-        "name": "Nuakum Gloves",
+        "id": 210530093,
+        "name": "Durvati Gloves",
         "grade": "Unique",
         "gradeName": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Gloves.png",
-        "level": 86,
-        "levelValue": 20,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Gloves.png",
+        "level": 98,
+        "levelValue": 15,
         "enchantLevel": 15,
         "storable": true,
         "tradable": false,
@@ -1928,7 +1928,7 @@
         "equipLevel": 45,
         "magicStoneSlotCount": 4,
         "costumes": [
-          "Guardian of Honor (Gloves)"
+          "Concealed Truth (Gloves)"
         ],
         "subStatCount": 4,
         "subSkillCountMax": 4,
@@ -1937,36 +1937,36 @@
           {
             "id": "ArmorDefense",
             "name": "Defense",
-            "value": "424",
-            "extra": "375",
+            "value": "484",
+            "extra": "427",
             "exceed": false
           },
           {
             "id": "HPMax",
             "name": "HP",
-            "value": "172",
-            "extra": "304",
+            "value": "196",
+            "extra": "346",
             "exceed": false
           }
         ],
-        "soulBindRate": "84.2",
+        "soulBindRate": "97.7",
         "subStats": [
           {
             "id": "Critical",
             "name": "Critical Hit",
-            "value": "25",
+            "value": "29",
             "added": false
           },
           {
             "id": "CombatSpeed",
             "name": "Combat Speed",
-            "value": "6.9%",
+            "value": "7.3%",
             "added": false
           },
           {
             "id": "Perfect",
             "name": "Perfect Chance",
-            "value": "3.1%",
+            "value": "3.4%",
             "added": false
           }
         ],
@@ -1977,40 +1977,6 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_004.png",
             "name": "Spirit Strike",
             "added": false
-          }
-        ],
-        "magicStoneStat": [
-          {
-            "id": "Critical",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+5",
-            "name": "Critical Hit",
-            "grade": "Common",
-            "slotPos": 0
-          },
-          {
-            "id": "ArmorDefense",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+10",
-            "name": "Defense",
-            "grade": "Common",
-            "slotPos": 1
-          },
-          {
-            "id": "WeaponFixingDamage",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+3",
-            "name": "Attack",
-            "grade": "Rare",
-            "slotPos": 2
-          },
-          {
-            "id": "HPMax",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+30",
-            "name": "HP",
-            "grade": "Common",
-            "slotPos": 3
           }
         ],
         "sources": [
