@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-26T18:03:02+00:00
+Время запроса: 2026-12-26T21:44:44+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 280112
+Боевая мощь: 281211
 Сервер: Quai
 ID сервера: 2317
 
@@ -39,7 +39,7 @@ Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
     Might: 40
     Combat Speed: 14.5%
     Weapon Damage Boost: 11%
-    Critical Hit: 85
+    Attack: 58
   Манастоуны:
     Accuracy Bonus +7
     MP +30
@@ -52,7 +52,7 @@ Effect Activation Cooldown: 1s
 Only one Theostone's effect applies when identical Theostones are engraved.
 
 [SubHand] Ancient Spirit Guard +20 (Прорыв 3)
-  Привязка души: 94.6%
+  Привязка души: 95.6%
   Основные:
     Attack: 227 (+266 усиление)
     Accuracy: 50
@@ -63,7 +63,7 @@ Only one Theostone's effect applies when identical Theostones are engraved.
     Attack: 47
     Weapon Damage Boost: 8.8%
     Damage Boost: 6.7%
-    Multi-Hit Chance: 8.4%
+    Multi-Hit Chance: 8.5%
   Манастоуны:
     Attack +10
     Critical Hit +7

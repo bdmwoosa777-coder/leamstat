@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-26T18:03:02+00:00",
+    "captured_at": "2026-12-26T21:44:44+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 280112,
+      "combatPower": 281211,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -1148,9 +1148,9 @@
             "added": false
           },
           {
-            "id": "Critical",
-            "name": "Critical Hit",
-            "value": "85",
+            "id": "WeaponFixingDamage",
+            "name": "Attack",
+            "value": "58",
             "added": true
           }
         ],
@@ -1269,7 +1269,7 @@
             "exceed": false
           }
         ],
-        "soulBindRate": "94.6",
+        "soulBindRate": "95.6",
         "subStats": [
           {
             "id": "CombatSpeed",
@@ -1304,7 +1304,7 @@
           {
             "id": "AdditionalHitRate",
             "name": "Multi-Hit Chance",
-            "value": "8.4%",
+            "value": "8.5%",
             "added": true
           }
         ],

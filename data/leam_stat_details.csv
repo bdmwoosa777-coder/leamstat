@@ -7,7 +7,7 @@
 Вещи: случайные;MainHand;Ancient Spirit Orb;STR;Might;40;ед.;
 Вещи: случайные;MainHand;Ancient Spirit Orb;CombatSpeed;Combat Speed;14.5%;%;
 Вещи: случайные;MainHand;Ancient Spirit Orb;AmplifyWeaponDamage;Weapon Damage Boost;11%;%;
-Вещи: случайные;MainHand;Ancient Spirit Orb;Critical;Critical Hit;85;ед.;
+Вещи: случайные;MainHand;Ancient Spirit Orb;WeaponFixingDamage;Attack;58;ед.;
 Манастоуны;MainHand;Ancient Spirit Orb;Accuracy;Accuracy Bonus;+7;ед.;
 Манастоуны;MainHand;Ancient Spirit Orb;MPMax;MP;+30;ед.;
 Манастоуны;MainHand;Ancient Spirit Orb;Block;Block;+10;ед.;
@@ -22,7 +22,7 @@
 Вещи: случайные;SubHand;Ancient Spirit Guard;WeaponFixingDamage;Attack;47;ед.;
 Вещи: случайные;SubHand;Ancient Spirit Guard;AmplifyWeaponDamage;Weapon Damage Boost;8.8%;%;
 Вещи: случайные;SubHand;Ancient Spirit Guard;AmplifyAllDamage;Damage Boost;6.7%;%;
-Вещи: случайные;SubHand;Ancient Spirit Guard;AdditionalHitRate;Multi-Hit Chance;8.4%;%;
+Вещи: случайные;SubHand;Ancient Spirit Guard;AdditionalHitRate;Multi-Hit Chance;8.5%;%;
 Манастоуны;SubHand;Ancient Spirit Guard;WeaponFixingDamage;Attack;+10;ед.;
 Манастоуны;SubHand;Ancient Spirit Guard;Critical;Critical Hit;+7;ед.;
 Манастоуны;SubHand;Ancient Spirit Guard;Critical;Critical Hit;+7;ед.;
