@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-26T21:44:44+00:00",
+    "captured_at": "2026-12-27T01:28:14+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 281211,
+      "combatPower": 281226,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -180,7 +180,7 @@
       ]
     },
     "title": {
-      "ownedCount": 276,
+      "ownedCount": 277,
       "titleList": [
         {
           "equipCategory": "Defense",
@@ -248,8 +248,8 @@
           "grade": "Unique",
           "id": 23050009,
           "name": "Empty Closet",
-          "ownedCount": 90,
-          "ownedPercent": 87,
+          "ownedCount": 91,
+          "ownedPercent": 88,
           "statList": [
             {
               "desc": "HP +120"
