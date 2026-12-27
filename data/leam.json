@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-27T01:28:14+00:00",
+    "captured_at": "2026-12-27T08:45:36+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 281226,
+      "combatPower": 283765,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -84,11 +84,11 @@
         {
           "name": "Justice [Nezekan]",
           "statSecondList": [
-            "Defense increase +5.1%",
-            "Perfect Chance +5.1%"
+            "Defense increase +0.6%",
+            "Perfect Chance +0.6%"
           ],
           "type": "Justice",
-          "value": 51
+          "value": 6
         },
         {
           "name": "Freedom [Vaizel]",
@@ -147,11 +147,11 @@
         {
           "name": "Wisdom [Lumiel]",
           "statSecondList": [
-            "MP Cost -6.2%",
-            "Double Chance +6.2%"
+            "MP Cost -10.7%",
+            "Double Chance +10.7%"
           ],
           "type": "Wisdom",
-          "value": 62
+          "value": 107
         },
         {
           "name": "Destiny [Marchutan]",
@@ -175,7 +175,7 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 3568
+          "value": 3589
         }
       ]
     },
@@ -408,9 +408,9 @@
           "enchantLevel": 15,
           "exceedLevel": 2,
           "grade": "Unique",
-          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
-          "id": 210630053,
-          "name": "Nuakum Boots",
+          "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Boots.png",
+          "id": 210630093,
+          "name": "Durvati Boots",
           "slotPos": 8,
           "slotPosName": "Boots"
         },
@@ -920,7 +920,7 @@
           "id": 16780000,
           "name": "Element Unification",
           "needLevel": 1,
-          "skillLevel": 18
+          "skillLevel": 19
         },
         {
           "acquired": 1,
@@ -1912,7 +1912,7 @@
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Gloves.png",
         "level": 98,
-        "levelValue": 15,
+        "levelValue": 24,
         "enchantLevel": 15,
         "storable": true,
         "tradable": false,
@@ -1979,6 +1979,40 @@
             "added": false
           }
         ],
+        "magicStoneStat": [
+          {
+            "id": "WeaponFixingDamage",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+8",
+            "name": "Attack",
+            "grade": "Legend",
+            "slotPos": 0
+          },
+          {
+            "id": "Block",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+18",
+            "name": "Block",
+            "grade": "Legend",
+            "slotPos": 1
+          },
+          {
+            "id": "HPMax",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+80",
+            "name": "HP",
+            "grade": "Rare",
+            "slotPos": 2
+          },
+          {
+            "id": "MPMax",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+23",
+            "name": "MP",
+            "grade": "Common",
+            "slotPos": 3
+          }
+        ],
         "sources": [
           "Reward Chest",
           "Expedition",
@@ -1993,19 +2027,19 @@
         "enchantLevel": 15,
         "exceedLevel": 2,
         "grade": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
-        "id": 210630053,
-        "name": "Nuakum Boots",
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Boots.png",
+        "id": 210630093,
+        "name": "Durvati Boots",
         "slotPos": 8,
         "slotPosName": "Boots"
       },
       "data": {
-        "id": 210630053,
-        "name": "Nuakum Boots",
+        "id": 210630093,
+        "name": "Durvati Boots",
         "grade": "Unique",
         "gradeName": "Unique",
-        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Idris_01_Boots.png",
-        "level": 86,
+        "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Equip_AR_L_Hugo_01_Boots.png",
+        "level": 98,
         "levelValue": 21,
         "enchantLevel": 15,
         "storable": true,
@@ -2022,7 +2056,7 @@
         "equipLevel": 45,
         "magicStoneSlotCount": 4,
         "costumes": [
-          "Guardian of Honor (Boots)"
+          "Concealed Truth (Boots)"
         ],
         "subStatCount": 4,
         "subSkillCountMax": 4,
@@ -2031,24 +2065,24 @@
           {
             "id": "ArmorDefense",
             "name": "Defense",
-            "value": "424",
-            "extra": "375",
+            "value": "484",
+            "extra": "427",
             "exceed": false
           },
           {
             "id": "HPMax",
             "name": "HP",
-            "value": "172",
-            "extra": "304",
+            "value": "196",
+            "extra": "346",
             "exceed": false
           }
         ],
-        "soulBindRate": "94.6",
+        "soulBindRate": "100",
         "subStats": [
           {
             "id": "Perfect",
             "name": "Perfect Chance",
-            "value": "4%",
+            "value": "4.4%",
             "added": false
           }
         ],
@@ -2073,39 +2107,46 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_004.png",
             "name": "Spirit Strike",
             "added": false
+          },
+          {
+            "id": 16780000,
+            "level": 1,
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_Passive_008.png",
+            "name": "Element Unification",
+            "added": true
           }
         ],
         "magicStoneStat": [
           {
-            "id": "WeaponFixingDamage",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+1",
-            "name": "Attack",
+            "id": "Block",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+9",
+            "name": "Block",
             "grade": "Common",
             "slotPos": 0
           },
           {
-            "id": "WeaponFixingDamage",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+1",
-            "name": "Attack",
+            "id": "CriticalResist",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+6",
+            "name": "Critical Hit Resist",
             "grade": "Common",
             "slotPos": 1
           },
           {
             "id": "Evasion",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+7",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+6",
             "name": "Evasion Bonus",
-            "grade": "Rare",
+            "grade": "Common",
             "slotPos": 2
           },
           {
-            "id": "Critical",
-            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_001.png",
-            "value": "+7",
-            "name": "Critical Hit",
-            "grade": "Rare",
+            "id": "WeaponFixingDamage",
+            "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Item_Usable_Enchant_MagicStone_A_c_002.png",
+            "value": "+8",
+            "name": "Attack",
+            "grade": "Legend",
             "slotPos": 3
           }
         ],

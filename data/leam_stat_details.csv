@@ -76,15 +76,19 @@
 Вещи: случайные;Gloves;Durvati Gloves;Critical;Critical Hit;29;ед.;
 Вещи: случайные;Gloves;Durvati Gloves;CombatSpeed;Combat Speed;7.3%;%;
 Вещи: случайные;Gloves;Durvati Gloves;Perfect;Perfect Chance;3.4%;%;
-Вещи: основные;Boots;Nuakum Boots;ArmorDefense;Defense;424;ед.;
-Вещи: прибавка от усиления;Boots;Nuakum Boots;ArmorDefense [усиление];Defense (усиление);375;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: основные;Boots;Nuakum Boots;HPMax;HP;172;ед.;
-Вещи: прибавка от усиления;Boots;Nuakum Boots;HPMax [усиление];HP (усиление);304;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
-Вещи: случайные;Boots;Nuakum Boots;Perfect;Perfect Chance;4%;%;
-Манастоуны;Boots;Nuakum Boots;WeaponFixingDamage;Attack;+1;ед.;
-Манастоуны;Boots;Nuakum Boots;WeaponFixingDamage;Attack;+1;ед.;
-Манастоуны;Boots;Nuakum Boots;Evasion;Evasion Bonus;+7;ед.;
-Манастоуны;Boots;Nuakum Boots;Critical;Critical Hit;+7;ед.;
+Манастоуны;Gloves;Durvati Gloves;WeaponFixingDamage;Attack;+8;ед.;
+Манастоуны;Gloves;Durvati Gloves;Block;Block;+18;ед.;
+Манастоуны;Gloves;Durvati Gloves;HPMax;HP;+80;ед.;
+Манастоуны;Gloves;Durvati Gloves;MPMax;MP;+23;ед.;
+Вещи: основные;Boots;Durvati Boots;ArmorDefense;Defense;484;ед.;
+Вещи: прибавка от усиления;Boots;Durvati Boots;ArmorDefense [усиление];Defense (усиление);427;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: основные;Boots;Durvati Boots;HPMax;HP;196;ед.;
+Вещи: прибавка от усиления;Boots;Durvati Boots;HPMax [усиление];HP (усиление);346;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
+Вещи: случайные;Boots;Durvati Boots;Perfect;Perfect Chance;4.4%;%;
+Манастоуны;Boots;Durvati Boots;Block;Block;+9;ед.;
+Манастоуны;Boots;Durvati Boots;CriticalResist;Critical Hit Resist;+6;ед.;
+Манастоуны;Boots;Durvati Boots;Evasion;Evasion Bonus;+6;ед.;
+Манастоуны;Boots;Durvati Boots;WeaponFixingDamage;Attack;+8;ед.;
 Вещи: основные;Cape;Durvati Cloak;ArmorDefense;Defense;484;ед.;
 Вещи: прибавка от усиления;Cape;Durvati Cloak;ArmorDefense [усиление];Defense (усиление);427;ед.;"Отдельно от базового значения; не складывать с диапазоном оружия как с независимым статом"
 Вещи: основные;Cape;Durvati Cloak;HPMax;HP;196;ед.;

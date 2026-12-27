@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-27T01:28:14+00:00
+Время запроса: 2026-12-27T08:45:36+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 281226
+Боевая мощь: 283765
 Сервер: Quai
 ID сервера: 2317
 
@@ -14,17 +14,17 @@ Intelligence: 0
 Constitution: 46 | HP increase +4.6%
 Precision: 48 | Accuracy increase +4.8%, Critical Hit increase +4.8%
 Willpower: 0
-Justice [Nezekan]: 51 | Defense increase +5.1%, Perfect Chance +5.1%
+Justice [Nezekan]: 6 | Defense increase +0.6%, Perfect Chance +0.6%
 Freedom [Vaizel]: 36 | Accuracy increase +3.6%, Evasion increase +3.6%
 Illusion [Kaisinel]: 36 | Cooldown -3.6%, Endurance Penetration +3.6%
 Life [Yustiel]: 36 | HP increase +3.6%, Restoration +3.6%
 Time [Siel]: 76 | Combat Speed +7.6%, Double Resist +7.6%
 Destruction [Zikel]: 90 | Attack increase +9%, Perfect Resist +9%
 Death [Triniel]: 71 | Critical Hit increase +7.1%, Restoration Penetration +7.1%
-Wisdom [Lumiel]: 62 | MP Cost -6.2%, Double Chance +6.2%
+Wisdom [Lumiel]: 107 | MP Cost -10.7%, Double Chance +10.7%
 Destiny [Marchutan]: 64 | MP increase +6.4%, Endurance +6.4%
 Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
-아이템레벨: 3568
+아이템레벨: 3589
 
 === ВЕЩИ: ПОЛНЫЕ СЛУЧАЙНЫЕ ХАРАКТЕРИСТИКИ И КАМНИ ===
 
@@ -155,25 +155,30 @@ Only one Theostone's effect applies when identical Theostones are engraved.
     Combat Speed: 7.3%
     Perfect Chance: 3.4%
   Манастоуны:
+    Attack +8
+    Block +18
+    HP +80
+    MP +23
   Теостоны:
   Дополнительный навык: Spirit Strike 1
 
-[Boots] Nuakum Boots +15 (Прорыв 2)
-  Привязка души: 94.6%
+[Boots] Durvati Boots +15 (Прорыв 2)
+  Привязка души: 100%
   Основные:
-    Defense: 424 (+375 усиление)
-    HP: 172 (+304 усиление)
+    Defense: 484 (+427 усиление)
+    HP: 196 (+346 усиление)
   Случайные:
-    Perfect Chance: 4%
+    Perfect Chance: 4.4%
   Манастоуны:
-    Attack +1
-    Attack +1
-    Evasion Bonus +7
-    Critical Hit +7
+    Block +9
+    Critical Hit Resist +6
+    Evasion Bonus +6
+    Attack +8
   Теостоны:
   Дополнительный навык: Spirit's Descent 1
   Дополнительный навык: Mental Focus 1
   Дополнительный навык: Spirit Strike 1
+  Дополнительный навык: Element Unification 1
 
 [Cape] Durvati Cloak +15 (Прорыв 2)
   Привязка души: 90%
@@ -450,7 +455,7 @@ Passive | Mental Focus | ур. 24 | установлен: нет
 Passive | Consecutive Countercurrent | ур. 13 | установлен: нет
 Passive | Spirit Communion | ур. 17 | установлен: нет
 Passive | Revitalization Contract | ур. 13 | установлен: нет
-Passive | Element Unification | ур. 18 | установлен: нет
+Passive | Element Unification | ур. 19 | установлен: нет
 Dp | Jointstrike: Destructive Attack | ур. 20 | установлен: да
 Dp | Enhance: Spirit's Benediction | ур. 20 | установлен: да
 Dp | Flame Blessing | ур. 20 | установлен: да
