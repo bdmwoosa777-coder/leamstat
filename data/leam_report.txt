@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-28T08:01:58+00:00
+Время запроса: 2026-12-28T18:57:41+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 283765
+Боевая мощь: 283870
 Сервер: Quai
 ID сервера: 2317
 
@@ -439,20 +439,20 @@ Active | Combustion | ур. 21 | установлен: да
 Active | Summon: Fire Spirit | ур. 18 | установлен: да
 Active | Summon: Water Spirit | ур. 17 | установлен: да
 Active | Jointstrike: Curse | ур. 17 | установлен: да
-Active | Rapid Scattershot | ур. 16 | установлен: да
+Active | Rapid Scattershot | ур. 3 | установлен: да
 Active | Summon: Earth Spirit | ур. 14 | установлен: да
 Active | Dimensional Control | ур. 16 | установлен: да
 Active | Summon: Wind Spirit | ур. 1 | установлен: да
 Active | Soul's Cry | ур. 4 | установлен: да
 Active | Elemental Fusion | ур. 22 | установлен: да
-Active | Defiance | ур. 2 | установлен: нет
+Active | Defiance | ур. 12 | установлен: нет
 Passive | Spirit Strike | ур. 25 | установлен: нет
 Passive | Spirit Protection | ур. 16 | установлен: нет
 Passive | Spirit's Descent | ур. 17 | установлен: нет
 Passive | Corrode | ур. 20 | установлен: нет
 Passive | Spirit Revitalization | ур. 14 | установлен: нет
 Passive | Mental Focus | ур. 24 | установлен: нет
-Passive | Consecutive Countercurrent | ур. 13 | установлен: нет
+Passive | Consecutive Countercurrent | ур. 14 | установлен: нет
 Passive | Spirit Communion | ур. 17 | установлен: нет
 Passive | Revitalization Contract | ур. 13 | установлен: нет
 Passive | Element Unification | ур. 19 | установлен: нет
@@ -472,7 +472,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
 
 === ДАЭВАНИОН: ВСЕ УЗЛЫ ===
 
-[Nezekan] 62/88 (ID=51)
+[Nezekan] 59/88 (ID=51)
   [закрыт] R1/C1  (None) 
   [закрыт] R1/C2  (None) 
   [закрыт] R1/C3  (None) 
@@ -537,7 +537,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R5/C2  (None) 
   [ОТКРЫТ] R5/C3 Skill Level Up - Spirit Strike (SkillLevel) Spirit Strike +1
   [ОТКРЫТ] R5/C4 Defense (Stat) Defense Bonus +30
-  [закрыт] R5/C5 Max HP (Stat) HP +100
+  [ОТКРЫТ] R5/C5 Max HP (Stat) HP +100
   [закрыт] R5/C6  (None) 
   [ОТКРЫТ] R5/C7 Critical Hit (Stat) Critical Hit +5
   [ОТКРЫТ] R5/C8 Skill Level Up - Summon: Fire Spirit (SkillLevel) Summon: Fire Spirit +1
@@ -554,7 +554,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R6/C4 Max HP (Stat) HP +100
   [закрыт] R6/C5  (None) 
   [закрыт] R6/C6  (None) 
-  [ОТКРЫТ] R6/C7 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R6/C7 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R6/C8  (None) 
   [закрыт] R6/C9 Defense (Stat) Defense Bonus +30
   [закрыт] R6/C10  (None) 
@@ -569,12 +569,12 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R7/C4 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R7/C5 Skill Level Up - Combustion (SkillLevel) Combustion +1
   [ОТКРЫТ] R7/C6 Max HP (Stat) HP +100
-  [ОТКРЫТ] R7/C7 Max MP (Stat) MP +50
+  [закрыт] R7/C7 Max MP (Stat) MP +50
   [ОТКРЫТ] R7/C8 Attack (Stat) Attack Bonus +3
-  [ОТКРЫТ] R7/C9 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R7/C9 Critical Hit Resist (Stat) Critical Hit Resist +5
   [ОТКРЫТ] R7/C10 Skill Level Up - Spirit Revitalization (SkillLevel) Spirit Revitalization +1
   [ОТКРЫТ] R7/C11 Max MP (Stat) MP +50
-  [закрыт] R7/C12 Critical Hit (Stat) Critical Hit +5
+  [ОТКРЫТ] R7/C12 Critical Hit (Stat) Critical Hit +5
   [закрыт] R7/C13 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R7/C14  (None) 
   [закрыт] R7/C15  (None) 
@@ -583,14 +583,14 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R8/C3 Skill Level Up - Defiance (SkillLevel) Defiance +1
   [закрыт] R8/C4  (None) 
   [закрыт] R8/C5  (None) 
-  [закрыт] R8/C6 Defense (Stat) Defense Bonus +30
+  [ОТКРЫТ] R8/C6 Defense (Stat) Defense Bonus +30
   [закрыт] R8/C7  (None) 
   [закрыт] R8/C8 Nezekan - Start (Start) 
   [закрыт] R8/C9  (None) 
   [ОТКРЫТ] R8/C10 Attack (Stat) Attack Bonus +3
   [закрыт] R8/C11  (None) 
   [закрыт] R8/C12  (None) 
-  [ОТКРЫТ] R8/C13 Skill Level Up - Rapid Scattershot (SkillLevel) Rapid Scattershot +1
+  [закрыт] R8/C13 Skill Level Up - Rapid Scattershot (SkillLevel) Rapid Scattershot +1
   [закрыт] R8/C14  (None) 
   [закрыт] R8/C15  (None) 
   [закрыт] R9/C1  (None) 
@@ -604,8 +604,8 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R9/C9 Max HP (Stat) HP +100
   [ОТКРЫТ] R9/C10 Max MP (Stat) MP +50
   [ОТКРЫТ] R9/C11 Skill Level Up - Cold Shock (SkillLevel) Cold Shock +1
-  [ОТКРЫТ] R9/C12 Defense (Stat) Defense Bonus +30
-  [ОТКРЫТ] R9/C13 Max HP (Stat) HP +100
+  [закрыт] R9/C12 Defense (Stat) Defense Bonus +30
+  [закрыт] R9/C13 Max HP (Stat) HP +100
   [закрыт] R9/C14  (None) 
   [закрыт] R9/C15  (None) 
   [закрыт] R10/C1  (None) 
@@ -619,7 +619,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R10/C9 Critical Hit (Stat) Critical Hit +5
   [закрыт] R10/C10  (None) 
   [закрыт] R10/C11  (None) 
-  [ОТКРЫТ] R10/C12 Max MP (Stat) MP +50
+  [закрыт] R10/C12 Max MP (Stat) MP +50
   [закрыт] R10/C13  (None) 
   [закрыт] R10/C14  (None) 
   [закрыт] R10/C15  (None) 
@@ -647,7 +647,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R12/C7 Max HP (Stat) HP +100
   [закрыт] R12/C8  (None) 
   [ОТКРЫТ] R12/C9 Attack (Stat) Attack Bonus +3
-  [закрыт] R12/C10 Max HP (Stat) HP +100
+  [ОТКРЫТ] R12/C10 Max HP (Stat) HP +100
   [ОТКРЫТ] R12/C11 Skill Level Up - Summon: Earth Spirit (SkillLevel) Summon: Earth Spirit +1
   [закрыт] R12/C12  (None) 
   [ОТКРЫТ] R12/C13 Critical Hit Resist (Stat) Critical Hit Resist +5
@@ -698,10 +698,10 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R15/C13  (None) 
   [закрыт] R15/C14  (None) 
   [закрыт] R15/C15  (None) 
-  Все открытые бонусы характеристик: HP +700 | MP +400 | Critical Hit Resist +20 | Attack Bonus +30 | Critical Hit +30 | Cooldown Reduction +3% | Defense Bonus +120 | Combat Speed +3%
-  Все открытые бонусы навыков: Rapid Scattershot +1 | Spirit Revitalization +2 | Summon: Fire Spirit +1 | Spirit's Descent +2 | Summon: Earth Spirit +1 | Elemental Fusion +1 | Combustion +1 | Spirit Strike +2 | Jointstrike: Curse +1 | Dimensional Control +1 | Summon: Water Spirit +1 | Corrode +2 | Spirit Protection +2 | Cold Shock +1
+  Все открытые бонусы характеристик: HP +800 | MP +300 | Critical Hit Resist +10 | Attack Bonus +30 | Critical Hit +35 | Cooldown Reduction +3% | Defense Bonus +120 | Combat Speed +3%
+  Все открытые бонусы навыков: Spirit Revitalization +2 | Summon: Fire Spirit +1 | Spirit's Descent +2 | Summon: Earth Spirit +1 | Elemental Fusion +1 | Combustion +1 | Spirit Strike +2 | Jointstrike: Curse +1 | Dimensional Control +1 | Summon: Water Spirit +1 | Corrode +2 | Spirit Protection +2 | Cold Shock +1
 
-[Zikel] 62/88 (ID=52)
+[Zikel] 59/88 (ID=52)
   [закрыт] R1/C1  (None) 
   [закрыт] R1/C2  (None) 
   [закрыт] R1/C3  (None) 
@@ -735,11 +735,11 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R3/C1  (None) 
   [закрыт] R3/C2  (None) 
   [ОТКРЫТ] R3/C3 Damage Tolerance (Stat) Damage Tolerance +1.5%
-  [закрыт] R3/C4 Critical Hit (Stat) Critical Hit +5
+  [ОТКРЫТ] R3/C4 Critical Hit (Stat) Critical Hit +5
   [закрыт] R3/C5 Max MP (Stat) MP +50
   [закрыт] R3/C6 Critical Hit Resist (Stat) Critical Hit Resist +5
-  [ОТКРЫТ] R3/C7 Skill Level Up - Rapid Scattershot (SkillLevel) Rapid Scattershot +1
-  [ОТКРЫТ] R3/C8 Defense (Stat) Defense Bonus +30
+  [закрыт] R3/C7 Skill Level Up - Rapid Scattershot (SkillLevel) Rapid Scattershot +1
+  [закрыт] R3/C8 Defense (Stat) Defense Bonus +30
   [ОТКРЫТ] R3/C9 Skill Level Up - Mental Focus (SkillLevel) Mental Focus +1
   [ОТКРЫТ] R3/C10 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R3/C11 Skill Level Up - Elemental Fusion (SkillLevel) Elemental Fusion +1
@@ -756,7 +756,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R4/C7 Max HP (Stat) HP +100
   [закрыт] R4/C8  (None) 
   [закрыт] R4/C9  (None) 
-  [ОТКРЫТ] R4/C10 Max MP (Stat) MP +50
+  [закрыт] R4/C10 Max MP (Stat) MP +50
   [закрыт] R4/C11  (None) 
   [закрыт] R4/C12  (None) 
   [ОТКРЫТ] R4/C13 Critical Hit (Stat) Critical Hit +5
@@ -765,13 +765,13 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R5/C1  (None) 
   [закрыт] R5/C2  (None) 
   [ОТКРЫТ] R5/C3 Skill Level Up - Cold Shock (SkillLevel) Cold Shock +1
-  [ОТКРЫТ] R5/C4 Max HP (Stat) HP +100
+  [закрыт] R5/C4 Max HP (Stat) HP +100
   [ОТКРЫТ] R5/C5 Defense (Stat) Defense Bonus +30
   [закрыт] R5/C6  (None) 
   [ОТКРЫТ] R5/C7 Attack (Stat) Attack Bonus +3
   [закрыт] R5/C8 Max MP (Stat) MP +50
   [ОТКРЫТ] R5/C9 Skill Level Up - Summon: Fire Spirit (SkillLevel) Summon: Fire Spirit +1
-  [ОТКРЫТ] R5/C10 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R5/C10 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R5/C11 Max MP (Stat) MP +50
   [ОТКРЫТ] R5/C12 Skill Level Up - Revitalization Contract (SkillLevel) Revitalization Contract +1
   [ОТКРЫТ] R5/C13 Attack (Stat) Attack Bonus +3
@@ -802,7 +802,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R7/C8  (None) 
   [ОТКРЫТ] R7/C9 Max MP (Stat) MP +50
   [ОТКРЫТ] R7/C10 Skill Level Up - Consecutive Countercurrent (SkillLevel) Consecutive Countercurrent +1
-  [закрыт] R7/C11 Max HP (Stat) HP +100
+  [ОТКРЫТ] R7/C11 Max HP (Stat) HP +100
   [ОТКРЫТ] R7/C12 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R7/C13 Skill Level Up - Combustion (SkillLevel) Combustion +1
   [закрыт] R7/C14  (None) 
@@ -828,13 +828,13 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R9/C4 Defense (Stat) Defense Bonus +30
   [закрыт] R9/C5 Max MP (Stat) MP +50
   [закрыт] R9/C6 Skill Level Up - Revitalization Contract (SkillLevel) Revitalization Contract +1
-  [ОТКРЫТ] R9/C7 Max HP (Stat) HP +100
+  [закрыт] R9/C7 Max HP (Stat) HP +100
   [закрыт] R9/C8  (None) 
   [ОТКРЫТ] R9/C9 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R9/C10  (None) 
   [закрыт] R9/C11 Skill Level Up - Soul's Cry (SkillLevel) Soul's Cry +1
   [закрыт] R9/C12 Max MP (Stat) MP +50
-  [закрыт] R9/C13 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R9/C13 Attack (Stat) Attack Bonus +3
   [закрыт] R9/C14  (None) 
   [закрыт] R9/C15  (None) 
   [закрыт] R10/C1  (None) 
@@ -843,13 +843,13 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R10/C4  (None) 
   [закрыт] R10/C5 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R10/C6  (None) 
-  [ОТКРЫТ] R10/C7 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R10/C7 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R10/C8  (None) 
   [ОТКРЫТ] R10/C9 Skill Level Up - Element Unification (SkillLevel) Element Unification +1
   [ОТКРЫТ] R10/C10 Critical Hit (Stat) Critical Hit +5
   [ОТКРЫТ] R10/C11 Max HP (Stat) HP +100
   [закрыт] R10/C12  (None) 
-  [закрыт] R10/C13 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [ОТКРЫТ] R10/C13 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R10/C14  (None) 
   [закрыт] R10/C15  (None) 
   [закрыт] R11/C1  (None) 
@@ -857,7 +857,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R11/C3 Defense (Stat) Defense Bonus +30
   [ОТКРЫТ] R11/C4 Skill Level Up - Consecutive Countercurrent (SkillLevel) Consecutive Countercurrent +1
   [закрыт] R11/C5 Max HP (Stat) HP +100
-  [ОТКРЫТ] R11/C6 Critical Hit (Stat) Critical Hit +5
+  [закрыт] R11/C6 Critical Hit (Stat) Critical Hit +5
   [закрыт] R11/C7 Skill Level Up - Summon: Wind Spirit (SkillLevel) Summon: Wind Spirit +1
   [закрыт] R11/C8 Max HP (Stat) HP +100
   [закрыт] R11/C9 Defense (Stat) Defense Bonus +30
@@ -872,7 +872,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R12/C3 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R12/C4  (None) 
   [закрыт] R12/C5  (None) 
-  [ОТКРЫТ] R12/C6 Max MP (Stat) MP +50
+  [закрыт] R12/C6 Max MP (Stat) MP +50
   [закрыт] R12/C7  (None) 
   [закрыт] R12/C8  (None) 
   [закрыт] R12/C9 Max MP (Stat) MP +50
@@ -889,8 +889,8 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R13/C5 Skill Level Up - Jointstrike: Curse (SkillLevel) Jointstrike: Curse +1
   [ОТКРЫТ] R13/C6 Defense (Stat) Defense Bonus +30
   [ОТКРЫТ] R13/C7 Skill Level Up - Mental Focus (SkillLevel) Mental Focus +1
-  [закрыт] R13/C8 Attack (Stat) Attack Bonus +3
-  [закрыт] R13/C9 Skill Level Up - Defiance (SkillLevel) Defiance +1
+  [ОТКРЫТ] R13/C8 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R13/C9 Skill Level Up - Defiance (SkillLevel) Defiance +1
   [закрыт] R13/C10 Critical Hit (Stat) Critical Hit +5
   [закрыт] R13/C11 Max HP (Stat) HP +100
   [закрыт] R13/C12 Critical Hit Resist (Stat) Critical Hit Resist +5
@@ -927,10 +927,10 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R15/C13  (None) 
   [закрыт] R15/C14  (None) 
   [закрыт] R15/C15  (None) 
-  Все открытые бонусы характеристик: HP +400 | Damage Tolerance +3% | MP +250 | Damage Boost +3% | Critical Hit Resist +30 | Attack Bonus +27 | Critical Hit +35 | Defense Bonus +270
-  Все открытые бонусы навыков: Rapid Scattershot +1 | Summon: Fire Spirit +1 | Spirit Communion +2 | Consecutive Countercurrent +2 | Summon: Earth Spirit +1 | Elemental Fusion +1 | Combustion +1 | Mental Focus +2 | Jointstrike: Curse +1 | Dimensional Control +1 | Summon: Water Spirit +1 | Element Unification +2 | Revitalization Contract +1 | Cold Shock +1
+  Все открытые бонусы характеристик: HP +300 | Damage Tolerance +3% | MP +150 | Damage Boost +3% | Critical Hit Resist +25 | Attack Bonus +33 | Critical Hit +35 | Defense Bonus +240
+  Все открытые бонусы навыков: Summon: Fire Spirit +1 | Spirit Communion +2 | Consecutive Countercurrent +2 | Summon: Earth Spirit +1 | Elemental Fusion +1 | Combustion +1 | Mental Focus +2 | Jointstrike: Curse +1 | Dimensional Control +1 | Defiance +1 | Summon: Water Spirit +1 | Element Unification +2 | Revitalization Contract +1 | Cold Shock +1
 
-[Vaizel] 57/88 (ID=53)
+[Vaizel] 63/88 (ID=53)
   [закрыт] R1/C1  (None) 
   [закрыт] R1/C2  (None) 
   [закрыт] R1/C3  (None) 
@@ -964,11 +964,11 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R3/C1  (None) 
   [закрыт] R3/C2  (None) 
   [ОТКРЫТ] R3/C3 Critical Damage Boost (Stat) Critical Damage Boost +1.5%
-  [ОТКРЫТ] R3/C4 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R3/C4 Critical Hit Resist (Stat) Critical Hit Resist +5
   [ОТКРЫТ] R3/C5 Skill Level Up - Spirit Strike (SkillLevel) Spirit Strike +1
   [закрыт] R3/C6  (None) 
   [закрыт] R3/C7 Critical Hit Resist (Stat) Critical Hit Resist +5
-  [ОТКРЫТ] R3/C8 Skill Level Up - Rapid Scattershot (SkillLevel) Rapid Scattershot +1
+  [закрыт] R3/C8 Skill Level Up - Rapid Scattershot (SkillLevel) Rapid Scattershot +1
   [ОТКРЫТ] R3/C9 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R3/C10 Skill Level Up - Spirit's Descent (SkillLevel) Spirit's Descent +1
   [ОТКРЫТ] R3/C11 Critical Hit Resist (Stat) Critical Hit Resist +5
@@ -980,22 +980,22 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R4/C2  (None) 
   [ОТКРЫТ] R4/C3 Critical Hit (Stat) Critical Hit +5
   [закрыт] R4/C4  (None) 
-  [закрыт] R4/C5 Attack (Stat) Attack Bonus +3
-  [закрыт] R4/C6 Critical Hit (Stat) Critical Hit +5
+  [ОТКРЫТ] R4/C5 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R4/C6 Critical Hit (Stat) Critical Hit +5
   [закрыт] R4/C7 Max MP (Stat) MP +50
   [закрыт] R4/C8  (None) 
   [закрыт] R4/C9 Defense (Stat) Defense Bonus +30
   [закрыт] R4/C10  (None) 
-  [закрыт] R4/C11 Defense (Stat) Defense Bonus +30
+  [ОТКРЫТ] R4/C11 Defense (Stat) Defense Bonus +30
   [закрыт] R4/C12  (None) 
-  [ОТКРЫТ] R4/C13 Max MP (Stat) MP +50
+  [закрыт] R4/C13 Max MP (Stat) MP +50
   [закрыт] R4/C14  (None) 
   [закрыт] R4/C15  (None) 
   [закрыт] R5/C1  (None) 
   [закрыт] R5/C2  (None) 
   [ОТКРЫТ] R5/C3 Defense (Stat) Defense Bonus +30
   [ОТКРЫТ] R5/C4 Skill Level Up - Summon: Fire Spirit (SkillLevel) Summon: Fire Spirit +1
-  [закрыт] R5/C5 Max HP (Stat) HP +100
+  [ОТКРЫТ] R5/C5 Max HP (Stat) HP +100
   [закрыт] R5/C6  (None) 
   [закрыт] R5/C7 Skill Level Up - Soul's Cry (SkillLevel) Soul's Cry +1
   [закрыт] R5/C8 Critical Hit (Stat) Critical Hit +5
@@ -1030,7 +1030,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R7/C7 Max HP (Stat) HP +100
   [ОТКРЫТ] R7/C8 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R7/C9 Critical Hit Resist (Stat) Critical Hit Resist +5
-  [закрыт] R7/C10 Defense (Stat) Defense Bonus +30
+  [ОТКРЫТ] R7/C10 Defense (Stat) Defense Bonus +30
   [ОТКРЫТ] R7/C11 Skill Level Up - Jointstrike: Curse (SkillLevel) Jointstrike: Curse +1
   [ОТКРЫТ] R7/C12 Max HP (Stat) HP +100
   [ОТКРЫТ] R7/C13 Critical Hit (Stat) Critical Hit +5
@@ -1059,7 +1059,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R9/C6 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R9/C7 Critical Hit (Stat) Critical Hit +5
   [ОТКРЫТ] R9/C8 Defense (Stat) Defense Bonus +30
-  [ОТКРЫТ] R9/C9 Max MP (Stat) MP +50
+  [закрыт] R9/C9 Max MP (Stat) MP +50
   [ОТКРЫТ] R9/C10 Skill Level Up - Element Unification (SkillLevel) Element Unification +1
   [ОТКРЫТ] R9/C11 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R9/C12 Max HP (Stat) HP +100
@@ -1074,7 +1074,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R10/C6  (None) 
   [ОТКРЫТ] R10/C7 Skill Level Up - Mental Focus (SkillLevel) Mental Focus +1
   [закрыт] R10/C8  (None) 
-  [ОТКРЫТ] R10/C9 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R10/C9 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R10/C10  (None) 
   [закрыт] R10/C11  (None) 
   [закрыт] R10/C12 Critical Hit (Stat) Critical Hit +5
@@ -1093,33 +1093,33 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R11/C10  (None) 
   [закрыт] R11/C11 Max MP (Stat) MP +50
   [закрыт] R11/C12 Skill Level Up - Summon: Wind Spirit (SkillLevel) Summon: Wind Spirit +1
-  [закрыт] R11/C13 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R11/C13 Attack (Stat) Attack Bonus +3
   [закрыт] R11/C14  (None) 
   [закрыт] R11/C15  (None) 
   [закрыт] R12/C1  (None) 
   [закрыт] R12/C2  (None) 
-  [закрыт] R12/C3 Max HP (Stat) HP +100
+  [ОТКРЫТ] R12/C3 Max HP (Stat) HP +100
   [закрыт] R12/C4  (None) 
   [ОТКРЫТ] R12/C5 Attack (Stat) Attack Bonus +3
   [закрыт] R12/C6  (None) 
-  [закрыт] R12/C7 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R12/C7 Attack (Stat) Attack Bonus +3
   [закрыт] R12/C8  (None) 
   [ОТКРЫТ] R12/C9 Max HP (Stat) HP +100
   [ОТКРЫТ] R12/C10 Critical Hit Resist (Stat) Critical Hit Resist +5
   [ОТКРЫТ] R12/C11 Defense (Stat) Defense Bonus +30
   [закрыт] R12/C12  (None) 
-  [закрыт] R12/C13 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [ОТКРЫТ] R12/C13 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R12/C14  (None) 
   [закрыт] R12/C15  (None) 
   [закрыт] R13/C1  (None) 
   [закрыт] R13/C2  (None) 
   [ОТКРЫТ] R13/C3 Critical Damage Tolerance (Stat) Critical Damage Tolerance +1.5%
-  [ОТКРЫТ] R13/C4 Max MP (Stat) MP +50
+  [закрыт] R13/C4 Max MP (Stat) MP +50
   [ОТКРЫТ] R13/C5 Critical Hit (Stat) Critical Hit +5
   [ОТКРЫТ] R13/C6 Skill Level Up - Corrode (SkillLevel) Corrode +1
-  [закрыт] R13/C7 Defense (Stat) Defense Bonus +30
-  [закрыт] R13/C8 Skill Level Up - Defiance (SkillLevel) Defiance +1
-  [закрыт] R13/C9 Critical Hit (Stat) Critical Hit +5
+  [ОТКРЫТ] R13/C7 Defense (Stat) Defense Bonus +30
+  [ОТКРЫТ] R13/C8 Skill Level Up - Defiance (SkillLevel) Defiance +1
+  [ОТКРЫТ] R13/C9 Critical Hit (Stat) Critical Hit +5
   [закрыт] R13/C10  (None) 
   [ОТКРЫТ] R13/C11 Skill Level Up - Spirit Protection (SkillLevel) Spirit Protection +1
   [ОТКРЫТ] R13/C12 Critical Hit (Stat) Critical Hit +5
@@ -1156,10 +1156,10 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R15/C13  (None) 
   [закрыт] R15/C14  (None) 
   [закрыт] R15/C15  (None) 
-  Все открытые бонусы характеристик: HP +400 | Critical Damage Boost +3% | MP +250 | Critical Hit Resist +40 | Attack Bonus +21 | Critical Hit +30 | Critical Damage Tolerance +3% | Defense Bonus +150
-  Все открытые бонусы навыков: Rapid Scattershot +1 | Spirit Revitalization +1 | Summon: Fire Spirit +1 | Spirit Communion +1 | Spirit's Descent +1 | Consecutive Countercurrent +1 | Summon: Earth Spirit +1 | Elemental Fusion +1 | Combustion +1 | Mental Focus +1 | Jointstrike: Curse +1 | Spirit Strike +1 | Dimensional Control +1 | Corrode +1 | Summon: Water Spirit +1 | Element Unification +1 | Spirit Protection +1 | Cold Shock +1
+  Все открытые бонусы характеристик: HP +600 | Critical Damage Boost +3% | MP +100 | Critical Hit Resist +35 | Attack Bonus +30 | Critical Hit +40 | Critical Damage Tolerance +3% | Defense Bonus +240
+  Все открытые бонусы навыков: Spirit Revitalization +1 | Summon: Fire Spirit +1 | Spirit Communion +1 | Spirit's Descent +1 | Consecutive Countercurrent +1 | Summon: Earth Spirit +1 | Elemental Fusion +1 | Combustion +1 | Mental Focus +1 | Jointstrike: Curse +1 | Spirit Strike +1 | Dimensional Control +1 | Defiance +1 | Corrode +1 | Summon: Water Spirit +1 | Element Unification +1 | Spirit Protection +1 | Cold Shock +1
 
-[Triniel] 72/116 (ID=54)
+[Triniel] 76/116 (ID=54)
   [закрыт] R1/C1  (None) 
   [закрыт] R1/C2  (None) 
   [закрыт] R1/C3  (None) 
@@ -1216,12 +1216,12 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R4/C9 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R4/C10  (None) 
   [закрыт] R4/C11  (None) 
-  [закрыт] R4/C12 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R4/C12 Attack (Stat) Attack Bonus +3
   [закрыт] R4/C13  (None) 
   [ОТКРЫТ] R4/C14 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R4/C15  (None) 
   [закрыт] R5/C1  (None) 
-  [ОТКРЫТ] R5/C2 Skill Level Up - Rapid Scattershot (SkillLevel) Rapid Scattershot +1
+  [закрыт] R5/C2 Skill Level Up - Rapid Scattershot (SkillLevel) Rapid Scattershot +1
   [закрыт] R5/C3 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R5/C4 Max MP (Stat) MP +50
   [ОТКРЫТ] R5/C5 Skill Level Up - Spirit Protection (SkillLevel) Spirit Protection +1
@@ -1231,7 +1231,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R5/C9 Defense (Stat) Defense Bonus +30
   [закрыт] R5/C10 Skill Level Up - Summon: Wind Spirit (SkillLevel) Summon: Wind Spirit +1
   [закрыт] R5/C11 Critical Hit (Stat) Critical Hit +5
-  [закрыт] R5/C12 Max HP (Stat) HP +100
+  [ОТКРЫТ] R5/C12 Max HP (Stat) HP +100
   [ОТКРЫТ] R5/C13 Max MP (Stat) MP +50
   [ОТКРЫТ] R5/C14 Skill Level Up - Corrode (SkillLevel) Corrode +1
   [закрыт] R5/C15  (None) 
@@ -1247,7 +1247,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R6/C10 Max HP (Stat) HP +100
   [закрыт] R6/C11  (None) 
   [закрыт] R6/C12  (None) 
-  [ОТКРЫТ] R6/C13 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R6/C13 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R6/C14  (None) 
   [закрыт] R6/C15  (None) 
   [закрыт] R7/C1  (None) 
@@ -1274,9 +1274,9 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R8/C7  (None) 
   [закрыт] R8/C8 Triniel - Start (Start) 
   [закрыт] R8/C9  (None) 
-  [закрыт] R8/C10 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R8/C10 Attack (Stat) Attack Bonus +3
   [закрыт] R8/C11  (None) 
-  [закрыт] R8/C12 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R8/C12 Attack (Stat) Attack Bonus +3
   [закрыт] R8/C13  (None) 
   [ОТКРЫТ] R8/C14 Skill Level Up - Elemental Fusion (SkillLevel) Elemental Fusion +1
   [закрыт] R8/C15  (None) 
@@ -1290,9 +1290,9 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R9/C8 Attack (Stat) Attack Bonus +3
   [ОТКРЫТ] R9/C9 Max HP (Stat) HP +100
   [ОТКРЫТ] R9/C10 Skill Level Up - Jointstrike: Curse (SkillLevel) Jointstrike: Curse +1
-  [закрыт] R9/C11 Defense (Stat) Defense Bonus +30
+  [ОТКРЫТ] R9/C11 Defense (Stat) Defense Bonus +30
   [ОТКРЫТ] R9/C12 Max MP (Stat) MP +50
-  [ОТКРЫТ] R9/C13 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R9/C13 Critical Hit Resist (Stat) Critical Hit Resist +5
   [ОТКРЫТ] R9/C14 Critical Hit (Stat) Critical Hit +5
   [закрыт] R9/C15  (None) 
   [закрыт] R10/C1  (None) 
@@ -1304,7 +1304,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R10/C7  (None) 
   [закрыт] R10/C8  (None) 
   [закрыт] R10/C9  (None) 
-  [ОТКРЫТ] R10/C10 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R10/C10 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R10/C11  (None) 
   [ОТКРЫТ] R10/C12 Attack (Stat) Attack Bonus +3
   [закрыт] R10/C13  (None) 
@@ -1314,15 +1314,15 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R11/C2 Skill Level Up - Spirit's Descent (SkillLevel) Spirit's Descent +1
   [ОТКРЫТ] R11/C3 Max HP (Stat) HP +100
   [ОТКРЫТ] R11/C4 Max MP (Stat) MP +50
-  [ОТКРЫТ] R11/C5 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R11/C5 Critical Hit Resist (Stat) Critical Hit Resist +5
   [ОТКРЫТ] R11/C6 Skill Level Up - Summon: Earth Spirit (SkillLevel) Summon: Earth Spirit +1
-  [закрыт] R11/C7 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R11/C7 Attack (Stat) Attack Bonus +3
   [закрыт] R11/C8  (None) 
-  [закрыт] R11/C9 Defense (Stat) Defense Bonus +30
+  [ОТКРЫТ] R11/C9 Defense (Stat) Defense Bonus +30
   [ОТКРЫТ] R11/C10 Critical Hit (Stat) Critical Hit +5
   [ОТКРЫТ] R11/C11 Skill Level Up - Spirit Strike (SkillLevel) Spirit Strike +1
   [ОТКРЫТ] R11/C12 Max HP (Stat) HP +100
-  [закрыт] R11/C13 Critical Hit (Stat) Critical Hit +5
+  [ОТКРЫТ] R11/C13 Critical Hit (Stat) Critical Hit +5
   [закрыт] R11/C14 Skill Level Up - Defiance (SkillLevel) Defiance +1
   [закрыт] R11/C15  (None) 
   [закрыт] R12/C1  (None) 
@@ -1331,9 +1331,9 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [ОТКРЫТ] R12/C4 Defense (Stat) Defense Bonus +30
   [закрыт] R12/C5  (None) 
   [закрыт] R12/C6  (None) 
-  [закрыт] R12/C7 Critical Hit (Stat) Critical Hit +5
-  [закрыт] R12/C8 Max MP (Stat) MP +50
-  [закрыт] R12/C9 Attack (Stat) Attack Bonus +3
+  [ОТКРЫТ] R12/C7 Critical Hit (Stat) Critical Hit +5
+  [ОТКРЫТ] R12/C8 Max MP (Stat) MP +50
+  [ОТКРЫТ] R12/C9 Attack (Stat) Attack Bonus +3
   [закрыт] R12/C10  (None) 
   [закрыт] R12/C11  (None) 
   [ОТКРЫТ] R12/C12 Max MP (Stat) MP +50
@@ -1344,8 +1344,8 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R13/C2 Critical Hit Resist (Stat) Critical Hit Resist +5
   [закрыт] R13/C3  (None) 
   [ОТКРЫТ] R13/C4 Skill Level Up - Summon: Fire Spirit (SkillLevel) Summon: Fire Spirit +1
-  [ОТКРЫТ] R13/C5 Critical Hit Resist (Stat) Critical Hit Resist +5
-  [ОТКРЫТ] R13/C6 Max HP (Stat) HP +100
+  [закрыт] R13/C5 Critical Hit Resist (Stat) Critical Hit Resist +5
+  [закрыт] R13/C6 Max HP (Stat) HP +100
   [ОТКРЫТ] R13/C7 Skill Level Up - Spirit Communion (SkillLevel) Spirit Communion +1
   [закрыт] R13/C8  (None) 
   [закрыт] R13/C9 Skill Level Up - Revitalization Contract (SkillLevel) Revitalization Contract +1
@@ -1385,8 +1385,8 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R15/C13  (None) 
   [закрыт] R15/C14  (None) 
   [закрыт] R15/C15  (None) 
-  Все открытые бонусы характеристик: HP +600 | MP +500 | Multi-Hit Resist +4.5% | Critical Hit Resist +40 | Attack Bonus +27 | Critical Hit +40 | Multi-Hit Chance +4.5% | Defense Bonus +210
-  Все открытые бонусы навыков: Rapid Scattershot +1 | Spirit Revitalization +1 | Summon: Fire Spirit +1 | Spirit Communion +1 | Spirit's Descent +1 | Consecutive Countercurrent +1 | Summon: Earth Spirit +1 | Elemental Fusion +1 | Combustion +1 | Mental Focus +1 | Spirit Strike +1 | Jointstrike: Curse +1 | Dimensional Control +1 | Corrode +1 | Summon: Water Spirit +1 | Element Unification +1 | Spirit Protection +1 | Cold Shock +1
+  Все открытые бонусы характеристик: HP +600 | MP +550 | Multi-Hit Resist +4.5% | Critical Hit Resist +15 | Attack Bonus +42 | Critical Hit +50 | Multi-Hit Chance +4.5% | Defense Bonus +270
+  Все открытые бонусы навыков: Spirit Revitalization +1 | Summon: Fire Spirit +1 | Spirit Communion +1 | Spirit's Descent +1 | Consecutive Countercurrent +1 | Summon: Earth Spirit +1 | Elemental Fusion +1 | Combustion +1 | Mental Focus +1 | Spirit Strike +1 | Jointstrike: Curse +1 | Dimensional Control +1 | Corrode +1 | Summon: Water Spirit +1 | Element Unification +1 | Spirit Protection +1 | Cold Shock +1
 
 [Ariel] 112/152 (ID=55)
   [ОТКРЫТ] R1/C1 PvE Damage Boost (Stat) PvE Damage Boost +1.5%

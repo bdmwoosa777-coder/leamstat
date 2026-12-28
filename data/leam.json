@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-28T08:01:58+00:00",
+    "captured_at": "2026-12-28T18:57:41+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 283765,
+      "combatPower": 283870,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -270,8 +270,8 @@
           "id": 51,
           "name": "Nezekan",
           "open": 1,
-          "openNodeCount": 62,
-          "openPercent": 70,
+          "openNodeCount": 59,
+          "openPercent": 67,
           "totalNodeCount": 88
         },
         {
@@ -279,8 +279,8 @@
           "id": 52,
           "name": "Zikel",
           "open": 1,
-          "openNodeCount": 62,
-          "openPercent": 70,
+          "openNodeCount": 59,
+          "openPercent": 67,
           "totalNodeCount": 88
         },
         {
@@ -288,8 +288,8 @@
           "id": 53,
           "name": "Vaizel",
           "open": 1,
-          "openNodeCount": 57,
-          "openPercent": 65,
+          "openNodeCount": 63,
+          "openPercent": 72,
           "totalNodeCount": 88
         },
         {
@@ -297,8 +297,8 @@
           "id": 54,
           "name": "Triniel",
           "open": 1,
-          "openNodeCount": 72,
-          "openPercent": 62,
+          "openNodeCount": 76,
+          "openPercent": 66,
           "totalNodeCount": 116
         },
         {
@@ -760,7 +760,7 @@
           "id": 16340000,
           "name": "Rapid Scattershot",
           "needLevel": 1,
-          "skillLevel": 16
+          "skillLevel": 3
         },
         {
           "acquired": 1,
@@ -820,7 +820,7 @@
           "id": 16200000,
           "name": "Defiance",
           "needLevel": 1,
-          "skillLevel": 2
+          "skillLevel": 12
         },
         {
           "acquired": 1,
@@ -890,7 +890,7 @@
           "id": 16800000,
           "name": "Consecutive Countercurrent",
           "needLevel": 1,
-          "skillLevel": 13
+          "skillLevel": 14
         },
         {
           "acquired": 1,
@@ -4793,8 +4793,8 @@
         "id": 51,
         "name": "Nezekan",
         "open": 1,
-        "openNodeCount": 62,
-        "openPercent": 70,
+        "openNodeCount": 59,
+        "openPercent": 67,
         "totalNodeCount": 88
       },
       "data": {
@@ -5727,7 +5727,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 510065,
-            "open": 0,
+            "open": 1,
             "row": 5,
             "type": "Stat"
           },
@@ -5935,7 +5935,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 510082,
-            "open": 1,
+            "open": 0,
             "row": 6,
             "type": "Stat"
           },
@@ -6103,7 +6103,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 510102,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -6151,7 +6151,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 510099,
-            "open": 1,
+            "open": 0,
             "row": 7,
             "type": "Stat"
           },
@@ -6183,7 +6183,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 510097,
-            "open": 1,
+            "open": 0,
             "row": 7,
             "type": "Stat"
           },
@@ -6215,7 +6215,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 510111,
-            "open": 0,
+            "open": 1,
             "row": 8,
             "type": "Stat"
           },
@@ -6331,7 +6331,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Skill Level Up - Rapid Scattershot",
             "nodeId": 510118,
-            "open": 1,
+            "open": 0,
             "row": 8,
             "type": "SkillLevel"
           },
@@ -6567,7 +6567,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 510133,
-            "open": 1,
+            "open": 0,
             "row": 9,
             "type": "Stat"
           },
@@ -6583,7 +6583,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 510132,
-            "open": 1,
+            "open": 0,
             "row": 9,
             "type": "Stat"
           },
@@ -6819,7 +6819,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 510147,
-            "open": 1,
+            "open": 0,
             "row": 10,
             "type": "Stat"
           },
@@ -7103,7 +7103,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 510175,
-            "open": 0,
+            "open": 1,
             "row": 12,
             "type": "Stat"
           },
@@ -7858,9 +7858,6 @@
         ],
         "openSkillEffectList": [
           {
-            "desc": "Rapid Scattershot +1"
-          },
-          {
             "desc": "Spirit Revitalization +2"
           },
           {
@@ -7902,19 +7899,19 @@
         ],
         "openStatEffectList": [
           {
-            "desc": "HP +700"
+            "desc": "HP +800"
           },
           {
-            "desc": "MP +400"
+            "desc": "MP +300"
           },
           {
-            "desc": "Critical Hit Resist +20"
+            "desc": "Critical Hit Resist +10"
           },
           {
             "desc": "Attack Bonus +30"
           },
           {
-            "desc": "Critical Hit +30"
+            "desc": "Critical Hit +35"
           },
           {
             "desc": "Cooldown Reduction +3%"
@@ -7935,8 +7932,8 @@
         "id": 52,
         "name": "Zikel",
         "open": 1,
-        "openNodeCount": 62,
-        "openPercent": 70,
+        "openNodeCount": 59,
+        "openPercent": 67,
         "totalNodeCount": 88
       },
       "data": {
@@ -8757,7 +8754,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 520038,
-            "open": 1,
+            "open": 0,
             "row": 3,
             "type": "Stat"
           },
@@ -8773,7 +8770,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Skill Level Up - Rapid Scattershot",
             "nodeId": 520037,
-            "open": 1,
+            "open": 0,
             "row": 3,
             "type": "SkillLevel"
           },
@@ -8821,7 +8818,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 520034,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -8977,7 +8974,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 520055,
-            "open": 1,
+            "open": 0,
             "row": 4,
             "type": "Stat"
           },
@@ -9209,7 +9206,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 520070,
-            "open": 1,
+            "open": 0,
             "row": 5,
             "type": "Stat"
           },
@@ -9301,7 +9298,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 520064,
-            "open": 1,
+            "open": 0,
             "row": 5,
             "type": "Stat"
           },
@@ -9685,7 +9682,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 520101,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -9985,7 +9982,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 520127,
-            "open": 1,
+            "open": 0,
             "row": 9,
             "type": "Stat"
           },
@@ -10125,7 +10122,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 520133,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -10225,7 +10222,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 520142,
-            "open": 1,
+            "open": 0,
             "row": 10,
             "type": "Stat"
           },
@@ -10357,7 +10354,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 520148,
-            "open": 0,
+            "open": 1,
             "row": 10,
             "type": "Stat"
           },
@@ -10481,7 +10478,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 520156,
-            "open": 1,
+            "open": 0,
             "row": 11,
             "type": "Stat"
           },
@@ -10717,7 +10714,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 520171,
-            "open": 1,
+            "open": 0,
             "row": 12,
             "type": "Stat"
           },
@@ -10913,7 +10910,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Skill Level Up - Defiance",
             "nodeId": 520189,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "SkillLevel"
           },
@@ -10929,7 +10926,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 520188,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -11000,9 +10997,6 @@
         ],
         "openSkillEffectList": [
           {
-            "desc": "Rapid Scattershot +1"
-          },
-          {
             "desc": "Summon: Fire Spirit +1"
           },
           {
@@ -11030,6 +11024,9 @@
             "desc": "Dimensional Control +1"
           },
           {
+            "desc": "Defiance +1"
+          },
+          {
             "desc": "Summon: Water Spirit +1"
           },
           {
@@ -11044,28 +11041,28 @@
         ],
         "openStatEffectList": [
           {
-            "desc": "HP +400"
+            "desc": "HP +300"
           },
           {
             "desc": "Damage Tolerance +3%"
           },
           {
-            "desc": "MP +250"
+            "desc": "MP +150"
           },
           {
             "desc": "Damage Boost +3%"
           },
           {
-            "desc": "Critical Hit Resist +30"
+            "desc": "Critical Hit Resist +25"
           },
           {
-            "desc": "Attack Bonus +27"
+            "desc": "Attack Bonus +33"
           },
           {
             "desc": "Critical Hit +35"
           },
           {
-            "desc": "Defense Bonus +270"
+            "desc": "Defense Bonus +240"
           }
         ]
       }
@@ -11077,8 +11074,8 @@
         "id": 53,
         "name": "Vaizel",
         "open": 1,
-        "openNodeCount": 57,
-        "openPercent": 65,
+        "openNodeCount": 63,
+        "openPercent": 72,
         "totalNodeCount": 88
       },
       "data": {
@@ -11607,7 +11604,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 530034,
-            "open": 1,
+            "open": 0,
             "row": 3,
             "type": "Stat"
           },
@@ -11667,7 +11664,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Skill Level Up - Rapid Scattershot",
             "nodeId": 530038,
-            "open": 1,
+            "open": 0,
             "row": 3,
             "type": "SkillLevel"
           },
@@ -11699,7 +11696,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 530056,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -11727,7 +11724,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 530058,
-            "open": 1,
+            "open": 0,
             "row": 4,
             "type": "Stat"
           },
@@ -11835,7 +11832,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 530050,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -11851,7 +11848,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 530051,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -12047,7 +12044,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 530065,
-            "open": 0,
+            "open": 1,
             "row": 5,
             "type": "Stat"
           },
@@ -12539,7 +12536,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 530100,
-            "open": 0,
+            "open": 1,
             "row": 7,
             "type": "Stat"
           },
@@ -12947,7 +12944,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 530129,
-            "open": 1,
+            "open": 0,
             "row": 9,
             "type": "Stat"
           },
@@ -13175,7 +13172,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 530144,
-            "open": 1,
+            "open": 0,
             "row": 10,
             "type": "Stat"
           },
@@ -13279,7 +13276,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 530168,
-            "open": 0,
+            "open": 1,
             "row": 12,
             "type": "Stat"
           },
@@ -13335,7 +13332,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 530172,
-            "open": 0,
+            "open": 1,
             "row": 12,
             "type": "Stat"
           },
@@ -13439,7 +13436,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 530163,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -13503,7 +13500,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 530184,
-            "open": 1,
+            "open": 0,
             "row": 13,
             "type": "Stat"
           },
@@ -13551,7 +13548,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 530187,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -13567,7 +13564,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Skill Level Up - Defiance",
             "nodeId": 530188,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "SkillLevel"
           },
@@ -13583,7 +13580,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 530189,
-            "open": 0,
+            "open": 1,
             "row": 13,
             "type": "Stat"
           },
@@ -13655,7 +13652,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 530178,
-            "open": 0,
+            "open": 1,
             "row": 12,
             "type": "Stat"
           },
@@ -14142,9 +14139,6 @@
         ],
         "openSkillEffectList": [
           {
-            "desc": "Rapid Scattershot +1"
-          },
-          {
             "desc": "Spirit Revitalization +1"
           },
           {
@@ -14181,6 +14175,9 @@
             "desc": "Dimensional Control +1"
           },
           {
+            "desc": "Defiance +1"
+          },
+          {
             "desc": "Corrode +1"
           },
           {
@@ -14198,28 +14195,28 @@
         ],
         "openStatEffectList": [
           {
-            "desc": "HP +400"
+            "desc": "HP +600"
           },
           {
             "desc": "Critical Damage Boost +3%"
           },
           {
-            "desc": "MP +250"
+            "desc": "MP +100"
           },
           {
-            "desc": "Critical Hit Resist +40"
+            "desc": "Critical Hit Resist +35"
           },
           {
-            "desc": "Attack Bonus +21"
+            "desc": "Attack Bonus +30"
           },
           {
-            "desc": "Critical Hit +30"
+            "desc": "Critical Hit +40"
           },
           {
             "desc": "Critical Damage Tolerance +3%"
           },
           {
-            "desc": "Defense Bonus +150"
+            "desc": "Defense Bonus +240"
           }
         ]
       }
@@ -14231,8 +14228,8 @@
         "id": 54,
         "name": "Triniel",
         "open": 1,
-        "openNodeCount": 72,
-        "openPercent": 62,
+        "openNodeCount": 76,
+        "openPercent": 66,
         "totalNodeCount": 116
       },
       "data": {
@@ -14301,7 +14298,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 540172,
-            "open": 0,
+            "open": 1,
             "row": 12,
             "type": "Stat"
           },
@@ -14317,7 +14314,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max MP",
             "nodeId": 540173,
-            "open": 0,
+            "open": 1,
             "row": 12,
             "type": "Stat"
           },
@@ -14333,7 +14330,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 540174,
-            "open": 0,
+            "open": 1,
             "row": 12,
             "type": "Stat"
           },
@@ -14409,7 +14406,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit",
             "nodeId": 540163,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -14497,7 +14494,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 540185,
-            "open": 1,
+            "open": 0,
             "row": 13,
             "type": "Stat"
           },
@@ -14513,7 +14510,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 540186,
-            "open": 1,
+            "open": 0,
             "row": 13,
             "type": "Stat"
           },
@@ -15821,7 +15818,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 540057,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -15889,7 +15886,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Skill Level Up - Rapid Scattershot",
             "nodeId": 540062,
-            "open": 1,
+            "open": 0,
             "row": 5,
             "type": "SkillLevel"
           },
@@ -16033,7 +16030,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Max HP",
             "nodeId": 540072,
-            "open": 0,
+            "open": 1,
             "row": 5,
             "type": "Stat"
           },
@@ -16269,7 +16266,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 540088,
-            "open": 1,
+            "open": 0,
             "row": 6,
             "type": "Stat"
           },
@@ -16889,7 +16886,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 540115,
-            "open": 0,
+            "open": 1,
             "row": 8,
             "type": "Stat"
           },
@@ -16917,7 +16914,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 540117,
-            "open": 0,
+            "open": 1,
             "row": 8,
             "type": "Stat"
           },
@@ -17113,7 +17110,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 540131,
-            "open": 0,
+            "open": 1,
             "row": 9,
             "type": "Stat"
           },
@@ -17145,7 +17142,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 540133,
-            "open": 1,
+            "open": 0,
             "row": 9,
             "type": "Stat"
           },
@@ -17237,7 +17234,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 540155,
-            "open": 1,
+            "open": 0,
             "row": 11,
             "type": "Stat"
           },
@@ -17269,7 +17266,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Attack",
             "nodeId": 540157,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -17297,7 +17294,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Defense",
             "nodeId": 540159,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -17325,7 +17322,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "Critical Hit Resist",
             "nodeId": 540145,
-            "open": 1,
+            "open": 0,
             "row": 10,
             "type": "Stat"
           },
@@ -17408,9 +17405,6 @@
         ],
         "openSkillEffectList": [
           {
-            "desc": "Rapid Scattershot +1"
-          },
-          {
             "desc": "Spirit Revitalization +1"
           },
           {
@@ -17467,25 +17461,25 @@
             "desc": "HP +600"
           },
           {
-            "desc": "MP +500"
+            "desc": "MP +550"
           },
           {
             "desc": "Multi-Hit Resist +4.5%"
           },
           {
-            "desc": "Critical Hit Resist +40"
+            "desc": "Critical Hit Resist +15"
           },
           {
-            "desc": "Attack Bonus +27"
+            "desc": "Attack Bonus +42"
           },
           {
-            "desc": "Critical Hit +40"
+            "desc": "Critical Hit +50"
           },
           {
             "desc": "Multi-Hit Chance +4.5%"
           },
           {
-            "desc": "Defense Bonus +210"
+            "desc": "Defense Bonus +270"
           }
         ]
       }
