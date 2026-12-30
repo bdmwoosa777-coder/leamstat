@@ -1,9 +1,9 @@
 AION 2 — DARKLEAM / QUAI — ПОЛНЫЙ СНИМОК ПЕРСОНАЖА
-Время запроса: 2026-12-30T07:52:39+00:00
+Время запроса: 2026-12-30T16:01:40+00:00
 Источник: публичный API персонажей NCSOFT (не скриншоты, не игровая память)
 Проверка имени: Darkleam
 Уровень: 45
-Боевая мощь: 283870
+Боевая мощь: 283876
 Сервер: Quai
 ID сервера: 2317
 
@@ -24,7 +24,7 @@ Death [Triniel]: 71 | Critical Hit increase +7.1%, Restoration Penetration +7.1%
 Wisdom [Lumiel]: 107 | MP Cost -10.7%, Double Chance +10.7%
 Destiny [Marchutan]: 64 | MP increase +6.4%, Endurance +6.4%
 Space [Israphel]: 28 | Move Speed +2.8%, Block increase +2.8%
-아이템레벨: 3589
+아이템레벨: 3605
 
 === ВЕЩИ: ПОЛНЫЕ СЛУЧАЙНЫЕ ХАРАКТЕРИСТИКИ И КАМНИ ===
 
@@ -465,7 +465,7 @@ Dp | Kaisinel's Power | ур. 0 | установлен: нет
 Dp | Siphon | ур. 10 | установлен: да
 Dp | Cry of Terror | ур. 0 | установлен: нет
 Dp | Cursed Cloud | ур. 0 | установлен: нет
-Dp | Seize Magic | ур. 0 | установлен: нет
+Dp | Seize Magic | ур. 0 | установлен: да
 Dp | Magic Block | ур. 0 | установлен: нет
 Dp | Assault Terror | ур. 0 | установлен: нет
 Dp | Command: Proxy | ур. 0 | установлен: да
@@ -1617,7 +1617,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   Все открытые бонусы характеристик: PvE Evasion +40 | HP +300 | PvE Attack +72 | PvE Damage Boost +6% | Boss Attack +72 | Boss Damage Tolerance +4% | Boss Defense +600 | PvE Accuracy +100 | Boss Damage Boost +4% | Critical Hit +40 | PvE Defense +390 | PvE Damage Tolerance +6%
   Все открытые бонусы навыков: 
 
-[Azphel] 70/152 (ID=56)
+[Azphel] 79/152 (ID=56)
   [ОТКРЫТ] R1/C1 PvP Damage Tolerance (Stat) PvP Damage Tolerance +1.5%
   [ОТКРЫТ] R1/C2 PvP Attack (Stat) PvP Attack +3
   [ОТКРЫТ] R1/C3 PvP Defense (Stat) PvP Defense +30
@@ -1631,9 +1631,9 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R1/C11 PvP Evasion (Stat) PvP Evasion +3
   [закрыт] R1/C12 Status Effect Resist (Stat) Status Effect Resist +1%
   [закрыт] R1/C13 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
-  [закрыт] R1/C14 PvP Attack (Stat) PvP Attack +3
+  [ОТКРЫТ] R1/C14 PvP Attack (Stat) PvP Attack +3
   [ОТКРЫТ] R1/C15 PvP Damage Boost (Stat) PvP Damage Boost +1.5%
-  [закрыт] R2/C1 PvP Critical Hit (Stat) PvP Critical Hit +5
+  [ОТКРЫТ] R2/C1 PvP Critical Hit (Stat) PvP Critical Hit +5
   [закрыт] R2/C2  (None) 
   [закрыт] R2/C3  (None) 
   [ОТКРЫТ] R2/C4 PvP Evasion (Stat) PvP Evasion +3
@@ -1651,7 +1651,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R3/C1 PvP Accuracy, PvP Evasion (Stat) PvP Accuracy +5, PvP Evasion +3
   [закрыт] R3/C2 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
   [закрыт] R3/C3 PvP Accuracy (Stat) PvP Accuracy +5
-  [закрыт] R3/C4 PvP Attack, PvP Defense (Stat) PvP Attack +3, PvP Defense +30
+  [ОТКРЫТ] R3/C4 PvP Attack, PvP Defense (Stat) PvP Attack +3, PvP Defense +30
   [закрыт] R3/C5  (None) 
   [ОТКРЫТ] R3/C6 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
   [ОТКРЫТ] R3/C7 PvP Accuracy, PvP Evasion (Stat) PvP Accuracy +5, PvP Evasion +3
@@ -1673,7 +1673,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R4/C8  (None) 
   [закрыт] R4/C9 PvP Evasion (Stat) PvP Evasion +3
   [закрыт] R4/C10  (None) 
-  [закрыт] R4/C11 PvP Attack (Stat) PvP Attack +3
+  [ОТКРЫТ] R4/C11 PvP Attack (Stat) PvP Attack +3
   [закрыт] R4/C12  (None) 
   [закрыт] R4/C13 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
   [закрыт] R4/C14  (None) 
@@ -1685,7 +1685,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R5/C5 Status Effect Resist (Stat) Status Effect Resist +1%
   [закрыт] R5/C6 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
   [ОТКРЫТ] R5/C7 PvP Defense (Stat) PvP Defense +30
-  [закрыт] R5/C8 Status Effect Chance (Stat) Status Effect Chance +1%
+  [ОТКРЫТ] R5/C8 Status Effect Chance (Stat) Status Effect Chance +1%
   [закрыт] R5/C9 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
   [закрыт] R5/C10 PvP Attack, PvP Defense (Stat) PvP Attack +3, PvP Defense +30
   [закрыт] R5/C11 PvP Evasion (Stat) PvP Evasion +3
@@ -1736,7 +1736,7 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R8/C11  (None) 
   [закрыт] R8/C12  (None) 
   [закрыт] R8/C13 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
-  [закрыт] R8/C14 PvP Attack (Stat) PvP Attack +3
+  [ОТКРЫТ] R8/C14 PvP Attack (Stat) PvP Attack +3
   [ОТКРЫТ] R8/C15 PvP Damage Boost (Stat) PvP Damage Boost +1.5%
   [закрыт] R9/C1 PvP Evasion (Stat) PvP Evasion +3
   [закрыт] R9/C2  (None) 
@@ -1775,10 +1775,10 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R11/C5 PvP Evasion (Stat) PvP Evasion +3
   [закрыт] R11/C6 PvP Attack, PvP Defense (Stat) PvP Attack +3, PvP Defense +30
   [закрыт] R11/C7 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
-  [закрыт] R11/C8 Status Effect Chance (Stat) Status Effect Chance +1%
+  [ОТКРЫТ] R11/C8 Status Effect Chance (Stat) Status Effect Chance +1%
   [ОТКРЫТ] R11/C9 PvP Defense (Stat) PvP Defense +30
   [закрыт] R11/C10 PvP Critical Hit Resist (Stat) PvP Critical Hit Resist +5
-  [закрыт] R11/C11 Status Effect Resist (Stat) Status Effect Resist +1%
+  [ОТКРЫТ] R11/C11 Status Effect Resist (Stat) Status Effect Resist +1%
   [закрыт] R11/C12  (None) 
   [ОТКРЫТ] R11/C13 PvP Evasion (Stat) PvP Evasion +3
   [ОТКРЫТ] R11/C14 PvP Attack (Stat) PvP Attack +3
@@ -1841,9 +1841,9 @@ Dp | Command: Proxy | ур. 0 | установлен: да
   [закрыт] R15/C11  (None) 
   [закрыт] R15/C12 Status Effect Chance (Stat) Status Effect Chance +1%
   [закрыт] R15/C13 PvP Defense (Stat) PvP Defense +30
-  [закрыт] R15/C14 PvP Attack (Stat) PvP Attack +3
+  [ОТКРЫТ] R15/C14 PvP Attack (Stat) PvP Attack +3
   [ОТКРЫТ] R15/C15 PvP Damage Tolerance (Stat) PvP Damage Tolerance +1.5%
-  Все открытые бонусы характеристик: HP +400 | PvP Damage Boost +6% | PvP Defense +330 | Status Effect Resist +2% | PvP Critical Hit Resist +35 | PvP Critical Hit +45 | MP +100 | PvP Damage Tolerance +6% | PvP Evasion +33 | PvP Accuracy +55 | Status Effect Chance +4% | PvP Attack +33
+  Все открытые бонусы характеристик: HP +400 | PvP Damage Boost +6% | PvP Defense +360 | Status Effect Resist +3% | PvP Critical Hit Resist +35 | MP +100 | PvP Critical Hit +50 | PvP Damage Tolerance +6% | PvP Evasion +33 | PvP Accuracy +55 | Status Effect Chance +6% | PvP Attack +48
   Все открытые бонусы навыков: 
 
 [Marchutan] 59/152 (ID=57)

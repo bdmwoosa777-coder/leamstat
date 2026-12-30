@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-30T07:52:39+00:00",
+    "captured_at": "2026-12-30T16:01:40+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 283870,
+      "combatPower": 283876,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -175,12 +175,12 @@
           "name": "아이템레벨",
           "statSecondList": null,
           "type": "ItemLevel",
-          "value": 3589
+          "value": 3605
         }
       ]
     },
     "title": {
-      "ownedCount": 277,
+      "ownedCount": 278,
       "titleList": [
         {
           "equipCategory": "Defense",
@@ -199,13 +199,13 @@
           "id": 22030003,
           "name": "Saint of Altgard",
           "ownedCount": 89,
-          "ownedPercent": 88,
+          "ownedPercent": 86,
           "statList": [
             {
               "desc": "MP +20"
             }
           ],
-          "totalCount": 101
+          "totalCount": 103
         },
         {
           "equipCategory": "Attack",
@@ -223,8 +223,8 @@
           "grade": "Unique",
           "id": 23010021,
           "name": "Unbound by Genus",
-          "ownedCount": 97,
-          "ownedPercent": 90,
+          "ownedCount": 98,
+          "ownedPercent": 91,
           "statList": [
             {
               "desc": "PvE Damage Boost +1%"
@@ -258,7 +258,7 @@
           "totalCount": 104
         }
       ],
-      "totalCount": 313
+      "totalCount": 315
     },
     "ranking": {
       "rankingList": null
@@ -315,8 +315,8 @@
           "id": 56,
           "name": "Azphel",
           "open": 1,
-          "openNodeCount": 70,
-          "openPercent": 46,
+          "openNodeCount": 79,
+          "openPercent": 52,
           "totalNodeCount": 152
         },
         {
@@ -1015,7 +1015,7 @@
         {
           "acquired": 0,
           "category": "Dp",
-          "equip": 0,
+          "equip": 1,
           "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/ICON_EL_SKILL_023.png",
           "id": 16230000,
           "name": "Seize Magic",
@@ -1094,6 +1094,9 @@
         "equipLevel": 45,
         "magicStoneSlotCount": 5,
         "godStoneSlotCount": 1,
+        "costumes": [
+          "Primordial Echo (Orb)"
+        ],
         "subStatCount": 4,
         "subSkillCountMax": 4,
         "subStatRandom": true,
@@ -2302,7 +2305,7 @@
       "data": {
         "id": 215230001,
         "name": "Noble Belt",
-        "desc": "The belt of a lofty conqueror.\nCan be ehanced with Belt Enhance Scrolls acquired in Strongholds.",
+        "desc": "The belt of a lofty conqueror.\nCan be enhanced with Belt Enhance Scrolls acquired in Strongholds.",
         "grade": "Unique",
         "gradeName": "Unique",
         "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/Icon_Acc_Belt_C_022.png",
@@ -20930,8 +20933,8 @@
         "id": 56,
         "name": "Azphel",
         "open": 1,
-        "openNodeCount": 70,
-        "openPercent": 46,
+        "openNodeCount": 79,
+        "openPercent": 52,
         "totalNodeCount": 152
       },
       "data": {
@@ -21277,7 +21280,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Status Effect Chance",
             "nodeId": 560158,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -21556,7 +21559,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Status Effect Resist",
             "nodeId": 560161,
-            "open": 0,
+            "open": 1,
             "row": 11,
             "type": "Stat"
           },
@@ -22389,7 +22392,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvP Attack",
             "nodeId": 560224,
-            "open": 0,
+            "open": 1,
             "row": 15,
             "type": "Stat"
           },
@@ -22516,7 +22519,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvP Attack",
             "nodeId": 560014,
-            "open": 0,
+            "open": 1,
             "row": 1,
             "type": "Stat"
           },
@@ -22774,7 +22777,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvP Critical Hit",
             "nodeId": 560016,
-            "open": 0,
+            "open": 1,
             "row": 2,
             "type": "Stat"
           },
@@ -23051,7 +23054,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Rare_Sprite.png",
             "name": "PvP Attack, PvP Defense",
             "nodeId": 560034,
-            "open": 0,
+            "open": 1,
             "row": 3,
             "type": "Stat"
           },
@@ -23146,7 +23149,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvP Attack",
             "nodeId": 560056,
-            "open": 0,
+            "open": 1,
             "row": 4,
             "type": "Stat"
           },
@@ -23549,7 +23552,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Legend_Sprite.png",
             "name": "Status Effect Chance",
             "nodeId": 560068,
-            "open": 0,
+            "open": 1,
             "row": 5,
             "type": "Stat"
           },
@@ -24316,7 +24319,7 @@
             "icon": "https://assets.playnccdn.com/static-aion2-gamedata/resources/UT_FWindow_Daevanion_Node_Common_Sprite.png",
             "name": "PvP Attack",
             "nodeId": 560119,
-            "open": 0,
+            "open": 1,
             "row": 8,
             "type": "Stat"
           }
@@ -24330,19 +24333,19 @@
             "desc": "PvP Damage Boost +6%"
           },
           {
-            "desc": "PvP Defense +330"
+            "desc": "PvP Defense +360"
           },
           {
-            "desc": "Status Effect Resist +2%"
+            "desc": "Status Effect Resist +3%"
           },
           {
             "desc": "PvP Critical Hit Resist +35"
           },
           {
-            "desc": "PvP Critical Hit +45"
+            "desc": "MP +100"
           },
           {
-            "desc": "MP +100"
+            "desc": "PvP Critical Hit +50"
           },
           {
             "desc": "PvP Damage Tolerance +6%"
@@ -24354,10 +24357,10 @@
             "desc": "PvP Accuracy +55"
           },
           {
-            "desc": "Status Effect Chance +4%"
+            "desc": "Status Effect Chance +6%"
           },
           {
-            "desc": "PvP Attack +33"
+            "desc": "PvP Attack +48"
           }
         ]
       }
