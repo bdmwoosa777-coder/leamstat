@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "captured_at": "2026-12-30T22:02:38+00:00",
+    "captured_at": "2026-12-31T02:37:00+00:00",
     "character": "Darkleam",
     "region": "eu",
     "server_id": 2317,
@@ -18,7 +18,7 @@
       "characterLevel": 45,
       "characterName": "Darkleam",
       "className": "Spiritmaster",
-      "combatPower": 283077,
+      "combatPower": 287376,
       "gender": 2,
       "genderName": "Female",
       "pcId": 24,
@@ -183,31 +183,6 @@
       "ownedCount": 278,
       "titleList": [
         {
-          "equipCategory": "Etc",
-          "equipStatList": [
-            {
-              "desc": "Cooldown Reduction +3%"
-            },
-            {
-              "desc": "HP +900"
-            },
-            {
-              "desc": "Stamina +225"
-            }
-          ],
-          "grade": "Unique",
-          "id": 22010061,
-          "name": "Through Hell and Back",
-          "ownedCount": 91,
-          "ownedPercent": 88,
-          "statList": [
-            {
-              "desc": "Block +10"
-            }
-          ],
-          "totalCount": 104
-        },
-        {
           "equipCategory": "Defense",
           "equipStatList": [
             {
@@ -236,26 +211,51 @@
           "equipCategory": "Attack",
           "equipStatList": [
             {
-              "desc": "PvP Damage Boost +4%"
+              "desc": "PvE Damage Boost +4.5%"
             },
             {
-              "desc": "PvP Attack +40"
+              "desc": "Attack Bonus +34"
             },
             {
-              "desc": "PvP Accuracy +80"
+              "desc": "Critical Hit +68"
             }
           ],
           "grade": "Unique",
-          "id": 23020043,
-          "name": "Treading on White Wings",
+          "id": 23010021,
+          "name": "Unbound by Genus",
           "ownedCount": 98,
           "ownedPercent": 91,
           "statList": [
             {
-              "desc": "PvP Critical Hit +10"
+              "desc": "PvE Damage Boost +1%"
             }
           ],
           "totalCount": 108
+        },
+        {
+          "equipCategory": "Etc",
+          "equipStatList": [
+            {
+              "desc": "Combat Speed +3.5%"
+            },
+            {
+              "desc": "Natural HP Regen +42"
+            },
+            {
+              "desc": "Cooldown Reduction +3.5%"
+            }
+          ],
+          "grade": "Unique",
+          "id": 23050009,
+          "name": "Empty Closet",
+          "ownedCount": 91,
+          "ownedPercent": 88,
+          "statList": [
+            {
+              "desc": "HP +120"
+            }
+          ],
+          "totalCount": 104
         }
       ],
       "totalCount": 315
@@ -990,7 +990,7 @@
           "id": 16060000,
           "name": "Siphon",
           "needLevel": 1,
-          "skillLevel": 12
+          "skillLevel": 15
         },
         {
           "acquired": 0,
